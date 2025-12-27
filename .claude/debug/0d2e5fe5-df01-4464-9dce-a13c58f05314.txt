@@ -1,0 +1,191 @@
+2025-12-12T20:20:27.472Z [DEBUG] Using bash path: "C:\Program Files\Git\bin\bash.exe"
+2025-12-12T20:20:27.546Z [DEBUG] [LSP MANAGER] initializeLspServerManager() called
+2025-12-12T20:20:27.546Z [DEBUG] [LSP MANAGER] Created manager instance, state=pending
+2025-12-12T20:20:27.546Z [DEBUG] [LSP MANAGER] Starting async initialization (generation 1)
+2025-12-12T20:20:27.546Z [DEBUG] [LSP SERVER MANAGER] initialize() called
+2025-12-12T20:20:27.546Z [DEBUG] [LSP SERVER MANAGER] Calling getAllLspServers()
+2025-12-12T20:20:27.615Z [DEBUG] Found 0 plugins (0 enabled, 0 disabled)
+2025-12-12T20:20:27.618Z [DEBUG] Total LSP servers loaded: 0
+2025-12-12T20:20:27.619Z [DEBUG] [LSP SERVER MANAGER] getAllLspServers returned 0 server(s)
+2025-12-12T20:20:27.619Z [DEBUG] LSP manager initialized with 0 servers
+2025-12-12T20:20:27.619Z [DEBUG] LSP server manager initialized successfully
+2025-12-12T20:20:27.619Z [DEBUG] LSP notification handlers registered successfully for all 0 server(s)
+2025-12-12T20:20:27.638Z [DEBUG] Stats cache does not exist, returning empty cache
+2025-12-12T20:20:27.639Z [DEBUG] Stats cache empty, processing all historical data in background
+2025-12-12T20:20:27.650Z [DEBUG] Loading skills from directories: managed=C:\ProgramData\ClaudeCode\.claude\skills, user=C:\Users\Mughal Laptops\.claude\skills, project=[]
+2025-12-12T20:20:27.651Z [DEBUG] >>>>> getPluginSkills CALLED <<<<<
+2025-12-12T20:20:27.742Z [DEBUG] installed_plugins.json doesn't exist, returning empty V2 object
+2025-12-12T20:20:27.743Z [DEBUG] Official marketplace auto-install already attempted, skipping
+2025-12-12T20:20:28.093Z [DEBUG] Creating shell snapshot for bash (C:\Program Files\Git\bin\bash.exe)
+2025-12-12T20:20:28.093Z [DEBUG] Looking for shell config file: C:\Users\Mughal Laptops\.bashrc
+2025-12-12T20:20:28.093Z [DEBUG] Shell config file not found: C:\Users\Mughal Laptops\.bashrc, creating snapshot with Claude Code defaults only
+2025-12-12T20:20:28.093Z [DEBUG] Snapshots directory: C:\Users\Mughal Laptops\.claude\shell-snapshots
+2025-12-12T20:20:28.218Z [DEBUG] Creating snapshot at: C:\Users\Mughal Laptops\.claude\shell-snapshots\snapshot-bash-1765570828093-jnn5jn.sh
+2025-12-12T20:20:28.218Z [DEBUG] Shell binary exists: true
+2025-12-12T20:20:28.218Z [DEBUG] Execution timeout: 10000ms
+2025-12-12T20:20:28.471Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude\todos\0d2e5fe5-df01-4464-9dce-a13c58f05314-agent-0d2e5fe5-df01-4464-9dce-a13c58f05314.json.tmp.44204.1765570828471
+2025-12-12T20:20:28.475Z [DEBUG] Temp file written successfully, size: 2 bytes
+2025-12-12T20:20:28.475Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude\todos\0d2e5fe5-df01-4464-9dce-a13c58f05314-agent-0d2e5fe5-df01-4464-9dce-a13c58f05314.json.tmp.44204.1765570828471 to C:\Users\Mughal Laptops\.claude\todos\0d2e5fe5-df01-4464-9dce-a13c58f05314-agent-0d2e5fe5-df01-4464-9dce-a13c58f05314.json
+2025-12-12T20:20:28.477Z [DEBUG] File C:\Users\Mughal Laptops\.claude\todos\0d2e5fe5-df01-4464-9dce-a13c58f05314-agent-0d2e5fe5-df01-4464-9dce-a13c58f05314.json written atomically
+2025-12-12T20:20:28.499Z [DEBUG] getPluginSkills: Processing 0 enabled plugins
+2025-12-12T20:20:28.499Z [DEBUG] Total plugin skills loaded: 0
+2025-12-12T20:20:28.499Z [DEBUG] Total plugin commands loaded: 0
+2025-12-12T20:20:28.499Z [DEBUG] Registered 0 hooks from 0 plugins
+2025-12-12T20:20:29.250Z [DEBUG] Loaded 0 unique skills (managed: 0, user: 0, project: 0, duplicates removed: 0)
+2025-12-12T20:20:29.275Z [DEBUG] getSkills returning: 0 skill dir commands, 0 plugin skills
+2025-12-12T20:20:29.294Z [DEBUG] Total plugin agents loaded: 0
+2025-12-12T20:20:29.320Z [DEBUG] [SLOW OPERATION DETECTED] fs.readFileSync (23.8ms)
+2025-12-12T20:20:29.593Z [DEBUG] Git remote URL: null
+2025-12-12T20:20:29.593Z [DEBUG] No git remote URL found
+2025-12-12T20:20:29.593Z [DEBUG] Not in a GitHub repository, skipping path mapping update
+2025-12-12T20:20:29.593Z [DEBUG] Ripgrep first use test: PASSED (mode=builtin, path=C:\Users\Mughal Laptops\AppData\Roaming\npm\node_modules\@anthropic-ai\claude-code\vendor\ripgrep\x64-win32\rg.exe)
+2025-12-12T20:20:31.546Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude.json.tmp.44204.1765570831546
+2025-12-12T20:20:31.546Z [DEBUG] Preserving file permissions: 100666
+2025-12-12T20:20:31.549Z [DEBUG] Temp file written successfully, size: 53987 bytes
+2025-12-12T20:20:31.550Z [DEBUG] Applied original permissions to temp file
+2025-12-12T20:20:31.550Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude.json.tmp.44204.1765570831546 to C:\Users\Mughal Laptops\.claude.json
+2025-12-12T20:20:31.551Z [DEBUG] File C:\Users\Mughal Laptops\.claude.json written atomically
+2025-12-12T20:20:34.813Z [DEBUG] Shell snapshot created successfully (351 bytes)
+2025-12-12T20:20:41.229Z [DEBUG] Initialized versioned plugins system with 0 plugins
+2025-12-12T20:20:41.247Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude.json.tmp.44204.1765570841247
+2025-12-12T20:20:41.247Z [DEBUG] Preserving file permissions: 100666
+2025-12-12T20:20:41.249Z [DEBUG] Temp file written successfully, size: 53987 bytes
+2025-12-12T20:20:41.250Z [DEBUG] Applied original permissions to temp file
+2025-12-12T20:20:41.250Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude.json.tmp.44204.1765570841247 to C:\Users\Mughal Laptops\.claude.json
+2025-12-12T20:20:41.259Z [DEBUG] [SLOW OPERATION DETECTED] fs.renameSync (9.1ms)
+2025-12-12T20:20:41.259Z [DEBUG] File C:\Users\Mughal Laptops\.claude.json written atomically
+2025-12-12T20:20:41.366Z [DEBUG] Getting matching hook commands for SessionStart with query: startup
+2025-12-12T20:20:41.366Z [DEBUG] Found 0 hook matchers in settings
+2025-12-12T20:20:41.367Z [DEBUG] Matched 0 unique hooks for query "startup" (0 before deduplication)
+2025-12-12T20:20:41.394Z [DEBUG] Skills and commands included in Skill tool:
+2025-12-12T20:20:41.394Z [DEBUG] Slash commands included in SlashCommand tool:
+2025-12-12T20:20:41.476Z [DEBUG] Getting matching hook commands for SubagentStart with query: Explore
+2025-12-12T20:20:41.476Z [DEBUG] Found 0 hook matchers in settings
+2025-12-12T20:20:41.476Z [DEBUG] Matched 0 unique hooks for query "Explore" (0 before deduplication)
+2025-12-12T20:20:41.642Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude.json.tmp.44204.1765570841642
+2025-12-12T20:20:41.643Z [DEBUG] Preserving file permissions: 100666
+2025-12-12T20:20:41.650Z [DEBUG] [SLOW OPERATION DETECTED] fs.writeFileSync (7.3ms)
+2025-12-12T20:20:41.650Z [DEBUG] Temp file written successfully, size: 53914 bytes
+2025-12-12T20:20:41.651Z [DEBUG] Applied original permissions to temp file
+2025-12-12T20:20:41.651Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude.json.tmp.44204.1765570841642 to C:\Users\Mughal Laptops\.claude.json
+2025-12-12T20:20:41.657Z [DEBUG] [SLOW OPERATION DETECTED] fs.renameSync (5.3ms)
+2025-12-12T20:20:41.657Z [DEBUG] File C:\Users\Mughal Laptops\.claude.json written atomically
+2025-12-12T20:20:41.679Z [DEBUG] performStartupChecks called
+2025-12-12T20:20:41.680Z [DEBUG] Starting background plugin installations
+2025-12-12T20:20:41.680Z [DEBUG] performBackgroundPluginInstallations called
+2025-12-12T20:20:41.787Z [DEBUG] AutoUpdaterWrapper: Installation type: npm-global
+2025-12-12T20:20:41.798Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude.json.tmp.44204.1765570841798
+2025-12-12T20:20:41.799Z [DEBUG] Preserving file permissions: 100666
+2025-12-12T20:20:41.802Z [DEBUG] Temp file written successfully, size: 53987 bytes
+2025-12-12T20:20:41.803Z [DEBUG] Applied original permissions to temp file
+2025-12-12T20:20:41.803Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude.json.tmp.44204.1765570841798 to C:\Users\Mughal Laptops\.claude.json
+2025-12-12T20:20:41.804Z [DEBUG] File C:\Users\Mughal Laptops\.claude.json written atomically
+2025-12-12T20:20:42.839Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults (1028.5ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=35972\").Pare
+2025-12-12T20:20:42.840Z [DEBUG] Setting installation status: 0 marketplaces, 0 installable plugins, 0 uninstallable plugins
+2025-12-12T20:20:42.840Z [DEBUG] Loaded plugins - Enabled: 0, Disabled: 0, Commands: 0, Agents: 0, Errors: 0
+2025-12-12T20:20:42.904Z [DEBUG] Getting matching hook commands for SubagentStart with query: Plan
+2025-12-12T20:20:42.904Z [DEBUG] Found 0 hook matchers in settings
+2025-12-12T20:20:42.904Z [DEBUG] Matched 0 unique hooks for query "Plan" (0 before deduplication)
+2025-12-12T20:20:45.490Z [DEBUG] [SLOW OPERATION DETECTED] fs.writeFileSync (10.2ms)
+2025-12-12T20:20:46.589Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults (1026.1ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=35972\").Pare
+2025-12-12T20:20:53.594Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults (1021.2ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=35972\").Pare
+2025-12-12T20:20:53.662Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude.json.tmp.44204.1765570853662
+2025-12-12T20:20:53.662Z [DEBUG] Preserving file permissions: 100666
+2025-12-12T20:20:53.667Z [DEBUG] Temp file written successfully, size: 53987 bytes
+2025-12-12T20:20:53.667Z [DEBUG] Applied original permissions to temp file
+2025-12-12T20:20:53.667Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude.json.tmp.44204.1765570853662 to C:\Users\Mughal Laptops\.claude.json
+2025-12-12T20:20:53.668Z [DEBUG] File C:\Users\Mughal Laptops\.claude.json written atomically
+2025-12-12T20:20:56.039Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults (1424.3ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=35972\").Pare
+2025-12-12T20:20:58.104Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults (1039.4ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=35972\").Pare
+2025-12-12T20:20:58.140Z [DEBUG] npm view failed with code 1
+2025-12-12T20:20:58.140Z [DEBUG] npm stderr: (empty)
+2025-12-12T20:21:04.347Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults (5217.4ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=35972\").Pare
+2025-12-12T20:21:04.373Z [DEBUG] Stream started - received first chunk
+2025-12-12T20:21:04.376Z [DEBUG] Stream started - received first chunk
+2025-12-12T20:21:06.401Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults (1051.2ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=35972\").Pare
+2025-12-12T20:21:07.893Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults (1039.2ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=35972\").Pare
+2025-12-12T20:21:10.822Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults (1054.0ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=35972\").Pare
+2025-12-12T20:21:10.842Z [DEBUG] [SLOW OPERATION DETECTED] fs.appendFileSync (6.8ms)
+2025-12-12T20:21:10.858Z [DEBUG] Getting matching hook commands for SubagentStop with query: undefined
+2025-12-12T20:21:10.858Z [DEBUG] Found 0 hook matchers in settings
+2025-12-12T20:21:10.858Z [DEBUG] Matched 0 unique hooks for query "no match query" (0 before deduplication)
+2025-12-12T20:21:10.876Z [DEBUG] Getting matching hook commands for SubagentStop with query: undefined
+2025-12-12T20:21:10.876Z [DEBUG] Found 0 hook matchers in settings
+2025-12-12T20:21:10.876Z [DEBUG] Matched 0 unique hooks for query "no match query" (0 before deduplication)
+2025-12-12T20:21:12.875Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults (1045.9ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=35972\").Pare
+2025-12-12T20:21:14.929Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults (1038.8ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=35972\").Pare
+2025-12-12T20:21:16.970Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults (1013.7ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=35972\").Pare
+2025-12-12T20:21:19.034Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults (1050.4ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=35972\").Pare
+2025-12-12T20:21:21.097Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults (1040.4ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=35972\").Pare
+2025-12-12T20:21:24.943Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults (2809.8ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=35972\").Pare
+2025-12-12T20:21:26.990Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults (1015.5ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=35972\").Pare
+2025-12-12T20:21:30.562Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults (2558.8ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=35972\").Pare
+2025-12-12T20:21:30.897Z [ERROR] AxiosError: AxiosError: timeout of 5000ms exceeded
+    at Vz.<anonymous> (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:57:10436)
+    at Vz.emit (node:events:508:28)
+    at Vz.emit (node:domain:489:12)
+    at Timeout.<anonymous> (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:56:5600)
+    at listOnTimeout (node:internal/timers:605:17)
+    at process.processTimers (node:internal/timers:541:7)
+    at qKA.request (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:59:2130)
+    at async xJ0 (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:4593:4053)
+2025-12-12T20:21:32.628Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults (1023.8ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=35972\").Pare
+2025-12-12T20:21:34.693Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults (1039.9ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=35972\").Pare
+2025-12-12T20:21:36.722Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults (1019.3ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=35972\").Pare
+2025-12-12T21:09:31.564Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2025-12-12T21:09:31.564Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2025-12-12T21:09:31.565Z [DEBUG] Hooks: Found 0 total hooks in registry
+2025-12-12T21:09:31.565Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2025-12-12T21:09:32.228Z [DEBUG] [TeammateMailbox] getTeammateMailboxAttachments called: envAgentName=undefined, isTeamLead=false, resolved agentName=undefined, teamName=undefined
+2025-12-12T21:09:32.228Z [DEBUG] [TeammateMailbox] Not checking inbox - not a teammate or team lead
+2025-12-12T21:09:33.088Z [DEBUG] Getting matching hook commands for UserPromptSubmit with query: undefined
+2025-12-12T21:09:33.088Z [DEBUG] Found 0 hook matchers in settings
+2025-12-12T21:09:33.088Z [DEBUG] Matched 0 unique hooks for query "no match query" (0 before deduplication)
+2025-12-12T21:09:33.093Z [DEBUG] FileHistory: Added snapshot for 218165b7-2cec-4bb7-895a-c512005ff606, tracking 0 files
+2025-12-12T21:09:33.251Z [DEBUG] Total plugin output styles loaded: 0
+2025-12-12T21:09:34.550Z [DEBUG] Stream started - received first chunk
+2025-12-12T21:09:36.279Z [DEBUG] Stream started - received first chunk
+2025-12-12T21:09:48.861Z [DEBUG] executePreToolHooks called for tool: Write
+2025-12-12T21:09:48.873Z [DEBUG] Getting matching hook commands for PreToolUse with query: Write
+2025-12-12T21:09:48.873Z [DEBUG] Found 0 hook matchers in settings
+2025-12-12T21:09:48.873Z [DEBUG] Matched 0 unique hooks for query "Write" (0 before deduplication)
+2025-12-12T21:09:53.111Z [DEBUG] Permission suggestions for Write: [
+  {
+    "type": "setMode",
+    "mode": "acceptEdits",
+    "destination": "session"
+  }
+]
+2025-12-12T21:09:53.710Z [DEBUG] executePermissionRequestHooks called for tool: Write
+2025-12-12T21:09:54.333Z [DEBUG] Getting matching hook commands for PermissionRequest with query: Write
+2025-12-12T21:09:54.333Z [DEBUG] Found 0 hook matchers in settings
+2025-12-12T21:09:54.333Z [DEBUG] Matched 0 unique hooks for query "Write" (0 before deduplication)
+2025-12-12T21:09:59.730Z [DEBUG] Getting matching hook commands for Notification with query: permission_prompt
+2025-12-12T21:09:59.730Z [DEBUG] Found 0 hook matchers in settings
+2025-12-12T21:09:59.731Z [DEBUG] Matched 0 unique hooks for query "permission_prompt" (0 before deduplication)
+2025-12-12T21:10:00.920Z [DEBUG] AutoUpdaterWrapper: Installation type: npm-global
+2025-12-12T21:10:01.052Z [DEBUG] FileHistory: Tracked file modification for C:\Users\Mughal Laptops\.claude-code-router\Markdown-formatting\umer.md
+2025-12-12T21:10:01.129Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude-code-router\Markdown-formatting\umer.md.tmp.44204.1765573801129
+2025-12-12T21:10:01.133Z [DEBUG] Temp file written successfully, size: 305 bytes
+2025-12-12T21:10:01.133Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude-code-router\Markdown-formatting\umer.md.tmp.44204.1765573801129 to C:\Users\Mughal Laptops\.claude-code-router\Markdown-formatting\umer.md
+2025-12-12T21:10:01.134Z [DEBUG] File C:\Users\Mughal Laptops\.claude-code-router\Markdown-formatting\umer.md written atomically
+2025-12-12T21:10:01.168Z [DEBUG] Getting matching hook commands for PostToolUse with query: Write
+2025-12-12T21:10:01.168Z [DEBUG] Found 0 hook matchers in settings
+2025-12-12T21:10:01.168Z [DEBUG] Matched 0 unique hooks for query "Write" (0 before deduplication)
+2025-12-12T21:10:01.264Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2025-12-12T21:10:01.264Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2025-12-12T21:10:01.265Z [DEBUG] Hooks: Found 0 total hooks in registry
+2025-12-12T21:10:01.265Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2025-12-12T21:10:02.898Z [DEBUG] [TeammateMailbox] getTeammateMailboxAttachments called: envAgentName=undefined, isTeamLead=false, resolved agentName=undefined, teamName=undefined
+2025-12-12T21:10:02.898Z [DEBUG] [TeammateMailbox] Not checking inbox - not a teammate or team lead
+2025-12-12T21:10:05.911Z [DEBUG] Stream started - received first chunk
+2025-12-12T21:10:08.907Z [DEBUG] Getting matching hook commands for Stop with query: undefined
+2025-12-12T21:10:08.907Z [DEBUG] Found 0 hook matchers in settings
+2025-12-12T21:10:08.907Z [DEBUG] Matched 0 unique hooks for query "no match query" (0 before deduplication)
+2025-12-12T21:10:09.103Z [DEBUG] [SLOW OPERATION DETECTED] fs.appendFileSync (5.8ms)
+2025-12-12T21:10:09.266Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude.json.tmp.44204.1765573809266
+2025-12-12T21:10:09.266Z [DEBUG] Preserving file permissions: 100666
+2025-12-12T21:10:09.269Z [DEBUG] Temp file written successfully, size: 53987 bytes
+2025-12-12T21:10:09.269Z [DEBUG] Applied original permissions to temp file
+2025-12-12T21:10:09.269Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude.json.tmp.44204.1765573809266 to C:\Users\Mughal Laptops\.claude.json
+2025-12-12T21:10:09.271Z [DEBUG] File C:\Users\Mughal Laptops\.claude.json written atomically

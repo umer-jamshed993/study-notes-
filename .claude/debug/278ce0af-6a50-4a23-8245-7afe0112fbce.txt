@@ -1,0 +1,695 @@
+2025-12-18T23:32:00.846Z [DEBUG] Using bash path: "C:\Program Files\Git\bin\bash.exe"
+2025-12-18T23:32:00.889Z [DEBUG] [LSP MANAGER] initializeLspServerManager() called
+2025-12-18T23:32:00.889Z [DEBUG] [LSP MANAGER] Created manager instance, state=pending
+2025-12-18T23:32:00.889Z [DEBUG] [LSP MANAGER] Starting async initialization (generation 1)
+2025-12-18T23:32:00.894Z [DEBUG] LSP server manager initialized successfully
+2025-12-18T23:32:00.894Z [DEBUG] LSP notification handlers registered successfully for all 0 server(s)
+2025-12-18T23:32:00.910Z [DEBUG] Found 0 plugins (0 enabled, 0 disabled)
+2025-12-18T23:32:00.929Z [DEBUG] Stats cache is up to date
+2025-12-18T23:32:00.940Z [DEBUG] Loading skills from directories: managed=C:\ProgramData\ClaudeCode\.claude\skills, user=C:\Users\Mughal Laptops\.claude\skills, project=[]
+2025-12-18T23:32:00.962Z [DEBUG] installed_plugins.json doesn't exist, returning empty V2 object
+2025-12-18T23:32:01.038Z [DEBUG] Creating shell snapshot for bash (C:\Program Files\Git\bin\bash.exe)
+2025-12-18T23:32:01.039Z [DEBUG] Looking for shell config file: C:\Users\Mughal Laptops\.bashrc
+2025-12-18T23:32:01.039Z [DEBUG] Shell config file not found: C:\Users\Mughal Laptops\.bashrc, creating snapshot with Claude Code defaults only
+2025-12-18T23:32:01.039Z [DEBUG] Snapshots directory: C:\Users\Mughal Laptops\.claude\shell-snapshots
+2025-12-18T23:32:01.064Z [DEBUG] Creating snapshot at: C:\Users\Mughal Laptops\.claude\shell-snapshots\snapshot-bash-1766100721039-j0fxla.sh
+2025-12-18T23:32:01.064Z [DEBUG] Shell binary exists: true
+2025-12-18T23:32:01.064Z [DEBUG] Execution timeout: 10000ms
+2025-12-18T23:32:01.157Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude\todos\278ce0af-6a50-4a23-8245-7afe0112fbce-agent-278ce0af-6a50-4a23-8245-7afe0112fbce.json.tmp.10588.1766100721157
+2025-12-18T23:32:01.160Z [DEBUG] Temp file written successfully, size: 2 bytes
+2025-12-18T23:32:01.160Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude\todos\278ce0af-6a50-4a23-8245-7afe0112fbce-agent-278ce0af-6a50-4a23-8245-7afe0112fbce.json.tmp.10588.1766100721157 to C:\Users\Mughal Laptops\.claude\todos\278ce0af-6a50-4a23-8245-7afe0112fbce-agent-278ce0af-6a50-4a23-8245-7afe0112fbce.json
+2025-12-18T23:32:01.162Z [DEBUG] File C:\Users\Mughal Laptops\.claude\todos\278ce0af-6a50-4a23-8245-7afe0112fbce-agent-278ce0af-6a50-4a23-8245-7afe0112fbce.json written atomically
+2025-12-18T23:32:01.315Z [DEBUG] getPluginSkills: Processing 0 enabled plugins
+2025-12-18T23:32:01.315Z [DEBUG] Total plugin skills loaded: 0
+2025-12-18T23:32:01.315Z [DEBUG] Total plugin commands loaded: 0
+2025-12-18T23:32:01.316Z [DEBUG] Registered 0 hooks from 0 plugins
+2025-12-18T23:32:01.335Z [DEBUG] Loaded 0 unique skills (managed: 0, user: 0, project: 0, duplicates removed: 0)
+2025-12-18T23:32:01.399Z [DEBUG] getSkills returning: 0 skill dir commands, 0 plugin skills
+2025-12-18T23:32:01.404Z [DEBUG] Total plugin agents loaded: 0
+2025-12-18T23:32:01.494Z [ERROR] Error: Error: getaddrinfo ENOTFOUND api.anthropic.com
+    at T3A.from (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:43:15224)
+    at FU.<anonymous> (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:57:10016)
+    at FU.emit (node:events:508:28)
+    at FU.emit (node:domain:489:12)
+    at rw1.<computed> (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:56:3432)
+    at ClientRequest.emit (node:events:508:28)
+    at ClientRequest.emit (node:domain:489:12)
+    at emitErrorEvent (node:_http_client:108:11)
+    at TLSSocket.socketErrorListener (node:_http_client:575:5)
+    at TLSSocket.emit (node:events:508:28)
+    at MzA.request (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:59:2130)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async aC2 (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:1798:3609)
+2025-12-18T23:32:01.512Z [DEBUG] Git remote URL: null
+2025-12-18T23:32:01.512Z [DEBUG] No git remote URL found
+2025-12-18T23:32:01.512Z [DEBUG] Not in a GitHub repository, skipping path mapping update
+2025-12-18T23:32:01.520Z [DEBUG] Ripgrep first use test: PASSED (mode=builtin, path=C:\Users\Mughal Laptops\AppData\Roaming\npm\node_modules\@anthropic-ai\claude-code\vendor\ripgrep\x64-win32\rg.exe)
+2025-12-18T23:32:01.874Z [ERROR] Failed to refresh marketplace claude-plugins-official: Failed to clone marketplace repository: SSH authentication failed. Please ensure your SSH keys are configured for GitHub, or use an HTTPS URL instead.
+
+Original error: Cloning into 'C:\Users\Mughal Laptops\.claude\plugins\marketplaces\claude-plugins-official'...
+ssh: Could not resolve hostname github.com: Name or service not known
+fatal: Could not read from remote repository.
+
+Please make sure you have the correct access rights
+and the repository exists.
+2025-12-18T23:32:01.874Z [WARN] Plugin autoupdate: failed to refresh marketplace claude-plugins-official: Failed to refresh marketplace 'claude-plugins-official': Failed to clone marketplace repository: SSH authentication failed. Please ensure your SSH keys are configured for GitHub, or use an HTTPS URL instead.
+
+Original error: Cloning into 'C:\Users\Mughal Laptops\.claude\plugins\marketplaces\claude-plugins-official'...
+ssh: Could not resolve hostname github.com: Name or service not known
+fatal: Could not read from remote repository.
+
+Please make sure you have the correct access rights
+and the repository exists.
+2025-12-18T23:32:01.874Z [DEBUG] Plugin autoupdate: checking installed plugins
+2025-12-18T23:32:02.237Z [DEBUG] Shell snapshot created successfully (351 bytes)
+2025-12-18T23:32:03.427Z [DEBUG] Failed to fetch Grove notice config: Error: getaddrinfo ENOTFOUND api.anthropic.com
+2025-12-18T23:32:03.477Z [DEBUG] [SLOW OPERATION DETECTED] fs.existsSync (8.2ms)
+2025-12-18T23:32:03.570Z [DEBUG] Initialized versioned plugins system with 0 plugins
+2025-12-18T23:32:03.575Z [DEBUG] [ColorDiff] Not in bundled mode, using JS fallback
+2025-12-18T23:32:03.595Z [DEBUG] [SLOW OPERATION DETECTED] fs.copyFileSync (5.3ms)
+2025-12-18T23:32:03.596Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude.json.tmp.10588.1766100723596
+2025-12-18T23:32:03.596Z [DEBUG] Preserving file permissions: 100666
+2025-12-18T23:32:03.599Z [DEBUG] Temp file written successfully, size: 57203 bytes
+2025-12-18T23:32:03.599Z [DEBUG] Applied original permissions to temp file
+2025-12-18T23:32:03.599Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude.json.tmp.10588.1766100723596 to C:\Users\Mughal Laptops\.claude.json
+2025-12-18T23:32:03.601Z [DEBUG] File C:\Users\Mughal Laptops\.claude.json written atomically
+2025-12-18T23:32:03.623Z [DEBUG] Skipping SessionStart:startup hook execution - workspace trust not accepted
+2025-12-18T23:32:03.723Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude.json.tmp.10588.1766100723723
+2025-12-18T23:32:03.723Z [DEBUG] Preserving file permissions: 100666
+2025-12-18T23:32:03.725Z [DEBUG] Temp file written successfully, size: 57130 bytes
+2025-12-18T23:32:03.726Z [DEBUG] Applied original permissions to temp file
+2025-12-18T23:32:03.726Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude.json.tmp.10588.1766100723723 to C:\Users\Mughal Laptops\.claude.json
+2025-12-18T23:32:03.727Z [DEBUG] File C:\Users\Mughal Laptops\.claude.json written atomically
+2025-12-18T23:32:03.739Z [DEBUG] Official marketplace auto-install skipped: already_attempted
+2025-12-18T23:32:03.739Z [DEBUG] performStartupChecks called
+2025-12-18T23:32:03.740Z [DEBUG] Trust not accepted for current directory - skipping plugin installations
+2025-12-18T23:32:03.805Z [DEBUG] AutoUpdaterWrapper: Installation type: npm-global
+2025-12-18T23:32:04.374Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults_DEPRECATED (561.9ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=11140\").Pare
+2025-12-18T23:32:04.868Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults_DEPRECATED (494.4ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=10236\").Pare
+2025-12-18T23:32:04.869Z [DEBUG] Loaded plugins - Enabled: 0, Disabled: 0, Commands: 0, Agents: 0, Errors: 0
+2025-12-18T23:32:04.884Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude.json.tmp.10588.1766100724884
+2025-12-18T23:32:04.885Z [DEBUG] Preserving file permissions: 100666
+2025-12-18T23:32:04.890Z [DEBUG] [SLOW OPERATION DETECTED] fs.writeFileSync (5.7ms)
+2025-12-18T23:32:04.890Z [DEBUG] Temp file written successfully, size: 57130 bytes
+2025-12-18T23:32:04.891Z [DEBUG] Applied original permissions to temp file
+2025-12-18T23:32:04.891Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude.json.tmp.10588.1766100724884 to C:\Users\Mughal Laptops\.claude.json
+2025-12-18T23:32:04.892Z [DEBUG] File C:\Users\Mughal Laptops\.claude.json written atomically
+2025-12-18T23:32:04.913Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude.json.tmp.10588.1766100724913
+2025-12-18T23:32:04.913Z [DEBUG] Preserving file permissions: 100666
+2025-12-18T23:32:04.915Z [DEBUG] Temp file written successfully, size: 57203 bytes
+2025-12-18T23:32:04.916Z [DEBUG] Applied original permissions to temp file
+2025-12-18T23:32:04.916Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude.json.tmp.10588.1766100724913 to C:\Users\Mughal Laptops\.claude.json
+2025-12-18T23:32:04.916Z [DEBUG] File C:\Users\Mughal Laptops\.claude.json written atomically
+2025-12-18T23:32:04.971Z [DEBUG] Skills and commands included in Skill tool:
+2025-12-18T23:32:04.972Z [DEBUG] Slash commands included in SlashCommand tool:
+2025-12-18T23:32:04.987Z [DEBUG] Skipping SubagentStart:Explore hook execution - workspace trust not accepted
+2025-12-18T23:32:05.022Z [DEBUG] Skipping SubagentStart:Plan hook execution - workspace trust not accepted
+2025-12-18T23:32:05.172Z [DEBUG] MCP server "ide": Starting connection with timeout of 30000ms
+2025-12-18T23:32:05.210Z [DEBUG] Summarizing all 8 messages (~0 tokens)
+2025-12-18T23:32:05.265Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude.json.tmp.10588.1766100725265
+2025-12-18T23:32:05.266Z [DEBUG] Preserving file permissions: 100666
+2025-12-18T23:32:05.268Z [DEBUG] Temp file written successfully, size: 57203 bytes
+2025-12-18T23:32:05.268Z [DEBUG] Applied original permissions to temp file
+2025-12-18T23:32:05.268Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude.json.tmp.10588.1766100725265 to C:\Users\Mughal Laptops\.claude.json
+2025-12-18T23:32:05.270Z [DEBUG] File C:\Users\Mughal Laptops\.claude.json written atomically
+2025-12-18T23:32:05.290Z [ERROR] Error streaming, falling back to non-streaming mode: Connection error.
+2025-12-18T23:32:05.317Z [DEBUG] MCP server "ide": Successfully connected to ws-ide server in 156ms
+2025-12-18T23:32:05.317Z [DEBUG] MCP server "ide": Connection established with capabilities: {"hasTools":true,"hasPrompts":false,"hasResources":false,"serverVersion":{"name":"Claude Code VSCode MCP","version":"2.0.62"}}
+2025-12-18T23:32:05.384Z [DEBUG] [SLOW OPERATION DETECTED] fs.writeFileSync (7.4ms)
+2025-12-18T23:32:05.485Z [ERROR] Error streaming, falling back to non-streaming mode: Connection error.
+2025-12-18T23:32:05.500Z [ERROR] Error streaming, falling back to non-streaming mode: Connection error.
+2025-12-18T23:32:05.594Z [ERROR] Error: Error: Connection error.
+    at jT.makeRequest (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:807:4542)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:957:4004
+    at async file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:957:2263
+    at async C23 (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:956:16947)
+    at async IPB (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:957:2196)
+    at async myA (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:2106:52)
+    at async yY1 (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:2106:261)
+    at async CN2 (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:2116:530)
+2025-12-18T23:32:06.418Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults_DEPRECATED (584.1ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=11140\").Pare
+2025-12-18T23:32:06.861Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults_DEPRECATED (443.5ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=10236\").Pare
+2025-12-18T23:32:06.970Z [ERROR] Error: Error: 1P event logging: 59 events failed to export
+    at wm1.queueFailedEvents (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:91172)
+    at wm1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:90268)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2025-12-18T23:32:06.971Z [ERROR] Error: Error: {"stack":"Error: Failed to export 59 events\n    at wm1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:90359)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)","message":"Failed to export 59 events","name":"Error"}
+    at gI0.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:1632:35485)
+    at sh1.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:33374)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:64748
+    at h98 (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:65294)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:193:20030
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2025-12-18T23:32:08.996Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2025-12-18T23:32:08.996Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2025-12-18T23:32:08.996Z [DEBUG] Hooks: Found 0 total hooks in registry
+2025-12-18T23:32:08.996Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2025-12-18T23:32:09.561Z [DEBUG] Skipping UserPromptSubmit hook execution - workspace trust not accepted
+2025-12-18T23:32:09.601Z [DEBUG] FileHistory: Added snapshot for 998c9b1b-1873-4ee5-bf45-f184d3e8e87d, tracking 0 files
+2025-12-18T23:32:09.642Z [DEBUG] MCP server "ide": Calling MCP tool: closeAllDiffTabs
+2025-12-18T23:32:09.724Z [DEBUG] Total plugin output styles loaded: 0
+2025-12-18T23:32:09.742Z [ERROR] Error streaming, falling back to non-streaming mode: Connection error.
+2025-12-18T23:32:09.753Z [DEBUG] MCP server "ide": Tool 'closeAllDiffTabs' completed successfully in 111ms
+2025-12-18T23:32:09.793Z [ERROR] Error streaming, falling back to non-streaming mode: Connection error.
+2025-12-18T23:32:10.131Z [DEBUG] npm view failed with code 1
+2025-12-18T23:32:10.131Z [DEBUG] npm stderr: (empty)
+2025-12-18T23:32:12.005Z [ERROR] Error: Error: 1P event logging: 59 events failed to export
+    at wm1.queueFailedEvents (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:91172)
+    at wm1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:90268)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2025-12-18T23:32:12.005Z [ERROR] Error: Error: {"stack":"Error: Failed to export 59 events\n    at wm1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:90359)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)","message":"Failed to export 59 events","name":"Error"}
+    at gI0.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:1632:35485)
+    at sh1.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:33374)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:64748
+    at h98 (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:65294)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:193:20030
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2025-12-18T23:32:18.685Z [ERROR] Error: Error: 1P event logging: 18 events failed to export
+    at wm1.queueFailedEvents (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:91172)
+    at wm1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:90268)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2025-12-18T23:32:18.685Z [ERROR] Error: Error: {"stack":"Error: Failed to export 18 events\n    at wm1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:90359)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)","message":"Failed to export 18 events","name":"Error"}
+    at gI0.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:1632:35485)
+    at sh1.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:33374)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:64748
+    at h98 (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:65294)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:193:20030
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2025-12-18T23:32:23.612Z [ERROR] Error in non-streaming fallback: Request was aborted.
+2025-12-18T23:32:23.613Z [ERROR] Error: Error: Request was aborted.
+    at AbortSignal.Y (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:1295:9467)
+    at [nodejs.internal.kHybridDispatch] (node:internal/event_target:845:20)
+    at AbortSignal.dispatchEvent (node:internal/event_target:778:26)
+    at runAbort (node:internal/abort_controller:488:10)
+    at abortSignal (node:internal/abort_controller:459:3)
+    at AbortController.abort (node:internal/abort_controller:507:5)
+    at EO (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:2743:56470)
+    at Object.current (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:2655:5678)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:340:2516
+    at Ci.J (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:340:3364)
+2025-12-18T23:32:23.775Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude.json.tmp.10588.1766100743775
+2025-12-18T23:32:23.775Z [DEBUG] Preserving file permissions: 100666
+2025-12-18T23:32:23.778Z [DEBUG] Temp file written successfully, size: 57203 bytes
+2025-12-18T23:32:23.778Z [DEBUG] Applied original permissions to temp file
+2025-12-18T23:32:23.778Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude.json.tmp.10588.1766100743775 to C:\Users\Mughal Laptops\.claude.json
+2025-12-18T23:32:23.780Z [DEBUG] File C:\Users\Mughal Laptops\.claude.json written atomically
+2025-12-18T23:32:23.802Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude.json.tmp.10588.1766100743802
+2025-12-18T23:32:23.802Z [DEBUG] Preserving file permissions: 100666
+2025-12-18T23:32:23.804Z [DEBUG] Temp file written successfully, size: 57203 bytes
+2025-12-18T23:32:23.805Z [DEBUG] Applied original permissions to temp file
+2025-12-18T23:32:23.805Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude.json.tmp.10588.1766100743802 to C:\Users\Mughal Laptops\.claude.json
+2025-12-18T23:32:23.806Z [DEBUG] File C:\Users\Mughal Laptops\.claude.json written atomically
+2025-12-18T23:32:23.820Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude.json.tmp.10588.1766100743820
+2025-12-18T23:32:23.820Z [DEBUG] Preserving file permissions: 100666
+2025-12-18T23:32:23.822Z [DEBUG] Temp file written successfully, size: 57203 bytes
+2025-12-18T23:32:23.823Z [DEBUG] Applied original permissions to temp file
+2025-12-18T23:32:23.823Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude.json.tmp.10588.1766100743820 to C:\Users\Mughal Laptops\.claude.json
+2025-12-18T23:32:23.823Z [DEBUG] File C:\Users\Mughal Laptops\.claude.json written atomically
+2025-12-18T23:32:28.493Z [ERROR] Error: Error: 1P event logging: 15 events failed to export
+    at wm1.queueFailedEvents (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:91172)
+    at wm1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:90268)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2025-12-18T23:32:28.494Z [ERROR] Error: Error: {"stack":"Error: Failed to export 15 events\n    at wm1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:90359)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)","message":"Failed to export 15 events","name":"Error"}
+    at gI0.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:1632:35485)
+    at sh1.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:33374)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:64748
+    at h98 (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:65294)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:193:20030
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2025-12-18T23:32:38.634Z [ERROR] Error: Error: getaddrinfo ENOTFOUND http-intake.logs.datadoghq.com
+    at T3A.from (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:43:15224)
+    at FU.<anonymous> (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:57:10016)
+    at FU.emit (node:events:520:35)
+    at FU.emit (node:domain:489:12)
+    at rw1.<computed> (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:56:3432)
+    at ClientRequest.emit (node:events:520:35)
+    at ClientRequest.emit (node:domain:489:12)
+    at emitErrorEvent (node:_http_client:108:11)
+    at TLSSocket.socketErrorListener (node:_http_client:575:5)
+    at TLSSocket.emit (node:events:508:28)
+    at MzA.request (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:59:2130)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async V_0 (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:4928:4053)
+2025-12-18T23:32:45.701Z [ERROR] Error: Error: 1P event logging: 10 events failed to export
+    at wm1.queueFailedEvents (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:91172)
+    at wm1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:90268)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2025-12-18T23:32:45.701Z [ERROR] Error: Error: {"stack":"Error: Failed to export 10 events\n    at wm1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:90359)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)","message":"Failed to export 10 events","name":"Error"}
+    at gI0.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:1632:35485)
+    at sh1.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:33374)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:64748
+    at h98 (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:65294)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:193:20030
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2025-12-18T23:33:18.827Z [ERROR] Error: Error: 1P event logging: 3 events failed to export
+    at wm1.queueFailedEvents (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:91172)
+    at wm1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:90268)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2025-12-18T23:33:18.828Z [ERROR] Error: Error: {"stack":"Error: Failed to export 3 events\n    at wm1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:90359)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)","message":"Failed to export 3 events","name":"Error"}
+    at gI0.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:1632:35485)
+    at sh1.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:33374)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:64748
+    at h98 (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:65294)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:193:20030
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2025-12-18T23:33:23.729Z [DEBUG] Skipping Notification:idle_prompt hook execution - workspace trust not accepted
+2025-12-18T23:33:25.502Z [ERROR] Error: Error: 1P event logging: 8 events failed to export
+    at wm1.queueFailedEvents (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:91172)
+    at wm1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:90268)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2025-12-18T23:33:25.503Z [ERROR] Error: Error: {"stack":"Error: Failed to export 8 events\n    at wm1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:90359)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)","message":"Failed to export 8 events","name":"Error"}
+    at gI0.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:1632:35485)
+    at sh1.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:33374)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:64748
+    at h98 (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:65294)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:193:20030
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2025-12-18T23:33:40.261Z [DEBUG] MCP server "ide": Calling MCP tool: getDiagnostics
+2025-12-18T23:33:40.261Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2025-12-18T23:33:40.261Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2025-12-18T23:33:40.261Z [DEBUG] Hooks: Found 0 total hooks in registry
+2025-12-18T23:33:40.261Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2025-12-18T23:33:40.267Z [DEBUG] MCP server "ide": Tool 'getDiagnostics' completed successfully in 7ms
+2025-12-18T23:33:40.288Z [DEBUG] Skipping UserPromptSubmit hook execution - workspace trust not accepted
+2025-12-18T23:33:40.297Z [DEBUG] FileHistory: Making snapshot for message 237c7dae-cc97-48b0-bcc7-591535b2dbf4
+2025-12-18T23:33:40.297Z [DEBUG] FileHistory: Added snapshot for 237c7dae-cc97-48b0-bcc7-591535b2dbf4, tracking 0 files
+2025-12-18T23:33:40.348Z [DEBUG] MCP server "ide": Calling MCP tool: closeAllDiffTabs
+2025-12-18T23:33:40.437Z [ERROR] Error streaming, falling back to non-streaming mode: Connection error.
+2025-12-18T23:33:40.450Z [DEBUG] MCP server "ide": Tool 'closeAllDiffTabs' completed successfully in 102ms
+2025-12-18T23:33:40.535Z [ERROR] Error streaming, falling back to non-streaming mode: Connection error.
+2025-12-18T23:33:45.273Z [ERROR] Error: Error: 1P event logging: 38 events failed to export
+    at wm1.queueFailedEvents (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:91172)
+    at wm1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:90268)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2025-12-18T23:33:45.274Z [ERROR] Error: Error: {"stack":"Error: Failed to export 38 events\n    at wm1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:90359)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)","message":"Failed to export 38 events","name":"Error"}
+    at gI0.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:1632:35485)
+    at sh1.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:33374)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:64748
+    at h98 (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:65294)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:193:20030
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2025-12-18T23:33:48.273Z [ERROR] Error in non-streaming fallback: Request was aborted.
+2025-12-18T23:33:48.274Z [ERROR] Error: Error: Request was aborted.
+    at AbortSignal.Y (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:1295:9467)
+    at [nodejs.internal.kHybridDispatch] (node:internal/event_target:845:20)
+    at AbortSignal.dispatchEvent (node:internal/event_target:778:26)
+    at runAbort (node:internal/abort_controller:488:10)
+    at abortSignal (node:internal/abort_controller:459:3)
+    at AbortController.abort (node:internal/abort_controller:507:5)
+    at EO (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:2743:56470)
+    at Object.current (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:2655:5678)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:340:2516
+    at Ci.J (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:340:3364)
+2025-12-18T23:33:48.413Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude.json.tmp.10588.1766100828412
+2025-12-18T23:33:48.413Z [DEBUG] Preserving file permissions: 100666
+2025-12-18T23:33:48.415Z [DEBUG] Temp file written successfully, size: 57203 bytes
+2025-12-18T23:33:48.416Z [DEBUG] Applied original permissions to temp file
+2025-12-18T23:33:48.416Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude.json.tmp.10588.1766100828412 to C:\Users\Mughal Laptops\.claude.json
+2025-12-18T23:33:48.417Z [DEBUG] File C:\Users\Mughal Laptops\.claude.json written atomically
+2025-12-18T23:33:48.449Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude.json.tmp.10588.1766100828449
+2025-12-18T23:33:48.449Z [DEBUG] Preserving file permissions: 100666
+2025-12-18T23:33:48.451Z [DEBUG] Temp file written successfully, size: 57203 bytes
+2025-12-18T23:33:48.451Z [DEBUG] Applied original permissions to temp file
+2025-12-18T23:33:48.451Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude.json.tmp.10588.1766100828449 to C:\Users\Mughal Laptops\.claude.json
+2025-12-18T23:33:48.453Z [DEBUG] File C:\Users\Mughal Laptops\.claude.json written atomically
+2025-12-18T23:33:48.467Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude.json.tmp.10588.1766100828467
+2025-12-18T23:33:48.467Z [DEBUG] Preserving file permissions: 100666
+2025-12-18T23:33:48.470Z [DEBUG] Temp file written successfully, size: 57203 bytes
+2025-12-18T23:33:48.470Z [DEBUG] Applied original permissions to temp file
+2025-12-18T23:33:48.470Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude.json.tmp.10588.1766100828467 to C:\Users\Mughal Laptops\.claude.json
+2025-12-18T23:33:48.471Z [DEBUG] File C:\Users\Mughal Laptops\.claude.json written atomically
+2025-12-18T23:33:52.029Z [ERROR] Error: Error: 1P event logging: 10 events failed to export
+    at wm1.queueFailedEvents (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:91172)
+    at wm1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:90268)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2025-12-18T23:33:52.030Z [ERROR] Error: Error: {"stack":"Error: Failed to export 10 events\n    at wm1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:90359)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)","message":"Failed to export 10 events","name":"Error"}
+    at gI0.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:1632:35485)
+    at sh1.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:33374)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:64748
+    at h98 (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:65294)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:193:20030
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2025-12-18T23:33:58.672Z [ERROR] Error: Error: 1P event logging: 7 events failed to export
+    at wm1.queueFailedEvents (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:91172)
+    at wm1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:90268)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2025-12-18T23:33:58.672Z [ERROR] Error: Error: {"stack":"Error: Failed to export 7 events\n    at wm1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:90359)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)","message":"Failed to export 7 events","name":"Error"}
+    at gI0.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:1632:35485)
+    at sh1.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:33374)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:64748
+    at h98 (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:65294)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:193:20030
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2025-12-18T23:34:03.297Z [ERROR] Error: Error: getaddrinfo ENOTFOUND http-intake.logs.datadoghq.com
+    at T3A.from (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:43:15224)
+    at FU.<anonymous> (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:57:10016)
+    at FU.emit (node:events:520:35)
+    at FU.emit (node:domain:489:12)
+    at rw1.<computed> (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:56:3432)
+    at ClientRequest.emit (node:events:520:35)
+    at ClientRequest.emit (node:domain:489:12)
+    at emitErrorEvent (node:_http_client:108:11)
+    at TLSSocket.socketErrorListener (node:_http_client:575:5)
+    at TLSSocket.emit (node:events:508:28)
+    at MzA.request (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:59:2130)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async V_0 (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:4928:4053)
+2025-12-18T23:34:04.737Z [ERROR] Error: Error: 1P event logging: 2 events failed to export
+    at wm1.queueFailedEvents (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:91172)
+    at wm1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:90268)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2025-12-18T23:34:04.738Z [ERROR] Error: Error: {"stack":"Error: Failed to export 2 events\n    at wm1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:90359)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)","message":"Failed to export 2 events","name":"Error"}
+    at gI0.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:1632:35485)
+    at sh1.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:33374)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:64748
+    at h98 (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:65294)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:193:20030
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2025-12-18T23:34:19.851Z [ERROR] Error: Error: 1P event logging: 2 events failed to export
+    at wm1.queueFailedEvents (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:91172)
+    at wm1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:90268)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2025-12-18T23:34:19.852Z [ERROR] Error: Error: {"stack":"Error: Failed to export 2 events\n    at wm1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:90359)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)","message":"Failed to export 2 events","name":"Error"}
+    at gI0.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:1632:35485)
+    at sh1.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:33374)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:64748
+    at h98 (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:65294)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:193:20030
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2025-12-18T23:34:27.383Z [ERROR] Error: Error: 1P event logging: 3 events failed to export
+    at wm1.queueFailedEvents (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:91172)
+    at wm1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:90268)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2025-12-18T23:34:27.384Z [ERROR] Error: Error: {"stack":"Error: Failed to export 3 events\n    at wm1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:90359)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)","message":"Failed to export 3 events","name":"Error"}
+    at gI0.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:1632:35485)
+    at sh1.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:33374)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:64748
+    at h98 (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:65294)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:193:20030
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2025-12-18T23:34:35.085Z [ERROR] Error: Error: 1P event logging: 5 events failed to export
+    at wm1.queueFailedEvents (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:91172)
+    at wm1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:90268)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2025-12-18T23:34:35.086Z [ERROR] Error: Error: {"stack":"Error: Failed to export 5 events\n    at wm1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:90359)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)","message":"Failed to export 5 events","name":"Error"}
+    at gI0.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:1632:35485)
+    at sh1.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:33374)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:64748
+    at h98 (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:65294)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:193:20030
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2025-12-18T23:34:42.889Z [ERROR] Error: Error: 1P event logging: 2 events failed to export
+    at wm1.queueFailedEvents (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:91172)
+    at wm1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:90268)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2025-12-18T23:34:42.889Z [ERROR] Error: Error: {"stack":"Error: Failed to export 2 events\n    at wm1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:90359)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)","message":"Failed to export 2 events","name":"Error"}
+    at gI0.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:1632:35485)
+    at sh1.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:33374)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:64748
+    at h98 (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:65294)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:193:20030
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2025-12-18T23:34:48.384Z [DEBUG] Skipping Notification:idle_prompt hook execution - workspace trust not accepted
+2025-12-18T23:34:53.007Z [ERROR] Error: Error: 1P event logging: 3 events failed to export
+    at wm1.queueFailedEvents (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:91172)
+    at wm1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:90268)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2025-12-18T23:34:53.007Z [ERROR] Error: Error: {"stack":"Error: Failed to export 3 events\n    at wm1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:90359)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)","message":"Failed to export 3 events","name":"Error"}
+    at gI0.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:1632:35485)
+    at sh1.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:33374)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:64748
+    at h98 (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:65294)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:193:20030
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2025-12-18T23:34:58.306Z [ERROR] Error in non-streaming fallback: Connection error.
+2025-12-18T23:34:58.307Z [ERROR] Connection error details: code=ENOTFOUND, message=getaddrinfo ENOTFOUND api.anthropic.com
+2025-12-18T23:34:58.307Z [ERROR] Error: Error: Connection error.
+    at jT.makeRequest (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:807:4542)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async PK9.J51.model (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:4653:6346)
+    at async J51 (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:1295:19528)
+    at async PK9 (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:4653:6498)
+    at async file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:4651:3799
+    at async kA0 (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:957:2038)
+    at async fVA (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:4651:3769)
+    at async rw (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:2123:3568)
+    at async j9A (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:2748:12390)
+2025-12-18T23:34:58.453Z [DEBUG] Skipping SubagentStop hook execution - workspace trust not accepted
+2025-12-18T23:35:02.804Z [ERROR] Error in non-streaming fallback: Connection error.
+2025-12-18T23:35:02.804Z [ERROR] Connection error details: code=ENOTFOUND, message=getaddrinfo ENOTFOUND api.anthropic.com
+2025-12-18T23:35:02.804Z [ERROR] Error: Error: Connection error.
+    at jT.makeRequest (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:807:4542)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async PK9.J51.model (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:4653:6346)
+    at async J51 (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:1295:19528)
+    at async PK9 (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:4653:6498)
+    at async file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:4651:3799
+    at async kA0 (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:957:2038)
+    at async fVA (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:4651:3769)
+    at async rw (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:2123:3568)
+    at async j9A (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:2748:12390)
+2025-12-18T23:35:02.903Z [DEBUG] Skipping SubagentStop hook execution - workspace trust not accepted
+2025-12-18T23:35:03.320Z [ERROR] Error: Error: 1P event logging: 10 events failed to export
+    at wm1.queueFailedEvents (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:91172)
+    at wm1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:90268)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2025-12-18T23:35:03.320Z [ERROR] Error: Error: {"stack":"Error: Failed to export 10 events\n    at wm1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:90359)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)","message":"Failed to export 10 events","name":"Error"}
+    at gI0.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:1632:35485)
+    at sh1.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:33374)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:64748
+    at h98 (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:65294)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:193:20030
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2025-12-18T23:35:11.447Z [ERROR] Error in non-streaming fallback: Connection error.
+2025-12-18T23:35:11.448Z [ERROR] Connection error details: code=ENOTFOUND, message=getaddrinfo ENOTFOUND api.anthropic.com
+2025-12-18T23:35:11.448Z [ERROR] Error: Error: Connection error.
+    at jT.makeRequest (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:807:4542)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async PK9.J51.model (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:4653:6346)
+    at async J51 (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:1295:19528)
+    at async PK9 (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:4653:6498)
+    at async file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:4651:3557
+    at async kA0 (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:957:2038)
+    at async tm (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:4651:3528)
+    at async file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:4653:10207
+    at async vA0 (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:956:17478)
+2025-12-18T23:35:11.457Z [ERROR] SyntaxError: SyntaxError: Expected property name or '}' in JSON at position 1 (line 1 column 2)
+    at JSON.parse (<anonymous>)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:75:715
+    at B (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:8:6526)
+    at UPB (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:958:2823)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2025-12-18T23:35:13.314Z [ERROR] Error: Error: getaddrinfo ENOTFOUND http-intake.logs.datadoghq.com
+    at T3A.from (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:43:15224)
+    at FU.<anonymous> (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:57:10016)
+    at FU.emit (node:events:520:35)
+    at FU.emit (node:domain:489:12)
+    at rw1.<computed> (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:56:3432)
+    at ClientRequest.emit (node:events:520:35)
+    at ClientRequest.emit (node:domain:489:12)
+    at emitErrorEvent (node:_http_client:108:11)
+    at TLSSocket.socketErrorListener (node:_http_client:575:5)
+    at TLSSocket.emit (node:events:508:28)
+    at MzA.request (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:59:2130)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async V_0 (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:4928:4053)
+2025-12-18T23:35:15.339Z [ERROR] Error in non-streaming fallback: Connection error.
+2025-12-18T23:35:15.339Z [ERROR] Connection error details: code=ENOTFOUND, message=getaddrinfo ENOTFOUND api.anthropic.com
+2025-12-18T23:35:15.339Z [ERROR] Error: Error: Connection error.
+    at jT.makeRequest (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:807:4542)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async PK9.J51.model (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:4653:6346)
+    at async J51 (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:1295:19528)
+    at async PK9 (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:4653:6498)
+    at async file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:4651:3557
+    at async kA0 (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:957:2038)
+    at async tm (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:4651:3528)
+    at async file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:4653:10207
+    at async vA0 (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:956:17478)
+2025-12-18T23:35:16.468Z [ERROR] Error: Error: 1P event logging: 4 events failed to export
+    at wm1.queueFailedEvents (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:91172)
+    at wm1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:90268)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2025-12-18T23:35:16.468Z [ERROR] Error: Error: {"stack":"Error: Failed to export 4 events\n    at wm1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:90359)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)","message":"Failed to export 4 events","name":"Error"}
+    at gI0.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:1632:35485)
+    at sh1.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:33374)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:64748
+    at h98 (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:65294)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:193:20030
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2025-12-18T23:35:30.356Z [ERROR] Error: Error: getaddrinfo ENOTFOUND http-intake.logs.datadoghq.com
+    at T3A.from (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:43:15224)
+    at FU.<anonymous> (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:57:10016)
+    at FU.emit (node:events:520:35)
+    at FU.emit (node:domain:489:12)
+    at rw1.<computed> (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:56:3432)
+    at ClientRequest.emit (node:events:520:35)
+    at ClientRequest.emit (node:domain:489:12)
+    at emitErrorEvent (node:_http_client:108:11)
+    at TLSSocket.socketErrorListener (node:_http_client:575:5)
+    at TLSSocket.emit (node:events:508:28)
+    at MzA.request (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:59:2130)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async V_0 (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:4928:4053)
+2025-12-18T23:35:32.968Z [ERROR] Error: Error: 1P event logging: 2 events failed to export
+    at wm1.queueFailedEvents (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:91172)
+    at wm1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:90268)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2025-12-18T23:35:32.969Z [ERROR] Error: Error: {"stack":"Error: Failed to export 2 events\n    at wm1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:90359)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)","message":"Failed to export 2 events","name":"Error"}
+    at gI0.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:1632:35485)
+    at sh1.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:33374)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:64748
+    at h98 (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:65294)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:193:20030
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2025-12-18T23:36:07.679Z [ERROR] Error: Error: 1P event logging: 2 events failed to export
+    at wm1.queueFailedEvents (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:91172)
+    at wm1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:90268)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2025-12-18T23:36:07.680Z [ERROR] Error: Error: {"stack":"Error: Failed to export 2 events\n    at wm1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:90359)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)","message":"Failed to export 2 events","name":"Error"}
+    at gI0.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:1632:35485)
+    at sh1.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:33374)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:64748
+    at h98 (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:65294)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:193:20030
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2025-12-18T23:36:35.126Z [ERROR] Error in non-streaming fallback: Connection error.
+2025-12-18T23:36:35.126Z [ERROR] Connection error details: code=ENOTFOUND, message=getaddrinfo ENOTFOUND api.anthropic.com
+2025-12-18T23:36:35.126Z [ERROR] Error: Error: Connection error.
+    at jT.makeRequest (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:807:4542)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async PK9.J51.model (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:4653:6346)
+    at async J51 (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:1295:19528)
+    at async PK9 (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:4653:6498)
+    at async file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:4651:3557
+    at async kA0 (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:957:2038)
+    at async tm (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:4651:3528)
+    at async file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:4653:10207
+    at async vA0 (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:956:17478)
+2025-12-18T23:36:40.145Z [ERROR] Error: Error: 1P event logging: 2 events failed to export
+    at wm1.queueFailedEvents (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:91172)
+    at wm1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:90268)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2025-12-18T23:36:40.146Z [ERROR] Error: Error: {"stack":"Error: Failed to export 2 events\n    at wm1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:90359)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)","message":"Failed to export 2 events","name":"Error"}
+    at gI0.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:1632:35485)
+    at sh1.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:33374)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:64748
+    at h98 (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:65294)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:193:20030
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2025-12-18T23:36:50.137Z [ERROR] Error: Error: getaddrinfo ENOTFOUND http-intake.logs.datadoghq.com
+    at T3A.from (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:43:15224)
+    at FU.<anonymous> (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:57:10016)
+    at FU.emit (node:events:520:35)
+    at FU.emit (node:domain:489:12)
+    at rw1.<computed> (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:56:3432)
+    at ClientRequest.emit (node:events:520:35)
+    at ClientRequest.emit (node:domain:489:12)
+    at emitErrorEvent (node:_http_client:108:11)
+    at TLSSocket.socketErrorListener (node:_http_client:575:5)
+    at TLSSocket.emit (node:events:508:28)
+    at MzA.request (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:59:2130)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async V_0 (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:4928:4053)
+2025-12-18T23:38:19.494Z [DEBUG] MCP server "ide": Calling MCP tool: getDiagnostics
+2025-12-18T23:38:19.495Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2025-12-18T23:38:19.495Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2025-12-18T23:38:19.495Z [DEBUG] Hooks: Found 0 total hooks in registry
+2025-12-18T23:38:19.495Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2025-12-18T23:38:19.509Z [DEBUG] MCP server "ide": Tool 'getDiagnostics' completed successfully in 15ms
+2025-12-18T23:38:19.827Z [DEBUG] Skipping UserPromptSubmit hook execution - workspace trust not accepted
+2025-12-18T23:38:19.835Z [DEBUG] FileHistory: Making snapshot for message b28e8125-06ae-4883-9323-204e0fc30302
+2025-12-18T23:38:19.835Z [DEBUG] FileHistory: Added snapshot for b28e8125-06ae-4883-9323-204e0fc30302, tracking 0 files
+2025-12-18T23:38:19.885Z [DEBUG] MCP server "ide": Calling MCP tool: closeAllDiffTabs
+2025-12-18T23:38:19.983Z [ERROR] Error streaming, falling back to non-streaming mode: Connection error.
+2025-12-18T23:38:19.997Z [DEBUG] MCP server "ide": Tool 'closeAllDiffTabs' completed successfully in 112ms
+2025-12-18T23:38:20.102Z [ERROR] Error streaming, falling back to non-streaming mode: Connection error.
+2025-12-18T23:38:24.482Z [ERROR] Error: Error: 1P event logging: 39 events failed to export
+    at wm1.queueFailedEvents (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:91172)
+    at wm1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:90268)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2025-12-18T23:38:24.482Z [ERROR] Error: Error: {"stack":"Error: Failed to export 39 events\n    at wm1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:90359)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)","message":"Failed to export 39 events","name":"Error"}
+    at gI0.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:1632:35485)
+    at sh1.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:33374)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:64748
+    at h98 (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:65294)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:193:20030
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2025-12-18T23:38:26.845Z [ERROR] Error in non-streaming fallback: Request was aborted.
+2025-12-18T23:38:26.845Z [ERROR] Error: Error: Request was aborted.
+    at AbortSignal.Y (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:1295:9467)
+    at [nodejs.internal.kHybridDispatch] (node:internal/event_target:845:20)
+    at AbortSignal.dispatchEvent (node:internal/event_target:778:26)
+    at runAbort (node:internal/abort_controller:488:10)
+    at abortSignal (node:internal/abort_controller:459:3)
+    at AbortController.abort (node:internal/abort_controller:507:5)
+    at EO (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:2743:56470)
+    at Object.current (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:2655:5678)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:340:2516
+    at Ci.J (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:340:3364)
+2025-12-18T23:38:27.000Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude.json.tmp.10588.1766101107000
+2025-12-18T23:38:27.001Z [DEBUG] Preserving file permissions: 100666
+2025-12-18T23:38:27.003Z [DEBUG] Temp file written successfully, size: 57203 bytes
+2025-12-18T23:38:27.004Z [DEBUG] Applied original permissions to temp file
+2025-12-18T23:38:27.004Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude.json.tmp.10588.1766101107000 to C:\Users\Mughal Laptops\.claude.json
+2025-12-18T23:38:27.005Z [DEBUG] File C:\Users\Mughal Laptops\.claude.json written atomically
+2025-12-18T23:38:27.049Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude.json.tmp.10588.1766101107049
+2025-12-18T23:38:27.049Z [DEBUG] Preserving file permissions: 100666
+2025-12-18T23:38:27.052Z [DEBUG] Temp file written successfully, size: 57203 bytes
+2025-12-18T23:38:27.052Z [DEBUG] Applied original permissions to temp file
+2025-12-18T23:38:27.052Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude.json.tmp.10588.1766101107049 to C:\Users\Mughal Laptops\.claude.json
+2025-12-18T23:38:27.053Z [DEBUG] File C:\Users\Mughal Laptops\.claude.json written atomically
+2025-12-18T23:38:27.065Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude.json.tmp.10588.1766101107065
+2025-12-18T23:38:27.065Z [DEBUG] Preserving file permissions: 100666
+2025-12-18T23:38:27.067Z [DEBUG] Temp file written successfully, size: 57203 bytes
+2025-12-18T23:38:27.067Z [DEBUG] Applied original permissions to temp file
+2025-12-18T23:38:27.067Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude.json.tmp.10588.1766101107065 to C:\Users\Mughal Laptops\.claude.json
+2025-12-18T23:38:27.068Z [DEBUG] File C:\Users\Mughal Laptops\.claude.json written atomically
+2025-12-18T23:38:31.871Z [ERROR] Error: Error: 1P event logging: 7 events failed to export
+    at wm1.queueFailedEvents (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:91172)
+    at wm1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:90268)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2025-12-18T23:38:31.872Z [ERROR] Error: Error: {"stack":"Error: Failed to export 7 events\n    at wm1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:90359)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)","message":"Failed to export 7 events","name":"Error"}
+    at gI0.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:1632:35485)
+    at sh1.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:33374)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:64748
+    at h98 (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:65294)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:193:20030
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2025-12-18T23:38:41.865Z [ERROR] Error: Error: getaddrinfo ENOTFOUND http-intake.logs.datadoghq.com
+    at T3A.from (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:43:15224)
+    at FU.<anonymous> (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:57:10016)
+    at FU.emit (node:events:520:35)
+    at FU.emit (node:domain:489:12)
+    at rw1.<computed> (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:56:3432)
+    at ClientRequest.emit (node:events:520:35)
+    at ClientRequest.emit (node:domain:489:12)
+    at emitErrorEvent (node:_http_client:108:11)
+    at TLSSocket.socketErrorListener (node:_http_client:575:5)
+    at TLSSocket.emit (node:events:508:28)
+    at MzA.request (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:59:2130)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async V_0 (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:4928:4053)
+2025-12-18T23:38:43.788Z [ERROR] Error: Error: 1P event logging: 2 events failed to export
+    at wm1.queueFailedEvents (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:91172)
+    at wm1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:90268)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2025-12-18T23:38:43.788Z [ERROR] Error: Error: {"stack":"Error: Failed to export 2 events\n    at wm1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:90359)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)","message":"Failed to export 2 events","name":"Error"}
+    at gI0.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:1632:35485)
+    at sh1.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:33374)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:64748
+    at h98 (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:65294)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:193:20030
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2025-12-18T23:39:02.756Z [ERROR] Error: Error: 1P event logging: 2 events failed to export
+    at wm1.queueFailedEvents (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:91172)
+    at wm1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:90268)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2025-12-18T23:39:02.756Z [ERROR] Error: Error: {"stack":"Error: Failed to export 2 events\n    at wm1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:90359)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)","message":"Failed to export 2 events","name":"Error"}
+    at gI0.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:1632:35485)
+    at sh1.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:33374)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:64748
+    at h98 (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:65294)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:193:20030
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)

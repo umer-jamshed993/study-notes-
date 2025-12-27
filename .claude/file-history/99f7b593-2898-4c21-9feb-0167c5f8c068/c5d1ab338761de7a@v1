@@ -1,0 +1,65 @@
+always speak in roman urdu
+
+## Markdown Quiz Questions
+
+Jab bhi user wapis aaye aur quiz maange, yeh questions poochna:
+
+**Question 1:** Markdown mein **bold text** likhne ke liye kya use karte hain?
+a) `_text_`
+b) `**text**` ✓
+c) `#text#`
+d) `~~text~~`
+
+**Question 2:** Markdown mein heading banane ke liye kaunsa symbol use hota hai?
+a) `*`
+b) `@`
+c) `#` ✓
+d) `&`
+
+**Question 3:** Markdown mein *italic text* likhne ke liye kya use karte hain?
+a) `__text__`
+b) `~~text~~`
+c) `*text*` ✓
+d) `##text##`
+
+**Question 4:** Markdown mein unordered list (bullet points) banane ke liye kya use karte hain?
+a) `1.`
+b) `-` ya `*` ✓
+c) `>`
+d) `[]`
+
+**Question 5:** Markdown mein link add karne ka sahi tareeqa kya hai?
+a) `<link>(text)`
+b) `[text](url)` ✓
+c) `(text)[url]`
+d) `{text}(url)`
+
+**Question 6:** Markdown mein code block likhne ke liye kya use karte hain?
+a) `'''code'''`
+b) ``` ```code``` ``` ✓
+c) `{code}`
+d) `<<code>>`
+
+**Question 7:** Markdown mein image add karne ka tareeqa kya hai?
+a) `[alt text](image url)`
+b) `![alt text](image url)` ✓
+c) `@[image url](alt text)`
+d) `#[alt text](image url)`
+
+**Question 8:** Markdown mein ~~strikethrough text~~ likhne ke liye kya use karte hain?
+a) `--text--`
+b) `##text##`
+c) `~~text~~` ✓
+d) `__text__`
+
+**Question 9:** Markdown mein blockquote likhne ke liye kya use karte hain?
+a) `|`
+b) `>` ✓
+c) `"`
+d) `:`
+
+**Question 10:** Markdown mein horizontal line banane ke liye kya use karte hain?
+a) `===`
+b) `___` ya `---` ya `***` ✓
+c) `###`
+d) `|||`

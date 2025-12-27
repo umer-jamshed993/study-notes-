@@ -1,0 +1,393 @@
+# Markdown Basics Guide
+
+A complete reference for learning and using Markdown effectively.
+
+---
+
+## 1. Headings
+
+Headings create structure in your document. Use `#` symbols followed by a space.
+
+```markdown
+# Heading 1 (Largest - Main Title)
+## Heading 2 (Section)
+### Heading 3 (Subsection)
+#### Heading 4 (Sub-subsection)
+##### Heading 5
+###### Heading 6 (Smallest)
+```
+
+**Tip:** Use headings hierarchically. Don't skip from H1 to H4.
+
+---
+
+## 2. Text Formatting
+
+### Bold
+Makes text stand out for important terms.
+
+```markdown
+**bold text**
+__also bold__
+```
+
+Result: **bold text**
+
+### Italic
+Used for emphasis or technical terms.
+
+```markdown
+*italic text*
+_also italic_
+```
+
+Result: *italic text*
+
+### Bold and Italic Combined
+
+```markdown
+***bold and italic***
+___also works___
+```
+
+Result: ***bold and italic***
+
+### Strikethrough
+Shows deleted or outdated information.
+
+```markdown
+~~crossed out~~
+```
+
+Result: ~~crossed out~~
+
+---
+
+## 3. Lists
+
+### Unordered Lists (Bullet Points)
+Use `-`, `*`, or `+` followed by a space.
+
+```markdown
+- Item one
+- Item two
+  - Nested item (indent with 2 spaces)
+  - Another nested item
+- Item three
+```
+
+Result:
+- Item one
+- Item two
+  - Nested item
+  - Another nested item
+- Item three
+
+### Ordered Lists (Numbered)
+
+```markdown
+1. First step
+2. Second step
+3. Third step
+   1. Sub-step A
+   2. Sub-step B
+```
+
+Result:
+1. First step
+2. Second step
+3. Third step
+   1. Sub-step A
+   2. Sub-step B
+
+### Task Lists (Checkboxes)
+Great for tracking progress.
+
+```markdown
+- [x] Completed task
+- [ ] Pending task
+- [ ] Another pending task
+```
+
+Result:
+- [x] Completed task
+- [ ] Pending task
+- [ ] Another pending task
+
+---
+
+## 4. Links
+
+### Basic Link
+
+```markdown
+[Link Text](https://example.com)
+```
+
+Result: [Link Text](https://example.com)
+
+### Link with Title (Hover Text)
+
+```markdown
+[Google](https://google.com "Search Engine")
+```
+
+### Reference-Style Links
+Useful for reusing the same link multiple times.
+
+```markdown
+[Click here][1] to visit the site.
+[Another link][1] to the same place.
+
+[1]: https://example.com
+```
+
+---
+
+## 5. Images
+
+### Basic Image
+
+```markdown
+![Alt Text](image-url.jpg)
+```
+
+### Image with Title
+
+```markdown
+![Logo](logo.png "Company Logo")
+```
+
+### Image as Link
+
+```markdown
+[![Alt Text](image.jpg)](https://link.com)
+```
+
+**Note:** Alt text describes the image for accessibility.
+
+---
+
+## 6. Code
+
+### Inline Code
+For short code snippets within text.
+
+```markdown
+Use `console.log()` to print output.
+```
+
+Result: Use `console.log()` to print output.
+
+### Code Blocks
+For multi-line code. Use triple backticks with language name for syntax highlighting.
+
+````markdown
+```javascript
+function greet(name) {
+    return "Hello, " + name;
+}
+```
+````
+
+Result:
+```javascript
+function greet(name) {
+    return "Hello, " + name;
+}
+```
+
+### Common Language Identifiers
+
+| Language   | Identifier   |
+|------------|--------------|
+| JavaScript | `javascript` or `js` |
+| Python     | `python` or `py` |
+| Java       | `java` |
+| C++        | `cpp` |
+| HTML       | `html` |
+| CSS        | `css` |
+| Bash       | `bash` or `shell` |
+| SQL        | `sql` |
+| JSON       | `json` |
+
+---
+
+## 7. Blockquotes
+
+Used for quotes, notes, or highlighting important information.
+
+```markdown
+> This is a quote.
+> It can span multiple lines.
+>
+> > Nested quotes work too.
+```
+
+Result:
+> This is a quote.
+> It can span multiple lines.
+>
+> > Nested quotes work too.
+
+---
+
+## 8. Horizontal Rules
+
+Create visual separators between sections.
+
+```markdown
+---
+***
+___
+```
+
+All three produce a horizontal line:
+
+---
+
+## 9. Tables
+
+Structure data in rows and columns.
+
+```markdown
+| Header 1 | Header 2 | Header 3 |
+|----------|----------|----------|
+| Row 1    | Data     | Data     |
+| Row 2    | Data     | Data     |
+```
+
+Result:
+
+| Header 1 | Header 2 | Header 3 |
+|----------|----------|----------|
+| Row 1    | Data     | Data     |
+| Row 2    | Data     | Data     |
+
+### Table Alignment
+
+```markdown
+| Left     | Center   | Right    |
+|:---------|:--------:|---------:|
+| Text     | Text     | Text     |
+```
+
+- `:---` = Left align
+- `:---:` = Center align
+- `---:` = Right align
+
+---
+
+## 10. Escaping Characters
+
+Use backslash `\` to display special characters literally.
+
+```markdown
+\* Not italic \*
+\# Not a heading
+\[Not a link\]
+```
+
+Result: \* Not italic \*
+
+### Characters That Need Escaping
+
+```
+\ ` * _ { } [ ] ( ) # + - . ! |
+```
+
+---
+
+## 11. Line Breaks and Paragraphs
+
+### New Paragraph
+Leave a blank line between text blocks.
+
+```markdown
+First paragraph.
+
+Second paragraph.
+```
+
+### Line Break (Same Paragraph)
+End a line with two spaces, then press Enter.
+
+```markdown
+Line one
+Line two (same paragraph)
+```
+
+---
+
+## 12. Advanced Features (GitHub Flavored)
+
+### Collapsible Sections
+
+```markdown
+<details>
+<summary>Click to expand</summary>
+
+Hidden content goes here.
+- Item 1
+- Item 2
+
+</details>
+```
+
+### Footnotes
+
+```markdown
+Here is a statement[^1].
+
+[^1]: This is the footnote explanation.
+```
+
+### Highlighting (Some Platforms)
+
+```markdown
+==highlighted text==
+```
+
+### Emoji (GitHub)
+
+```markdown
+:smile: :rocket: :thumbsup:
+```
+
+---
+
+## Quick Reference Cheat Sheet
+
+| Element       | Syntax                     |
+|---------------|----------------------------|
+| Bold          | `**text**`                 |
+| Italic        | `*text*`                   |
+| Strikethrough | `~~text~~`                 |
+| Inline Code   | `` `code` ``               |
+| Link          | `[text](url)`              |
+| Image         | `![alt](url)`              |
+| Heading       | `# H1` to `###### H6`      |
+| Unordered List| `- item`                   |
+| Ordered List  | `1. item`                  |
+| Checkbox      | `- [ ] task`               |
+| Blockquote    | `> quote`                  |
+| Horizontal Rule | `---`                    |
+| Code Block    | ` ``` language `           |
+
+---
+
+## Practice Exercise
+
+Try creating a document with:
+
+1. A main heading
+2. Two subheadings
+3. A paragraph with **bold** and *italic* text
+4. A bulleted list
+5. A code block
+6. A table
+7. A link
+
+---
+
+*Happy Writing!*

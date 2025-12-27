@@ -1,0 +1,1064 @@
+2025-12-17T20:02:28.718Z [DEBUG] Using bash path: "C:\Program Files\Git\bin\bash.exe"
+2025-12-17T20:02:28.759Z [DEBUG] [LSP MANAGER] initializeLspServerManager() called
+2025-12-17T20:02:28.760Z [DEBUG] [LSP MANAGER] Created manager instance, state=pending
+2025-12-17T20:02:28.760Z [DEBUG] [LSP MANAGER] Starting async initialization (generation 1)
+2025-12-17T20:02:28.769Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude.json.tmp.10112.1766001748769
+2025-12-17T20:02:28.769Z [DEBUG] Preserving file permissions: 100666
+2025-12-17T20:02:28.772Z [DEBUG] Temp file written successfully, size: 57061 bytes
+2025-12-17T20:02:28.772Z [DEBUG] Applied original permissions to temp file
+2025-12-17T20:02:28.772Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude.json.tmp.10112.1766001748769 to C:\Users\Mughal Laptops\.claude.json
+2025-12-17T20:02:28.773Z [DEBUG] File C:\Users\Mughal Laptops\.claude.json written atomically
+2025-12-17T20:02:28.776Z [DEBUG] LSP server manager initialized successfully
+2025-12-17T20:02:28.776Z [DEBUG] LSP notification handlers registered successfully for all 0 server(s)
+2025-12-17T20:02:28.793Z [DEBUG] Found 0 plugins (0 enabled, 0 disabled)
+2025-12-17T20:02:28.812Z [DEBUG] Stats cache is up to date
+2025-12-17T20:02:28.822Z [DEBUG] Loading skills from directories: managed=C:\ProgramData\ClaudeCode\.claude\skills, user=C:\Users\Mughal Laptops\.claude\skills, project=[]
+2025-12-17T20:02:28.843Z [DEBUG] installed_plugins.json doesn't exist, returning empty V2 object
+2025-12-17T20:02:28.921Z [DEBUG] Creating shell snapshot for bash (C:\Program Files\Git\bin\bash.exe)
+2025-12-17T20:02:28.921Z [DEBUG] Looking for shell config file: C:\Users\Mughal Laptops\.bashrc
+2025-12-17T20:02:28.921Z [DEBUG] Shell config file not found: C:\Users\Mughal Laptops\.bashrc, creating snapshot with Claude Code defaults only
+2025-12-17T20:02:28.921Z [DEBUG] Snapshots directory: C:\Users\Mughal Laptops\.claude\shell-snapshots
+2025-12-17T20:02:28.949Z [DEBUG] Creating snapshot at: C:\Users\Mughal Laptops\.claude\shell-snapshots\snapshot-bash-1766001748921-7p1bzt.sh
+2025-12-17T20:02:28.950Z [DEBUG] Shell binary exists: true
+2025-12-17T20:02:28.950Z [DEBUG] Execution timeout: 10000ms
+2025-12-17T20:02:29.052Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude\todos\08e6cbf3-9bf9-4f3b-a810-659a1e079b31-agent-08e6cbf3-9bf9-4f3b-a810-659a1e079b31.json.tmp.10112.1766001749052
+2025-12-17T20:02:29.055Z [DEBUG] Temp file written successfully, size: 2 bytes
+2025-12-17T20:02:29.055Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude\todos\08e6cbf3-9bf9-4f3b-a810-659a1e079b31-agent-08e6cbf3-9bf9-4f3b-a810-659a1e079b31.json.tmp.10112.1766001749052 to C:\Users\Mughal Laptops\.claude\todos\08e6cbf3-9bf9-4f3b-a810-659a1e079b31-agent-08e6cbf3-9bf9-4f3b-a810-659a1e079b31.json
+2025-12-17T20:02:29.058Z [DEBUG] File C:\Users\Mughal Laptops\.claude\todos\08e6cbf3-9bf9-4f3b-a810-659a1e079b31-agent-08e6cbf3-9bf9-4f3b-a810-659a1e079b31.json written atomically
+2025-12-17T20:02:29.069Z [DEBUG] getPluginSkills: Processing 0 enabled plugins
+2025-12-17T20:02:29.069Z [DEBUG] Total plugin skills loaded: 0
+2025-12-17T20:02:29.069Z [DEBUG] Total plugin commands loaded: 0
+2025-12-17T20:02:29.069Z [DEBUG] Registered 0 hooks from 0 plugins
+2025-12-17T20:02:29.081Z [DEBUG] Loaded 0 unique skills (managed: 0, user: 0, project: 0, duplicates removed: 0)
+2025-12-17T20:02:29.094Z [DEBUG] getSkills returning: 0 skill dir commands, 0 plugin skills
+2025-12-17T20:02:29.143Z [DEBUG] Git remote URL: null
+2025-12-17T20:02:29.143Z [DEBUG] No git remote URL found
+2025-12-17T20:02:29.143Z [DEBUG] Not in a GitHub repository, skipping path mapping update
+2025-12-17T20:02:29.179Z [DEBUG] Total plugin agents loaded: 0
+2025-12-17T20:02:29.345Z [DEBUG] [SLOW OPERATION DETECTED] fs.statSync (6.4ms)
+2025-12-17T20:02:29.361Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude.json.tmp.10112.1766001749361
+2025-12-17T20:02:29.361Z [DEBUG] Preserving file permissions: 100666
+2025-12-17T20:02:29.364Z [DEBUG] Temp file written successfully, size: 57061 bytes
+2025-12-17T20:02:29.365Z [DEBUG] Applied original permissions to temp file
+2025-12-17T20:02:29.365Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude.json.tmp.10112.1766001749361 to C:\Users\Mughal Laptops\.claude.json
+2025-12-17T20:02:29.366Z [DEBUG] File C:\Users\Mughal Laptops\.claude.json written atomically
+2025-12-17T20:02:29.711Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude.json.tmp.10112.1766001749711
+2025-12-17T20:02:29.711Z [DEBUG] Preserving file permissions: 100666
+2025-12-17T20:02:29.716Z [DEBUG] [SLOW OPERATION DETECTED] fs.writeFileSync (5.4ms)
+2025-12-17T20:02:29.716Z [DEBUG] Temp file written successfully, size: 57061 bytes
+2025-12-17T20:02:29.717Z [DEBUG] Applied original permissions to temp file
+2025-12-17T20:02:29.717Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude.json.tmp.10112.1766001749711 to C:\Users\Mughal Laptops\.claude.json
+2025-12-17T20:02:29.719Z [DEBUG] File C:\Users\Mughal Laptops\.claude.json written atomically
+2025-12-17T20:02:29.739Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude.json.tmp.10112.1766001749739
+2025-12-17T20:02:29.739Z [DEBUG] Preserving file permissions: 100666
+2025-12-17T20:02:29.742Z [DEBUG] Temp file written successfully, size: 57060 bytes
+2025-12-17T20:02:29.743Z [DEBUG] Applied original permissions to temp file
+2025-12-17T20:02:29.743Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude.json.tmp.10112.1766001749739 to C:\Users\Mughal Laptops\.claude.json
+2025-12-17T20:02:29.747Z [DEBUG] File C:\Users\Mughal Laptops\.claude.json written atomically
+2025-12-17T20:02:29.765Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude.json.tmp.10112.1766001749765
+2025-12-17T20:02:29.765Z [DEBUG] Preserving file permissions: 100666
+2025-12-17T20:02:29.767Z [DEBUG] Temp file written successfully, size: 57097 bytes
+2025-12-17T20:02:29.768Z [DEBUG] Applied original permissions to temp file
+2025-12-17T20:02:29.768Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude.json.tmp.10112.1766001749765 to C:\Users\Mughal Laptops\.claude.json
+2025-12-17T20:02:29.769Z [DEBUG] File C:\Users\Mughal Laptops\.claude.json written atomically
+2025-12-17T20:02:30.000Z [DEBUG] Shell snapshot created successfully (351 bytes)
+2025-12-17T20:02:35.727Z [DEBUG] Initialized versioned plugins system with 0 plugins
+2025-12-17T20:02:35.732Z [DEBUG] [ColorDiff] Not in bundled mode, using JS fallback
+2025-12-17T20:02:35.752Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude.json.tmp.10112.1766001755752
+2025-12-17T20:02:35.753Z [DEBUG] Preserving file permissions: 100666
+2025-12-17T20:02:35.757Z [DEBUG] Temp file written successfully, size: 57097 bytes
+2025-12-17T20:02:35.757Z [DEBUG] Applied original permissions to temp file
+2025-12-17T20:02:35.757Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude.json.tmp.10112.1766001755752 to C:\Users\Mughal Laptops\.claude.json
+2025-12-17T20:02:35.759Z [DEBUG] File C:\Users\Mughal Laptops\.claude.json written atomically
+2025-12-17T20:02:35.786Z [DEBUG] Skipping SessionStart:startup hook execution - workspace trust not accepted
+2025-12-17T20:02:35.812Z [DEBUG] Skills and commands included in Skill tool:
+2025-12-17T20:02:35.812Z [DEBUG] Slash commands included in SlashCommand tool:
+2025-12-17T20:02:35.848Z [DEBUG] Skipping SubagentStart:Explore hook execution - workspace trust not accepted
+2025-12-17T20:02:35.875Z [DEBUG] Skipping SubagentStart:Plan hook execution - workspace trust not accepted
+2025-12-17T20:02:35.940Z [DEBUG] [SLOW OPERATION DETECTED] fs.existsSync (17.8ms)
+2025-12-17T20:02:36.039Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude.json.tmp.10112.1766001756039
+2025-12-17T20:02:36.039Z [DEBUG] Preserving file permissions: 100666
+2025-12-17T20:02:36.041Z [DEBUG] Temp file written successfully, size: 57024 bytes
+2025-12-17T20:02:36.042Z [DEBUG] Applied original permissions to temp file
+2025-12-17T20:02:36.042Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude.json.tmp.10112.1766001756039 to C:\Users\Mughal Laptops\.claude.json
+2025-12-17T20:02:36.043Z [DEBUG] File C:\Users\Mughal Laptops\.claude.json written atomically
+2025-12-17T20:02:36.050Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude.json.tmp.10112.1766001756050
+2025-12-17T20:02:36.050Z [DEBUG] Preserving file permissions: 100666
+2025-12-17T20:02:36.053Z [DEBUG] Temp file written successfully, size: 57024 bytes
+2025-12-17T20:02:36.054Z [DEBUG] Applied original permissions to temp file
+2025-12-17T20:02:36.054Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude.json.tmp.10112.1766001756050 to C:\Users\Mughal Laptops\.claude.json
+2025-12-17T20:02:36.056Z [DEBUG] File C:\Users\Mughal Laptops\.claude.json written atomically
+2025-12-17T20:02:36.067Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude.json.tmp.10112.1766001756067
+2025-12-17T20:02:36.067Z [DEBUG] Preserving file permissions: 100666
+2025-12-17T20:02:36.073Z [DEBUG] [SLOW OPERATION DETECTED] fs.writeFileSync (5.5ms)
+2025-12-17T20:02:36.073Z [DEBUG] Temp file written successfully, size: 57024 bytes
+2025-12-17T20:02:36.074Z [DEBUG] Applied original permissions to temp file
+2025-12-17T20:02:36.074Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude.json.tmp.10112.1766001756067 to C:\Users\Mughal Laptops\.claude.json
+2025-12-17T20:02:36.076Z [DEBUG] File C:\Users\Mughal Laptops\.claude.json written atomically
+2025-12-17T20:02:36.083Z [DEBUG] performStartupChecks called
+2025-12-17T20:02:36.084Z [DEBUG] Trust not accepted for current directory - skipping plugin installations
+2025-12-17T20:02:36.141Z [DEBUG] AutoUpdaterWrapper: Installation type: npm-global
+2025-12-17T20:02:36.151Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude.json.tmp.10112.1766001756151
+2025-12-17T20:02:36.152Z [DEBUG] Preserving file permissions: 100666
+2025-12-17T20:02:36.154Z [DEBUG] Temp file written successfully, size: 57097 bytes
+2025-12-17T20:02:36.156Z [DEBUG] Applied original permissions to temp file
+2025-12-17T20:02:36.156Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude.json.tmp.10112.1766001756151 to C:\Users\Mughal Laptops\.claude.json
+2025-12-17T20:02:36.158Z [DEBUG] File C:\Users\Mughal Laptops\.claude.json written atomically
+2025-12-17T20:02:37.197Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults_DEPRECATED (1030.6ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=13068\").Pare
+2025-12-17T20:02:37.209Z [DEBUG] Attempting to auto-install official marketplace
+2025-12-17T20:02:40.033Z [DEBUG] Loaded plugins - Enabled: 0, Disabled: 0, Commands: 0, Agents: 0, Errors: 0
+2025-12-17T20:02:41.077Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults_DEPRECATED (1023.4ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=13068\").Pare
+2025-12-17T20:02:41.113Z [DEBUG] [SLOW OPERATION DETECTED] fs.writeFileSync (5.8ms)
+2025-12-17T20:02:44.242Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults_DEPRECATED (1016.3ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=13068\").Pare
+2025-12-17T20:02:46.758Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults_DEPRECATED (2478.6ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=13068\").Pare
+2025-12-17T20:02:46.790Z [INFO] SSH not configured for GitHub, using HTTPS for anthropics/claude-plugins-official
+2025-12-17T20:02:46.862Z [DEBUG] Summarizing all 9 messages (~987 tokens)
+2025-12-17T20:02:46.881Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude.json.tmp.10112.1766001766881
+2025-12-17T20:02:46.881Z [DEBUG] Preserving file permissions: 100666
+2025-12-17T20:02:46.883Z [DEBUG] Temp file written successfully, size: 57143 bytes
+2025-12-17T20:02:46.883Z [DEBUG] Applied original permissions to temp file
+2025-12-17T20:02:46.883Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude.json.tmp.10112.1766001766881 to C:\Users\Mughal Laptops\.claude.json
+2025-12-17T20:02:46.885Z [DEBUG] File C:\Users\Mughal Laptops\.claude.json written atomically
+2025-12-17T20:02:46.919Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude.json.tmp.10112.1766001766919
+2025-12-17T20:02:46.919Z [DEBUG] Preserving file permissions: 100666
+2025-12-17T20:02:46.922Z [DEBUG] Temp file written successfully, size: 57143 bytes
+2025-12-17T20:02:46.923Z [DEBUG] Applied original permissions to temp file
+2025-12-17T20:02:46.923Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude.json.tmp.10112.1766001766919 to C:\Users\Mughal Laptops\.claude.json
+2025-12-17T20:02:46.924Z [DEBUG] File C:\Users\Mughal Laptops\.claude.json written atomically
+2025-12-17T20:02:46.999Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude.json.tmp.10112.1766001766999
+2025-12-17T20:02:47.000Z [DEBUG] Preserving file permissions: 100666
+2025-12-17T20:02:47.002Z [DEBUG] Temp file written successfully, size: 57143 bytes
+2025-12-17T20:02:47.003Z [DEBUG] Applied original permissions to temp file
+2025-12-17T20:02:47.003Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude.json.tmp.10112.1766001766999 to C:\Users\Mughal Laptops\.claude.json
+2025-12-17T20:02:47.006Z [DEBUG] File C:\Users\Mughal Laptops\.claude.json written atomically
+2025-12-17T20:02:47.220Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude.json.tmp.10112.1766001767220
+2025-12-17T20:02:47.220Z [DEBUG] Preserving file permissions: 100666
+2025-12-17T20:02:47.226Z [DEBUG] [SLOW OPERATION DETECTED] fs.writeFileSync (5.9ms)
+2025-12-17T20:02:47.226Z [DEBUG] Temp file written successfully, size: 57143 bytes
+2025-12-17T20:02:47.226Z [DEBUG] Applied original permissions to temp file
+2025-12-17T20:02:47.226Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude.json.tmp.10112.1766001767220 to C:\Users\Mughal Laptops\.claude.json
+2025-12-17T20:02:47.228Z [DEBUG] File C:\Users\Mughal Laptops\.claude.json written atomically
+2025-12-17T20:02:48.934Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults_DEPRECATED (1173.4ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=13068\").Pare
+2025-12-17T20:02:48.942Z [DEBUG] Stream started - received first chunk
+2025-12-17T20:02:48.949Z [DEBUG] Stream started - received first chunk
+2025-12-17T20:02:49.419Z [DEBUG] Skipping SubagentStop hook execution - workspace trust not accepted
+2025-12-17T20:02:50.958Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults_DEPRECATED (1016.5ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=13068\").Pare
+2025-12-17T20:02:50.960Z [DEBUG] Stream started - received first chunk
+2025-12-17T20:02:51.043Z [DEBUG] Added marketplace source: claude-plugins-official
+2025-12-17T20:02:51.043Z [DEBUG] Successfully auto-installed official marketplace
+2025-12-17T20:02:51.047Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude.json.tmp.10112.1766001771047
+2025-12-17T20:02:51.047Z [DEBUG] Preserving file permissions: 100666
+2025-12-17T20:02:51.049Z [DEBUG] Temp file written successfully, size: 57085 bytes
+2025-12-17T20:02:51.050Z [DEBUG] Applied original permissions to temp file
+2025-12-17T20:02:51.050Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude.json.tmp.10112.1766001771047 to C:\Users\Mughal Laptops\.claude.json
+2025-12-17T20:02:51.051Z [DEBUG] File C:\Users\Mughal Laptops\.claude.json written atomically
+2025-12-17T20:02:51.055Z [DEBUG] Showing marketplace installation success notification
+2025-12-17T20:02:53.824Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults_DEPRECATED (1856.7ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=13068\").Pare
+2025-12-17T20:02:53.917Z [DEBUG] Skipping SubagentStop hook execution - workspace trust not accepted
+2025-12-17T20:02:55.875Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults_DEPRECATED (1033.7ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=13068\").Pare
+2025-12-17T20:02:57.897Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults_DEPRECATED (1016.0ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=13068\").Pare
+2025-12-17T20:02:59.949Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults_DEPRECATED (1028.8ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=13068\").Pare
+2025-12-17T20:03:01.578Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults_DEPRECATED (595.4ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=13068\").Pare
+2025-12-17T20:03:04.983Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults_DEPRECATED (3404.8ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=10236\").Pare
+2025-12-17T20:03:07.007Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults_DEPRECATED (1017.2ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=13068\").Pare
+2025-12-17T20:03:09.052Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults_DEPRECATED (1022.5ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=13068\").Pare
+2025-12-17T20:03:11.108Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults_DEPRECATED (1030.7ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=13068\").Pare
+2025-12-17T20:03:13.135Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults_DEPRECATED (1020.3ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=13068\").Pare
+2025-12-17T20:03:15.174Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults_DEPRECATED (1016.1ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=13068\").Pare
+2025-12-17T20:14:55.153Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2025-12-17T20:14:55.154Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2025-12-17T20:14:55.154Z [DEBUG] Hooks: Found 0 total hooks in registry
+2025-12-17T20:14:55.154Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2025-12-17T20:14:55.511Z [DEBUG] Skipping UserPromptSubmit hook execution - workspace trust not accepted
+2025-12-17T20:14:55.524Z [DEBUG] FileHistory: Added snapshot for 43629ed8-3393-4421-b29d-c4266cb4a360, tracking 0 files
+2025-12-17T20:14:55.661Z [DEBUG] Total plugin output styles loaded: 0
+2025-12-17T20:14:56.706Z [DEBUG] Stream started - received first chunk
+2025-12-17T20:14:59.584Z [DEBUG] Stream started - received first chunk
+2025-12-17T20:15:09.215Z [DEBUG] [SLOW OPERATION DETECTED] fs.statSync (6.9ms)
+2025-12-17T20:15:10.045Z [DEBUG] executePreToolHooks called for tool: Write
+2025-12-17T20:15:10.046Z [DEBUG] Skipping PreToolUse:Write hook execution - workspace trust not accepted
+2025-12-17T20:15:11.228Z [DEBUG] Permission suggestions for Write: [
+  {
+    "type": "setMode",
+    "mode": "acceptEdits",
+    "destination": "session"
+  }
+]
+2025-12-17T20:15:11.427Z [DEBUG] executePermissionRequestHooks called for tool: Write
+2025-12-17T20:15:11.428Z [DEBUG] Skipping PermissionRequest:Write hook execution - workspace trust not accepted
+2025-12-17T20:15:11.434Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude.json.tmp.10112.1766002511434
+2025-12-17T20:15:11.434Z [DEBUG] Preserving file permissions: 100666
+2025-12-17T20:15:11.441Z [DEBUG] [SLOW OPERATION DETECTED] fs.writeFileSync (6.9ms)
+2025-12-17T20:15:11.441Z [DEBUG] Temp file written successfully, size: 57126 bytes
+2025-12-17T20:15:11.442Z [DEBUG] Applied original permissions to temp file
+2025-12-17T20:15:11.442Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude.json.tmp.10112.1766002511434 to C:\Users\Mughal Laptops\.claude.json
+2025-12-17T20:15:11.444Z [DEBUG] File C:\Users\Mughal Laptops\.claude.json written atomically
+2025-12-17T20:15:13.782Z [DEBUG] FileHistory: Tracked file modification for C:\Users\Mughal Laptops\claude2.md
+2025-12-17T20:15:13.810Z [DEBUG] AutoUpdaterWrapper: Installation type: npm-global
+2025-12-17T20:15:13.814Z [DEBUG] Ripgrep first use test: PASSED (mode=builtin, path=C:\Users\Mughal Laptops\AppData\Roaming\npm\node_modules\@anthropic-ai\claude-code\vendor\ripgrep\x64-win32\rg.exe)
+2025-12-17T20:15:13.971Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\claude2.md.tmp.10112.1766002513971
+2025-12-17T20:15:13.973Z [DEBUG] Temp file written successfully, size: 1663 bytes
+2025-12-17T20:15:13.973Z [DEBUG] Renaming C:\Users\Mughal Laptops\claude2.md.tmp.10112.1766002513971 to C:\Users\Mughal Laptops\claude2.md
+2025-12-17T20:15:13.975Z [DEBUG] File C:\Users\Mughal Laptops\claude2.md written atomically
+2025-12-17T20:15:13.992Z [DEBUG] Skipping PostToolUse:Write hook execution - workspace trust not accepted
+2025-12-17T20:15:14.033Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2025-12-17T20:15:14.033Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2025-12-17T20:15:14.033Z [DEBUG] Hooks: Found 0 total hooks in registry
+2025-12-17T20:15:14.033Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2025-12-17T20:15:16.799Z [DEBUG] Stream started - received first chunk
+2025-12-17T20:15:18.941Z [DEBUG] Skipping Stop hook execution - workspace trust not accepted
+2025-12-17T20:15:19.075Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude.json.tmp.10112.1766002519075
+2025-12-17T20:15:19.075Z [DEBUG] Preserving file permissions: 100666
+2025-12-17T20:15:19.077Z [DEBUG] Temp file written successfully, size: 57155 bytes
+2025-12-17T20:15:19.077Z [DEBUG] Applied original permissions to temp file
+2025-12-17T20:15:19.077Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude.json.tmp.10112.1766002519075 to C:\Users\Mughal Laptops\.claude.json
+2025-12-17T20:15:19.078Z [DEBUG] File C:\Users\Mughal Laptops\.claude.json written atomically
+2025-12-17T20:15:19.096Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude.json.tmp.10112.1766002519095
+2025-12-17T20:15:19.096Z [DEBUG] Preserving file permissions: 100666
+2025-12-17T20:15:19.098Z [DEBUG] Temp file written successfully, size: 57178 bytes
+2025-12-17T20:15:19.098Z [DEBUG] Applied original permissions to temp file
+2025-12-17T20:15:19.098Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude.json.tmp.10112.1766002519095 to C:\Users\Mughal Laptops\.claude.json
+2025-12-17T20:15:19.099Z [DEBUG] File C:\Users\Mughal Laptops\.claude.json written atomically
+2025-12-17T20:15:21.361Z [DEBUG] Stream started - received first chunk
+2025-12-17T20:15:24.581Z [DEBUG] Skipping SubagentStop hook execution - workspace trust not accepted
+2025-12-17T20:16:24.120Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2025-12-17T20:16:24.120Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2025-12-17T20:16:24.120Z [DEBUG] Hooks: Found 0 total hooks in registry
+2025-12-17T20:16:24.120Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2025-12-17T20:16:24.302Z [DEBUG] Skipping UserPromptSubmit hook execution - workspace trust not accepted
+2025-12-17T20:16:24.309Z [DEBUG] FileHistory: Making snapshot for message 3cd226fa-deaf-40b9-be39-6676442409c8
+2025-12-17T20:16:24.314Z [DEBUG] FileHistory: Added snapshot for 3cd226fa-deaf-40b9-be39-6676442409c8, tracking 1 files
+2025-12-17T20:16:25.527Z [DEBUG] Stream started - received first chunk
+2025-12-17T20:16:27.293Z [DEBUG] Stream started - received first chunk
+2025-12-17T20:16:28.979Z [DEBUG] Skipping Stop hook execution - workspace trust not accepted
+2025-12-17T20:16:29.103Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude.json.tmp.10112.1766002589103
+2025-12-17T20:16:29.103Z [DEBUG] Preserving file permissions: 100666
+2025-12-17T20:16:29.105Z [DEBUG] Temp file written successfully, size: 57197 bytes
+2025-12-17T20:16:29.105Z [DEBUG] Applied original permissions to temp file
+2025-12-17T20:16:29.105Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude.json.tmp.10112.1766002589103 to C:\Users\Mughal Laptops\.claude.json
+2025-12-17T20:16:29.106Z [DEBUG] File C:\Users\Mughal Laptops\.claude.json written atomically
+2025-12-17T20:16:29.124Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude.json.tmp.10112.1766002589124
+2025-12-17T20:16:29.124Z [DEBUG] Preserving file permissions: 100666
+2025-12-17T20:16:29.126Z [DEBUG] Temp file written successfully, size: 57219 bytes
+2025-12-17T20:16:29.126Z [DEBUG] Applied original permissions to temp file
+2025-12-17T20:16:29.126Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude.json.tmp.10112.1766002589124 to C:\Users\Mughal Laptops\.claude.json
+2025-12-17T20:16:29.127Z [DEBUG] File C:\Users\Mughal Laptops\.claude.json written atomically
+2025-12-17T20:16:31.536Z [DEBUG] Stream started - received first chunk
+2025-12-17T20:16:35.313Z [DEBUG] Skipping SubagentStop hook execution - workspace trust not accepted
+2025-12-17T20:17:24.622Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2025-12-17T20:17:24.622Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2025-12-17T20:17:24.622Z [DEBUG] Hooks: Found 0 total hooks in registry
+2025-12-17T20:17:24.622Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2025-12-17T20:17:24.786Z [DEBUG] Skipping UserPromptSubmit hook execution - workspace trust not accepted
+2025-12-17T20:17:24.793Z [DEBUG] FileHistory: Making snapshot for message 08f6e62f-d957-46fb-a1db-9c913b43dc00
+2025-12-17T20:17:24.794Z [DEBUG] FileHistory: Added snapshot for 08f6e62f-d957-46fb-a1db-9c913b43dc00, tracking 1 files
+2025-12-17T20:17:25.881Z [DEBUG] Stream started - received first chunk
+2025-12-17T20:17:27.569Z [DEBUG] Stream started - received first chunk
+2025-12-17T20:17:31.914Z [DEBUG] Skipping Stop hook execution - workspace trust not accepted
+2025-12-17T20:17:34.574Z [DEBUG] Stream started - received first chunk
+2025-12-17T20:17:37.861Z [DEBUG] Skipping SubagentStop hook execution - workspace trust not accepted
+2025-12-17T20:18:32.037Z [DEBUG] Skipping Notification:idle_prompt hook execution - workspace trust not accepted
+2025-12-17T20:31:00.001Z [DEBUG] [SLOW OPERATION DETECTED] fs.statSync (6.1ms)
+2025-12-17T20:33:56.018Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2025-12-17T20:33:56.018Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2025-12-17T20:33:56.018Z [DEBUG] Hooks: Found 0 total hooks in registry
+2025-12-17T20:33:56.018Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2025-12-17T20:33:56.211Z [DEBUG] Skipping UserPromptSubmit hook execution - workspace trust not accepted
+2025-12-17T20:33:56.218Z [DEBUG] FileHistory: Making snapshot for message 772f8401-08e8-4105-b6b5-f4a2be2b9568
+2025-12-17T20:33:56.219Z [DEBUG] FileHistory: Missing tracked file: claude2.md
+2025-12-17T20:33:56.220Z [DEBUG] FileHistory: Added snapshot for 772f8401-08e8-4105-b6b5-f4a2be2b9568, tracking 1 files
+2025-12-17T20:33:57.722Z [DEBUG] Stream started - received first chunk
+2025-12-17T20:33:58.625Z [DEBUG] Stream started - received first chunk
+2025-12-17T20:34:01.598Z [DEBUG] executePreToolHooks called for tool: Bash
+2025-12-17T20:34:01.599Z [DEBUG] Skipping PreToolUse:Bash hook execution - workspace trust not accepted
+2025-12-17T20:34:01.704Z [DEBUG] tree-sitter: loaded from disk
+2025-12-17T20:34:02.372Z [DEBUG] Permission suggestions for Bash: [
+  {
+    "type": "addDirectories",
+    "directories": [
+      "C:\\Users\\Mughal Laptops\\.claude"
+    ],
+    "destination": "session"
+  },
+  {
+    "type": "setMode",
+    "mode": "acceptEdits",
+    "destination": "session"
+  }
+]
+2025-12-17T20:34:02.411Z [DEBUG] executePermissionRequestHooks called for tool: Bash
+2025-12-17T20:34:02.412Z [DEBUG] Skipping PermissionRequest:Bash hook execution - workspace trust not accepted
+2025-12-17T20:34:08.435Z [DEBUG] Skipping Notification:permission_prompt hook execution - workspace trust not accepted
+2025-12-17T20:34:30.598Z [DEBUG] AutoUpdaterWrapper: Installation type: npm-global
+2025-12-17T20:34:30.826Z [DEBUG] Session environment not yet supported on Windows
+2025-12-17T20:34:32.047Z [DEBUG] Skipping PostToolUse:Bash hook execution - workspace trust not accepted
+2025-12-17T20:34:32.106Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2025-12-17T20:34:32.106Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2025-12-17T20:34:32.106Z [DEBUG] Hooks: Found 0 total hooks in registry
+2025-12-17T20:34:32.106Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2025-12-17T20:34:33.765Z [DEBUG] Stream started - received first chunk
+2025-12-17T20:34:34.650Z [DEBUG] Stream started - received first chunk
+2025-12-17T20:34:47.046Z [DEBUG] executePreToolHooks called for tool: Write
+2025-12-17T20:34:47.047Z [DEBUG] Skipping PreToolUse:Write hook execution - workspace trust not accepted
+2025-12-17T20:34:47.560Z [DEBUG] executePermissionRequestHooks called for tool: Write
+2025-12-17T20:34:47.561Z [DEBUG] Skipping PermissionRequest:Write hook execution - workspace trust not accepted
+2025-12-17T20:34:53.600Z [DEBUG] Skipping Notification:permission_prompt hook execution - workspace trust not accepted
+2025-12-17T20:35:45.483Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude\commands\study-notes-creator.md.tmp.10112.1766003745483
+2025-12-17T20:35:45.489Z [DEBUG] [SLOW OPERATION DETECTED] fs.writeFileSync (6.3ms)
+2025-12-17T20:35:45.489Z [DEBUG] Temp file written successfully, size: 2443 bytes
+2025-12-17T20:35:45.489Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude\commands\study-notes-creator.md.tmp.10112.1766003745483 to C:\Users\Mughal Laptops\.claude\commands\study-notes-creator.md
+2025-12-17T20:35:45.491Z [DEBUG] File C:\Users\Mughal Laptops\.claude\commands\study-notes-creator.md written atomically
+2025-12-17T20:35:45.517Z [DEBUG] FileHistory: Tracked file modification for C:\Users\Mughal Laptops\.claude\commands\study-notes-creator.md
+2025-12-17T20:35:45.538Z [DEBUG] Skipping PostToolUse:Write hook execution - workspace trust not accepted
+2025-12-17T20:35:45.538Z [DEBUG] AutoUpdaterWrapper: Installation type: npm-global
+2025-12-17T20:35:45.654Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2025-12-17T20:35:45.654Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2025-12-17T20:35:45.654Z [DEBUG] Hooks: Found 0 total hooks in registry
+2025-12-17T20:35:45.654Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2025-12-17T20:35:48.240Z [DEBUG] Stream started - received first chunk
+2025-12-17T20:35:52.396Z [DEBUG] Language not supported while highlighting code, falling back to markdown:
+2025-12-17T20:35:52.397Z [DEBUG] Language not supported while highlighting code, falling back to markdown:
+2025-12-17T20:35:52.475Z [DEBUG] Skipping Stop hook execution - workspace trust not accepted
+2025-12-17T20:35:55.030Z [DEBUG] Stream started - received first chunk
+2025-12-17T20:35:57.222Z [DEBUG] Skipping SubagentStop hook execution - workspace trust not accepted
+2025-12-17T20:36:52.616Z [DEBUG] Skipping Notification:idle_prompt hook execution - workspace trust not accepted
+2025-12-17T23:50:50.597Z [DEBUG] npm view failed with code 1
+2025-12-17T23:50:50.597Z [DEBUG] npm stderr: (empty)
+2025-12-18T22:04:07.272Z [DEBUG] npm view failed with code 1
+2025-12-18T22:04:07.272Z [DEBUG] npm stderr: (empty)
+2025-12-18T22:34:03.764Z [DEBUG] AutoUpdater: Detected installation type: npm-global
+2025-12-18T22:34:03.764Z [DEBUG] AutoUpdater: Using global update method
+2025-12-18T22:34:16.794Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude.json.tmp.10112.1766097256794
+2025-12-18T22:34:16.794Z [DEBUG] Preserving file permissions: 100666
+2025-12-18T22:34:16.798Z [DEBUG] Temp file written successfully, size: 57219 bytes
+2025-12-18T22:34:16.798Z [DEBUG] Applied original permissions to temp file
+2025-12-18T22:34:16.798Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude.json.tmp.10112.1766097256794 to C:\Users\Mughal Laptops\.claude.json
+2025-12-18T22:34:16.799Z [DEBUG] File C:\Users\Mughal Laptops\.claude.json written atomically
+2025-12-18T22:41:08.319Z [DEBUG] rg error (signal=null, code=2, stderr: rg: .\Application Data: Access is denied. (os error 5)
+rg: .\Cookies: Access is denied. (os error 5)
+rg: .\Local Settings: Access is denied. (os error 5)
+rg: .\My Documents: Access is denied. (os error 5)
+rg: .\NetHood: Access is denied. (os error 5)
+rg: .\PrintHood: Access is denied. (os error 5)
+rg: .\Recent: Access is denied. (os error 5)
+rg: .\SendTo: Access is denied. (os error 5)
+rg: .\Start Menu: Access is denied. (os error 5)
+rg: .\Templates: Access is denied. (os error 5)
+rg: .\Documents\My Music: Access is denied. (os error 5)
+rg: .\Documents\My Pictures: Access is denied. (os error 5)
+rg: .\Documents\My Videos: Access is denied. (os error 5)
+rg: .\AppData\Local\Application Data: Access is denied. (os error 5)
+rg: .\AppData\Local\History: Access is denied. (os error 5)
+rg: .\AppData\Local\Temporary Internet Files: Access is denied. (os error 5)
+rg: .\AppData\Local\Temp\WinSAT: Access is denied. (os error 5)
+rg: .\AppData\Local\Microsoft\Windows\Temporary Internet Files: Access is denied. (os error 5)
+rg: .\AppData\Local\Microsoft\Windows\INetCache\Content.IE5: Access is denied. (os error 5)
+), 167834 results
+2025-12-18T22:41:09.384Z [DEBUG] [FileIndex] Not in bundled mode, using Fuse.js fallback
+2025-12-18T22:41:09.384Z [DEBUG] [FileIndex] Using Fuse.js fallback for search
+2025-12-18T22:41:34.355Z [DEBUG] AutoUpdaterWrapper: Installation type: npm-global
+2025-12-18T22:41:35.432Z [DEBUG] AutoUpdater: Detected installation type: npm-global
+2025-12-18T22:41:35.432Z [DEBUG] AutoUpdater: Using global update method
+2025-12-18T22:41:38.294Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude.json.tmp.10112.1766097698294
+2025-12-18T22:41:38.294Z [DEBUG] Preserving file permissions: 100666
+2025-12-18T22:41:38.300Z [DEBUG] [SLOW OPERATION DETECTED] fs.writeFileSync (6.0ms)
+2025-12-18T22:41:38.300Z [DEBUG] Temp file written successfully, size: 57219 bytes
+2025-12-18T22:41:38.301Z [DEBUG] Applied original permissions to temp file
+2025-12-18T22:41:38.301Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude.json.tmp.10112.1766097698294 to C:\Users\Mughal Laptops\.claude.json
+2025-12-18T22:41:38.302Z [DEBUG] File C:\Users\Mughal Laptops\.claude.json written atomically
+2025-12-18T22:44:16.859Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2025-12-18T22:44:16.860Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2025-12-18T22:44:16.860Z [DEBUG] Hooks: Found 0 total hooks in registry
+2025-12-18T22:44:16.860Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2025-12-18T22:44:17.136Z [DEBUG] Skipping UserPromptSubmit hook execution - workspace trust not accepted
+2025-12-18T22:44:17.149Z [DEBUG] FileHistory: Making snapshot for message ac5832a5-cacb-469f-9528-78ab3f18cc9f
+2025-12-18T22:44:17.151Z [DEBUG] FileHistory: Missing tracked file: claude2.md
+2025-12-18T22:44:17.152Z [DEBUG] FileHistory: Missing tracked file: .claude\commands\study-notes-creator.md
+2025-12-18T22:44:17.157Z [DEBUG] FileHistory: Added snapshot for ac5832a5-cacb-469f-9528-78ab3f18cc9f, tracking 2 files
+2025-12-18T22:44:18.295Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude.json.tmp.10112.1766097858295
+2025-12-18T22:44:18.295Z [DEBUG] Preserving file permissions: 100666
+2025-12-18T22:44:18.302Z [DEBUG] [SLOW OPERATION DETECTED] fs.writeFileSync (6.9ms)
+2025-12-18T22:44:18.302Z [DEBUG] Temp file written successfully, size: 57219 bytes
+2025-12-18T22:44:18.302Z [DEBUG] Applied original permissions to temp file
+2025-12-18T22:44:18.302Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude.json.tmp.10112.1766097858295 to C:\Users\Mughal Laptops\.claude.json
+2025-12-18T22:44:18.303Z [DEBUG] File C:\Users\Mughal Laptops\.claude.json written atomically
+2025-12-18T22:44:19.118Z [DEBUG] Stream started - received first chunk
+2025-12-18T22:44:20.061Z [DEBUG] Stream started - received first chunk
+2025-12-18T22:44:22.033Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2025-12-18T22:44:22.033Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2025-12-18T22:44:22.033Z [DEBUG] Hooks: Found 0 total hooks in registry
+2025-12-18T22:44:22.033Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2025-12-18T22:44:23.712Z [DEBUG] Stream started - received first chunk
+2025-12-18T22:44:25.904Z [DEBUG] executePreToolHooks called for tool: Glob
+2025-12-18T22:44:25.905Z [DEBUG] Skipping PreToolUse:Glob hook execution - workspace trust not accepted
+2025-12-18T22:44:29.076Z [DEBUG] rg error (signal=null, code=2, stderr: rg: C:\Users\Mughal Laptops\AppData\Local\Temp\WinSAT: IO error for operation on C:\Users\Mughal Laptops\AppData\Local\Temp\WinSAT: Access is denied. (os error 5)
+), 0 results
+2025-12-18T22:44:29.082Z [DEBUG] Skipping PostToolUse:Glob hook execution - workspace trust not accepted
+2025-12-18T22:44:29.128Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2025-12-18T22:44:29.128Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2025-12-18T22:44:29.128Z [DEBUG] Hooks: Found 0 total hooks in registry
+2025-12-18T22:44:29.128Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2025-12-18T22:44:30.975Z [DEBUG] Stream started - received first chunk
+2025-12-18T22:44:32.933Z [DEBUG] Skipping Stop hook execution - workspace trust not accepted
+2025-12-18T22:44:34.186Z [DEBUG] Stream started - received first chunk
+2025-12-18T22:44:37.016Z [DEBUG] Skipping SubagentStop hook execution - workspace trust not accepted
+2025-12-18T22:45:54.004Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2025-12-18T22:45:54.004Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2025-12-18T22:45:54.004Z [DEBUG] Hooks: Found 0 total hooks in registry
+2025-12-18T22:45:54.004Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2025-12-18T22:45:54.262Z [DEBUG] Skipping UserPromptSubmit hook execution - workspace trust not accepted
+2025-12-18T22:45:54.271Z [DEBUG] FileHistory: Making snapshot for message 35d918a1-a8f5-4551-bc28-3f34fc18b453
+2025-12-18T22:45:54.272Z [DEBUG] FileHistory: Missing tracked file: claude2.md
+2025-12-18T22:45:54.273Z [DEBUG] FileHistory: Missing tracked file: .claude\commands\study-notes-creator.md
+2025-12-18T22:45:54.274Z [DEBUG] FileHistory: Added snapshot for 35d918a1-a8f5-4551-bc28-3f34fc18b453, tracking 2 files
+2025-12-18T22:45:55.466Z [DEBUG] Stream started - received first chunk
+2025-12-18T22:45:55.871Z [DEBUG] Stream started - received first chunk
+2025-12-18T22:45:57.558Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2025-12-18T22:45:57.558Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2025-12-18T22:45:57.558Z [DEBUG] Hooks: Found 0 total hooks in registry
+2025-12-18T22:45:57.558Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2025-12-18T22:45:59.563Z [DEBUG] Stream started - received first chunk
+2025-12-18T22:46:00.753Z [DEBUG] executePreToolHooks called for tool: Glob
+2025-12-18T22:46:00.754Z [DEBUG] Skipping PreToolUse:Glob hook execution - workspace trust not accepted
+2025-12-18T22:46:03.965Z [DEBUG] rg error (signal=null, code=2, stderr: rg: C:\Users\Mughal Laptops\AppData\Local\Temp\WinSAT: IO error for operation on C:\Users\Mughal Laptops\AppData\Local\Temp\WinSAT: Access is denied. (os error 5)
+), 2 results
+2025-12-18T22:46:03.970Z [DEBUG] Skipping PostToolUse:Glob hook execution - workspace trust not accepted
+2025-12-18T22:46:03.995Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2025-12-18T22:46:03.995Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2025-12-18T22:46:03.995Z [DEBUG] Hooks: Found 0 total hooks in registry
+2025-12-18T22:46:03.995Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2025-12-18T22:46:05.471Z [DEBUG] Stream started - received first chunk
+2025-12-18T22:46:07.111Z [DEBUG] executePreToolHooks called for tool: Read
+2025-12-18T22:46:07.113Z [DEBUG] Skipping PreToolUse:Read hook execution - workspace trust not accepted
+2025-12-18T22:46:08.608Z [DEBUG] Skipping PostToolUse:Read hook execution - workspace trust not accepted
+2025-12-18T22:46:08.645Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2025-12-18T22:46:08.645Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2025-12-18T22:46:08.645Z [DEBUG] Hooks: Found 0 total hooks in registry
+2025-12-18T22:46:08.645Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2025-12-18T22:46:10.619Z [DEBUG] Stream started - received first chunk
+2025-12-18T22:46:12.998Z [DEBUG] executePreToolHooks called for tool: Bash
+2025-12-18T22:46:12.999Z [DEBUG] Skipping PreToolUse:Bash hook execution - workspace trust not accepted
+2025-12-18T22:46:13.257Z [DEBUG] Session environment not yet supported on Windows
+2025-12-18T22:46:14.061Z [DEBUG] Skipping PostToolUseFailure:Bash hook execution - workspace trust not accepted
+2025-12-18T22:46:14.098Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2025-12-18T22:46:14.098Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2025-12-18T22:46:14.098Z [DEBUG] Hooks: Found 0 total hooks in registry
+2025-12-18T22:46:14.098Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2025-12-18T22:46:16.483Z [DEBUG] Stream started - received first chunk
+2025-12-18T22:46:18.698Z [DEBUG] executePreToolHooks called for tool: Bash
+2025-12-18T22:46:18.699Z [DEBUG] Skipping PreToolUse:Bash hook execution - workspace trust not accepted
+2025-12-18T22:46:21.670Z [DEBUG] Stream started - received first chunk
+2025-12-18T22:46:22.388Z [DEBUG] Permission suggestions for Bash: [
+  {
+    "type": "addRules",
+    "rules": [
+      {
+        "toolName": "Bash",
+        "ruleContent": "cat:*"
+      }
+    ],
+    "behavior": "allow",
+    "destination": "localSettings"
+  }
+]
+2025-12-18T22:46:22.429Z [DEBUG] executePermissionRequestHooks called for tool: Bash
+2025-12-18T22:46:22.432Z [DEBUG] Skipping PermissionRequest:Bash hook execution - workspace trust not accepted
+2025-12-18T22:46:28.461Z [DEBUG] Skipping Notification:permission_prompt hook execution - workspace trust not accepted
+2025-12-18T22:47:05.394Z [DEBUG] AutoUpdaterWrapper: Installation type: npm-global
+2025-12-18T22:47:05.616Z [DEBUG] Session environment not yet supported on Windows
+2025-12-18T22:47:07.106Z [DEBUG] Skipping PostToolUse:Bash hook execution - workspace trust not accepted
+2025-12-18T22:47:07.165Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2025-12-18T22:47:07.165Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2025-12-18T22:47:07.165Z [DEBUG] Hooks: Found 0 total hooks in registry
+2025-12-18T22:47:07.165Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2025-12-18T22:47:07.400Z [DEBUG] AutoUpdater: Detected installation type: npm-global
+2025-12-18T22:47:07.400Z [DEBUG] AutoUpdater: Using global update method
+2025-12-18T22:47:08.415Z [DEBUG] Stream started - received first chunk
+2025-12-18T22:47:09.577Z [DEBUG] Stream started - received first chunk
+2025-12-18T22:47:11.282Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude.json.tmp.10112.1766098031282
+2025-12-18T22:47:11.283Z [DEBUG] Preserving file permissions: 100666
+2025-12-18T22:47:11.288Z [DEBUG] [SLOW OPERATION DETECTED] fs.writeFileSync (5.8ms)
+2025-12-18T22:47:11.288Z [DEBUG] Temp file written successfully, size: 57219 bytes
+2025-12-18T22:47:11.289Z [DEBUG] Applied original permissions to temp file
+2025-12-18T22:47:11.289Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude.json.tmp.10112.1766098031282 to C:\Users\Mughal Laptops\.claude.json
+2025-12-18T22:47:11.290Z [DEBUG] File C:\Users\Mughal Laptops\.claude.json written atomically
+2025-12-18T22:47:18.489Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude.json.tmp.10112.1766098038489
+2025-12-18T22:47:18.489Z [DEBUG] Preserving file permissions: 100666
+2025-12-18T22:47:18.496Z [DEBUG] [SLOW OPERATION DETECTED] fs.writeFileSync (6.2ms)
+2025-12-18T22:47:18.496Z [DEBUG] Temp file written successfully, size: 57146 bytes
+2025-12-18T22:47:18.497Z [DEBUG] Applied original permissions to temp file
+2025-12-18T22:47:18.497Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude.json.tmp.10112.1766098038489 to C:\Users\Mughal Laptops\.claude.json
+2025-12-18T22:47:18.499Z [DEBUG] File C:\Users\Mughal Laptops\.claude.json written atomically
+2025-12-18T22:47:18.506Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude.json.tmp.10112.1766098038506
+2025-12-18T22:47:18.506Z [DEBUG] Preserving file permissions: 100666
+2025-12-18T22:47:18.509Z [DEBUG] Temp file written successfully, size: 57219 bytes
+2025-12-18T22:47:18.509Z [DEBUG] Applied original permissions to temp file
+2025-12-18T22:47:18.509Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude.json.tmp.10112.1766098038506 to C:\Users\Mughal Laptops\.claude.json
+2025-12-18T22:47:18.512Z [DEBUG] File C:\Users\Mughal Laptops\.claude.json written atomically
+2025-12-18T22:47:19.751Z [DEBUG] Language not supported while highlighting code, falling back to markdown:
+2025-12-18T22:47:19.752Z [DEBUG] Language not supported while highlighting code, falling back to markdown:
+2025-12-18T22:47:19.836Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude.json.tmp.10112.1766098039836
+2025-12-18T22:47:19.837Z [DEBUG] Preserving file permissions: 100666
+2025-12-18T22:47:19.846Z [DEBUG] [SLOW OPERATION DETECTED] fs.writeFileSync (9.5ms)
+2025-12-18T22:47:19.846Z [DEBUG] Temp file written successfully, size: 57146 bytes
+2025-12-18T22:47:19.847Z [DEBUG] Applied original permissions to temp file
+2025-12-18T22:47:19.847Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude.json.tmp.10112.1766098039836 to C:\Users\Mughal Laptops\.claude.json
+2025-12-18T22:47:19.848Z [DEBUG] File C:\Users\Mughal Laptops\.claude.json written atomically
+2025-12-18T22:47:19.862Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude.json.tmp.10112.1766098039862
+2025-12-18T22:47:19.862Z [DEBUG] Preserving file permissions: 100666
+2025-12-18T22:47:19.865Z [DEBUG] Temp file written successfully, size: 57219 bytes
+2025-12-18T22:47:19.865Z [DEBUG] Applied original permissions to temp file
+2025-12-18T22:47:19.865Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude.json.tmp.10112.1766098039862 to C:\Users\Mughal Laptops\.claude.json
+2025-12-18T22:47:19.866Z [DEBUG] File C:\Users\Mughal Laptops\.claude.json written atomically
+2025-12-18T22:47:19.867Z [DEBUG] AutoUpdaterWrapper: Installation type: npm-global
+2025-12-18T22:47:21.339Z [DEBUG] AutoUpdater: Detected installation type: npm-global
+2025-12-18T22:47:21.339Z [DEBUG] AutoUpdater: Using global update method
+2025-12-18T22:47:24.410Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude.json.tmp.10112.1766098044410
+2025-12-18T22:47:24.410Z [DEBUG] Preserving file permissions: 100666
+2025-12-18T22:47:24.417Z [DEBUG] [SLOW OPERATION DETECTED] fs.writeFileSync (7.1ms)
+2025-12-18T22:47:24.417Z [DEBUG] Temp file written successfully, size: 57219 bytes
+2025-12-18T22:47:24.418Z [DEBUG] Applied original permissions to temp file
+2025-12-18T22:47:24.418Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude.json.tmp.10112.1766098044410 to C:\Users\Mughal Laptops\.claude.json
+2025-12-18T22:47:24.419Z [DEBUG] File C:\Users\Mughal Laptops\.claude.json written atomically
+2025-12-18T22:47:58.200Z [DEBUG] [SLOW OPERATION DETECTED] fs.existsSync (7.0ms)
+2025-12-18T22:48:44.068Z [WARN] Streaming stall detected: 91.5s gap between events (stall #1)
+2025-12-18T22:48:47.815Z [WARN] Streaming completed with 1 stall(s), total stall time: 91.5s
+2025-12-18T22:48:48.007Z [DEBUG] executePreToolHooks called for tool: Write
+2025-12-18T22:48:48.008Z [DEBUG] Skipping PreToolUse:Write hook execution - workspace trust not accepted
+2025-12-18T22:48:49.108Z [DEBUG] Permission suggestions for Write: [
+  {
+    "type": "setMode",
+    "mode": "acceptEdits",
+    "destination": "session"
+  }
+]
+2025-12-18T22:48:49.676Z [DEBUG] executePermissionRequestHooks called for tool: Write
+2025-12-18T22:48:49.676Z [DEBUG] Skipping PermissionRequest:Write hook execution - workspace trust not accepted
+2025-12-18T22:48:55.727Z [DEBUG] Skipping Notification:permission_prompt hook execution - workspace trust not accepted
+2025-12-18T22:50:14.094Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude-code-router\Markdown-formatting\skills\lesson-1.md.tmp.10112.1766098214094
+2025-12-18T22:50:14.101Z [DEBUG] [SLOW OPERATION DETECTED] fs.writeFileSync (6.5ms)
+2025-12-18T22:50:14.101Z [DEBUG] Temp file written successfully, size: 16701 bytes
+2025-12-18T22:50:14.101Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude-code-router\Markdown-formatting\skills\lesson-1.md.tmp.10112.1766098214094 to C:\Users\Mughal Laptops\.claude-code-router\Markdown-formatting\skills\lesson-1.md
+2025-12-18T22:50:14.102Z [DEBUG] File C:\Users\Mughal Laptops\.claude-code-router\Markdown-formatting\skills\lesson-1.md written atomically
+2025-12-18T22:50:14.127Z [DEBUG] FileHistory: Tracked file modification for C:\Users\Mughal Laptops\.claude-code-router\Markdown-formatting\skills\lesson-1.md
+2025-12-18T22:50:14.256Z [DEBUG] Skipping PostToolUse:Write hook execution - workspace trust not accepted
+2025-12-18T22:50:14.256Z [DEBUG] AutoUpdaterWrapper: Installation type: npm-global
+2025-12-18T22:50:14.392Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2025-12-18T22:50:14.392Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2025-12-18T22:50:14.392Z [DEBUG] Hooks: Found 0 total hooks in registry
+2025-12-18T22:50:14.392Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2025-12-18T22:50:15.648Z [DEBUG] [SLOW OPERATION DETECTED] fs.existsSync (8.6ms)
+2025-12-18T22:50:15.751Z [DEBUG] AutoUpdater: Detected installation type: npm-global
+2025-12-18T22:50:15.751Z [DEBUG] AutoUpdater: Using global update method
+2025-12-18T22:50:16.858Z [DEBUG] Stream started - received first chunk
+2025-12-18T22:50:18.558Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude.json.tmp.10112.1766098218558
+2025-12-18T22:50:18.558Z [DEBUG] Preserving file permissions: 100666
+2025-12-18T22:50:18.564Z [DEBUG] [SLOW OPERATION DETECTED] fs.writeFileSync (6.0ms)
+2025-12-18T22:50:18.564Z [DEBUG] Temp file written successfully, size: 57219 bytes
+2025-12-18T22:50:18.565Z [DEBUG] Applied original permissions to temp file
+2025-12-18T22:50:18.565Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude.json.tmp.10112.1766098218558 to C:\Users\Mughal Laptops\.claude.json
+2025-12-18T22:50:18.565Z [DEBUG] File C:\Users\Mughal Laptops\.claude.json written atomically
+2025-12-18T22:50:21.950Z [DEBUG] Skipping Stop hook execution - workspace trust not accepted
+2025-12-18T22:50:23.288Z [DEBUG] Stream started - received first chunk
+2025-12-18T22:50:27.268Z [DEBUG] Skipping SubagentStop hook execution - workspace trust not accepted
+2025-12-18T22:51:22.132Z [DEBUG] Skipping Notification:idle_prompt hook execution - workspace trust not accepted
+2025-12-18T23:07:11.028Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2025-12-18T23:07:11.028Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2025-12-18T23:07:11.028Z [DEBUG] Hooks: Found 0 total hooks in registry
+2025-12-18T23:07:11.028Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2025-12-18T23:07:11.439Z [DEBUG] Skipping UserPromptSubmit hook execution - workspace trust not accepted
+2025-12-18T23:07:11.446Z [DEBUG] FileHistory: Making snapshot for message aedea095-b48a-49b4-8006-a802b50bef9e
+2025-12-18T23:07:11.447Z [DEBUG] FileHistory: Missing tracked file: claude2.md
+2025-12-18T23:07:11.448Z [DEBUG] FileHistory: Missing tracked file: .claude\commands\study-notes-creator.md
+2025-12-18T23:07:11.449Z [DEBUG] FileHistory: Added snapshot for aedea095-b48a-49b4-8006-a802b50bef9e, tracking 3 files
+2025-12-18T23:07:12.472Z [DEBUG] Stream started - received first chunk
+2025-12-18T23:07:13.686Z [DEBUG] Stream started - received first chunk
+2025-12-18T23:07:16.867Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2025-12-18T23:07:16.867Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2025-12-18T23:07:16.867Z [DEBUG] Hooks: Found 0 total hooks in registry
+2025-12-18T23:07:16.867Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2025-12-18T23:07:18.881Z [DEBUG] Stream started - received first chunk
+2025-12-18T23:07:20.188Z [DEBUG] executePreToolHooks called for tool: Glob
+2025-12-18T23:07:20.189Z [DEBUG] Skipping PreToolUse:Glob hook execution - workspace trust not accepted
+2025-12-18T23:07:23.797Z [DEBUG] rg error (signal=null, code=2, stderr: rg: C:\Users\Mughal Laptops\AppData\Local\Temp\WinSAT: IO error for operation on C:\Users\Mughal Laptops\AppData\Local\Temp\WinSAT: Access is denied. (os error 5)
+), 2 results
+2025-12-18T23:07:23.801Z [DEBUG] Skipping PostToolUse:Glob hook execution - workspace trust not accepted
+2025-12-18T23:07:23.831Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2025-12-18T23:07:23.831Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2025-12-18T23:07:23.831Z [DEBUG] Hooks: Found 0 total hooks in registry
+2025-12-18T23:07:23.831Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2025-12-18T23:07:25.941Z [DEBUG] Stream started - received first chunk
+2025-12-18T23:07:27.648Z [DEBUG] executePreToolHooks called for tool: Read
+2025-12-18T23:07:27.649Z [DEBUG] Skipping PreToolUse:Read hook execution - workspace trust not accepted
+2025-12-18T23:07:29.132Z [DEBUG] Skipping PostToolUse:Read hook execution - workspace trust not accepted
+2025-12-18T23:07:29.156Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2025-12-18T23:07:29.156Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2025-12-18T23:07:29.156Z [DEBUG] Hooks: Found 0 total hooks in registry
+2025-12-18T23:07:29.156Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2025-12-18T23:07:31.662Z [DEBUG] Stream started - received first chunk
+2025-12-18T23:07:36.104Z [DEBUG] [SLOW OPERATION DETECTED] fs.existsSync (24.1ms)
+2025-12-18T23:07:36.573Z [DEBUG] [SLOW OPERATION DETECTED] fs.statSync (9.3ms)
+2025-12-18T23:07:39.798Z [DEBUG] executePreToolHooks called for tool: Edit
+2025-12-18T23:07:39.798Z [DEBUG] Skipping PreToolUse:Edit hook execution - workspace trust not accepted
+2025-12-18T23:07:40.914Z [DEBUG] Permission suggestions for Edit: [
+  {
+    "type": "setMode",
+    "mode": "acceptEdits",
+    "destination": "session"
+  }
+]
+2025-12-18T23:07:41.230Z [DEBUG] executePermissionRequestHooks called for tool: Edit
+2025-12-18T23:07:41.231Z [DEBUG] Skipping PermissionRequest:Edit hook execution - workspace trust not accepted
+2025-12-18T23:07:47.258Z [DEBUG] Skipping Notification:permission_prompt hook execution - workspace trust not accepted
+2025-12-18T23:07:52.535Z [ERROR] Error: Error: String not found in file. Failed to apply edit.
+    at $TA (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:1547:726)
+    at r81 (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:1547:104)
+    at Object.$F2 [as renderToolUseRejectedMessage] (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:1808:120)
+    at Jp2 (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:2603:2616)
+    at VG (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:213:20693)
+    at wY (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:213:39055)
+    at js (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:213:49660)
+    at xJ (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:213:85797)
+    at kf (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:213:84777)
+    at j_ (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:213:84602)
+2025-12-18T23:07:52.752Z [DEBUG] AutoUpdaterWrapper: Installation type: npm-global
+2025-12-18T23:07:53.931Z [DEBUG] AutoUpdater: Detected installation type: npm-global
+2025-12-18T23:07:53.931Z [DEBUG] AutoUpdater: Using global update method
+2025-12-18T23:07:56.757Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude.json.tmp.10112.1766099276757
+2025-12-18T23:07:56.757Z [DEBUG] Preserving file permissions: 100666
+2025-12-18T23:07:56.763Z [DEBUG] [SLOW OPERATION DETECTED] fs.writeFileSync (6.1ms)
+2025-12-18T23:07:56.763Z [DEBUG] Temp file written successfully, size: 57219 bytes
+2025-12-18T23:07:56.763Z [DEBUG] Applied original permissions to temp file
+2025-12-18T23:07:56.763Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude.json.tmp.10112.1766099276757 to C:\Users\Mughal Laptops\.claude.json
+2025-12-18T23:07:56.764Z [DEBUG] File C:\Users\Mughal Laptops\.claude.json written atomically
+2025-12-18T23:15:07.612Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2025-12-18T23:15:07.612Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2025-12-18T23:15:07.612Z [DEBUG] Hooks: Found 0 total hooks in registry
+2025-12-18T23:15:07.612Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2025-12-18T23:15:08.014Z [DEBUG] Skipping UserPromptSubmit hook execution - workspace trust not accepted
+2025-12-18T23:15:08.020Z [DEBUG] FileHistory: Making snapshot for message 16366e15-421f-4163-909a-7b5e621adfd9
+2025-12-18T23:15:08.022Z [DEBUG] FileHistory: Missing tracked file: claude2.md
+2025-12-18T23:15:08.023Z [DEBUG] FileHistory: Missing tracked file: .claude\commands\study-notes-creator.md
+2025-12-18T23:15:08.024Z [DEBUG] FileHistory: Added snapshot for 16366e15-421f-4163-909a-7b5e621adfd9, tracking 3 files
+2025-12-18T23:15:09.012Z [DEBUG] Stream started - received first chunk
+2025-12-18T23:15:10.089Z [DEBUG] Stream started - received first chunk
+2025-12-18T23:15:13.249Z [DEBUG] executePreToolHooks called for tool: Edit
+2025-12-18T23:15:13.251Z [DEBUG] Skipping PreToolUse:Edit hook execution - workspace trust not accepted
+2025-12-18T23:15:14.386Z [DEBUG] Permission suggestions for Edit: [
+  {
+    "type": "setMode",
+    "mode": "acceptEdits",
+    "destination": "session"
+  }
+]
+2025-12-18T23:15:14.567Z [DEBUG] executePermissionRequestHooks called for tool: Edit
+2025-12-18T23:15:14.567Z [DEBUG] Skipping PermissionRequest:Edit hook execution - workspace trust not accepted
+2025-12-18T23:15:17.832Z [DEBUG] AutoUpdaterWrapper: Installation type: npm-global
+2025-12-18T23:15:17.838Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude-code-router\Markdown-formatting\skills\study-notes-creator.md.tmp.10112.1766099717838
+2025-12-18T23:15:17.838Z [DEBUG] Preserving file permissions: 100666
+2025-12-18T23:15:17.845Z [DEBUG] [SLOW OPERATION DETECTED] fs.writeFileSync (6.3ms)
+2025-12-18T23:15:17.845Z [DEBUG] Temp file written successfully, size: 2712 bytes
+2025-12-18T23:15:17.845Z [DEBUG] Applied original permissions to temp file
+2025-12-18T23:15:17.845Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude-code-router\Markdown-formatting\skills\study-notes-creator.md.tmp.10112.1766099717838 to C:\Users\Mughal Laptops\.claude-code-router\Markdown-formatting\skills\study-notes-creator.md
+2025-12-18T23:15:17.847Z [DEBUG] File C:\Users\Mughal Laptops\.claude-code-router\Markdown-formatting\skills\study-notes-creator.md written atomically
+2025-12-18T23:15:17.874Z [DEBUG] FileHistory: Tracked file modification for C:\Users\Mughal Laptops\.claude-code-router\Markdown-formatting\skills\study-notes-creator.md
+2025-12-18T23:15:17.884Z [DEBUG] Skipping PostToolUse:Edit hook execution - workspace trust not accepted
+2025-12-18T23:15:18.008Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2025-12-18T23:15:18.008Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2025-12-18T23:15:18.008Z [DEBUG] Hooks: Found 0 total hooks in registry
+2025-12-18T23:15:18.008Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2025-12-18T23:15:19.445Z [DEBUG] AutoUpdater: Detected installation type: npm-global
+2025-12-18T23:15:19.445Z [DEBUG] AutoUpdater: Using global update method
+2025-12-18T23:15:21.182Z [DEBUG] Stream started - received first chunk
+2025-12-18T23:15:22.595Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude.json.tmp.10112.1766099722595
+2025-12-18T23:15:22.596Z [DEBUG] Preserving file permissions: 100666
+2025-12-18T23:15:22.605Z [DEBUG] [SLOW OPERATION DETECTED] fs.writeFileSync (9.0ms)
+2025-12-18T23:15:22.605Z [DEBUG] Temp file written successfully, size: 57219 bytes
+2025-12-18T23:15:22.605Z [DEBUG] Applied original permissions to temp file
+2025-12-18T23:15:22.605Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude.json.tmp.10112.1766099722595 to C:\Users\Mughal Laptops\.claude.json
+2025-12-18T23:15:22.606Z [DEBUG] File C:\Users\Mughal Laptops\.claude.json written atomically
+2025-12-18T23:15:23.873Z [DEBUG] Skipping Stop hook execution - workspace trust not accepted
+2025-12-18T23:15:25.435Z [DEBUG] Stream started - received first chunk
+2025-12-18T23:15:28.989Z [DEBUG] Skipping SubagentStop hook execution - workspace trust not accepted
+2025-12-18T23:16:24.009Z [DEBUG] Skipping Notification:idle_prompt hook execution - workspace trust not accepted
+2025-12-18T23:19:49.104Z [ERROR] Error: Error: 1P event logging: 1 events failed to export
+    at fg1.queueFailedEvents (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:91002)
+    at fg1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:90098)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2025-12-18T23:19:49.106Z [ERROR] Error: Error: {"stack":"Error: Failed to export 1 events\n    at fg1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:90189)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)","message":"Failed to export 1 events","name":"Error"}
+    at uJ0.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:1621:35485)
+    at Eb1.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:33374)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:64748
+    at dA8 (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:65294)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:193:20030
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2025-12-18T23:21:28.710Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2025-12-18T23:21:28.710Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2025-12-18T23:21:28.710Z [DEBUG] Hooks: Found 0 total hooks in registry
+2025-12-18T23:21:28.710Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2025-12-18T23:21:29.254Z [DEBUG] Skipping UserPromptSubmit hook execution - workspace trust not accepted
+2025-12-18T23:21:29.266Z [DEBUG] FileHistory: Making snapshot for message 3786d543-f28b-41d2-9592-408aa6a8c821
+2025-12-18T23:21:29.268Z [DEBUG] FileHistory: Missing tracked file: claude2.md
+2025-12-18T23:21:29.269Z [DEBUG] FileHistory: Missing tracked file: .claude\commands\study-notes-creator.md
+2025-12-18T23:21:29.270Z [DEBUG] FileHistory: Added snapshot for 3786d543-f28b-41d2-9592-408aa6a8c821, tracking 4 files
+2025-12-18T23:21:29.401Z [ERROR] Error streaming, falling back to non-streaming mode: Connection error.
+2025-12-18T23:21:29.472Z [ERROR] Error streaming, falling back to non-streaming mode: Connection error.
+2025-12-18T23:21:33.681Z [ERROR] Error: Error: 1P event logging: 41 events failed to export
+    at fg1.queueFailedEvents (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:91002)
+    at fg1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:90098)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2025-12-18T23:21:33.682Z [ERROR] Error: Error: {"stack":"Error: Failed to export 41 events\n    at fg1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:90189)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)","message":"Failed to export 41 events","name":"Error"}
+    at uJ0.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:1621:35485)
+    at Eb1.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:33374)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:64748
+    at dA8 (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:65294)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:193:20030
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2025-12-18T23:21:38.724Z [ERROR] Error: Error: 1P event logging: 7 events failed to export
+    at fg1.queueFailedEvents (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:91002)
+    at fg1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:90098)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2025-12-18T23:21:38.725Z [ERROR] Error: Error: {"stack":"Error: Failed to export 7 events\n    at fg1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:90189)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)","message":"Failed to export 7 events","name":"Error"}
+    at uJ0.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:1621:35485)
+    at Eb1.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:33374)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:64748
+    at dA8 (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:65294)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:193:20030
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2025-12-18T23:21:51.757Z [ERROR] Error: Error: 1P event logging: 5 events failed to export
+    at fg1.queueFailedEvents (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:91002)
+    at fg1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:90098)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2025-12-18T23:21:51.757Z [ERROR] Error: Error: {"stack":"Error: Failed to export 5 events\n    at fg1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:90189)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)","message":"Failed to export 5 events","name":"Error"}
+    at uJ0.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:1621:35485)
+    at Eb1.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:33374)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:64748
+    at dA8 (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:65294)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:193:20030
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2025-12-18T23:22:00.184Z [DEBUG] [SLOW OPERATION DETECTED] fs.statSync (7.3ms)
+2025-12-18T23:22:11.250Z [ERROR] Error: Error: 1P event logging: 5 events failed to export
+    at fg1.queueFailedEvents (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:91002)
+    at fg1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:90098)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2025-12-18T23:22:11.251Z [ERROR] Error: Error: {"stack":"Error: Failed to export 5 events\n    at fg1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:90189)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)","message":"Failed to export 5 events","name":"Error"}
+    at uJ0.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:1621:35485)
+    at Eb1.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:33374)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:64748
+    at dA8 (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:65294)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:193:20030
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2025-12-18T23:22:12.317Z [ERROR] Error in non-streaming fallback: Request was aborted.
+2025-12-18T23:22:12.317Z [ERROR] Error: Error: Request was aborted.
+    at AbortSignal.Y (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:1284:9467)
+    at [nodejs.internal.kHybridDispatch] (node:internal/event_target:845:20)
+    at AbortSignal.dispatchEvent (node:internal/event_target:778:26)
+    at runAbort (node:internal/abort_controller:488:10)
+    at abortSignal (node:internal/abort_controller:459:3)
+    at AbortController.abort (node:internal/abort_controller:507:5)
+    at uX (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:2899:56373)
+    at Object.current (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:2811:5252)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:340:2516
+    at cl.J (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:340:3364)
+2025-12-18T23:22:12.469Z [DEBUG] [SLOW OPERATION DETECTED] fs.statSync (7.0ms)
+2025-12-18T23:22:17.432Z [ERROR] Error: Error: 1P event logging: 3 events failed to export
+    at fg1.queueFailedEvents (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:91002)
+    at fg1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:90098)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2025-12-18T23:22:17.432Z [ERROR] Error: Error: {"stack":"Error: Failed to export 3 events\n    at fg1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:90189)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)","message":"Failed to export 3 events","name":"Error"}
+    at uJ0.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:1621:35485)
+    at Eb1.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:33374)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:64748
+    at dA8 (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:65294)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:193:20030
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2025-12-18T23:22:22.584Z [ERROR] Error: Error: 1P event logging: 12 events failed to export
+    at fg1.queueFailedEvents (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:91002)
+    at fg1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:90098)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2025-12-18T23:22:22.584Z [ERROR] Error: Error: {"stack":"Error: Failed to export 12 events\n    at fg1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:90189)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)","message":"Failed to export 12 events","name":"Error"}
+    at uJ0.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:1621:35485)
+    at Eb1.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:33374)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:64748
+    at dA8 (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:65294)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:193:20030
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2025-12-18T23:22:27.428Z [ERROR] Error: Error: getaddrinfo ENOTFOUND http-intake.logs.datadoghq.com
+    at p8A.from (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:43:15224)
+    at o$.<anonymous> (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:57:10020)
+    at o$.emit (node:events:520:35)
+    at o$.emit (node:domain:489:12)
+    at KU1.<computed> (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:56:3432)
+    at ClientRequest.emit (node:events:520:35)
+    at ClientRequest.emit (node:domain:489:12)
+    at emitErrorEvent (node:_http_client:108:11)
+    at TLSSocket.socketErrorListener (node:_http_client:575:5)
+    at TLSSocket.emit (node:events:508:28)
+    at TFA.request (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:59:2130)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async UO0 (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:4887:4053)
+2025-12-18T23:22:31.971Z [ERROR] Error: Error: 1P event logging: 22 events failed to export
+    at fg1.queueFailedEvents (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:91002)
+    at fg1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:90098)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2025-12-18T23:22:31.971Z [ERROR] Error: Error: {"stack":"Error: Failed to export 22 events\n    at fg1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:90189)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)","message":"Failed to export 22 events","name":"Error"}
+    at uJ0.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:1621:35485)
+    at Eb1.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:33374)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:64748
+    at dA8 (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:65294)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:193:20030
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2025-12-18T23:22:38.209Z [ERROR] Error: Error: 1P event logging: 5 events failed to export
+    at fg1.queueFailedEvents (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:91002)
+    at fg1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:90098)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2025-12-18T23:22:38.209Z [ERROR] Error: Error: {"stack":"Error: Failed to export 5 events\n    at fg1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:90189)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)","message":"Failed to export 5 events","name":"Error"}
+    at uJ0.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:1621:35485)
+    at Eb1.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:33374)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:64748
+    at dA8 (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:65294)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:193:20030
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2025-12-18T23:22:43.464Z [ERROR] Error: Error: 1P event logging: 19 events failed to export
+    at fg1.queueFailedEvents (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:91002)
+    at fg1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:90098)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2025-12-18T23:22:43.464Z [ERROR] Error: Error: {"stack":"Error: Failed to export 19 events\n    at fg1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:90189)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)","message":"Failed to export 19 events","name":"Error"}
+    at uJ0.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:1621:35485)
+    at Eb1.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:33374)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:64748
+    at dA8 (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:65294)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:193:20030
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2025-12-18T23:22:50.840Z [ERROR] Error: Error: 1P event logging: 14 events failed to export
+    at fg1.queueFailedEvents (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:91002)
+    at fg1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:90098)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2025-12-18T23:22:50.841Z [ERROR] Error: Error: {"stack":"Error: Failed to export 14 events\n    at fg1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:90189)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)","message":"Failed to export 14 events","name":"Error"}
+    at uJ0.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:1621:35485)
+    at Eb1.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:33374)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:64748
+    at dA8 (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:65294)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:193:20030
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2025-12-18T23:22:56.335Z [ERROR] Error: Error: 1P event logging: 14 events failed to export
+    at fg1.queueFailedEvents (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:91002)
+    at fg1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:90098)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2025-12-18T23:22:56.336Z [ERROR] Error: Error: {"stack":"Error: Failed to export 14 events\n    at fg1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:90189)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)","message":"Failed to export 14 events","name":"Error"}
+    at uJ0.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:1621:35485)
+    at Eb1.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:33374)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:64748
+    at dA8 (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:65294)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:193:20030
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2025-12-18T23:22:59.317Z [DEBUG] [SLOW OPERATION DETECTED] fs.existsSync (6.5ms)
+2025-12-18T23:23:02.013Z [ERROR] Error: Error: 1P event logging: 13 events failed to export
+    at fg1.queueFailedEvents (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:91002)
+    at fg1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:90098)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2025-12-18T23:23:02.013Z [ERROR] Error: Error: {"stack":"Error: Failed to export 13 events\n    at fg1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:90189)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)","message":"Failed to export 13 events","name":"Error"}
+    at uJ0.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:1621:35485)
+    at Eb1.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:33374)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:64748
+    at dA8 (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:65294)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:193:20030
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2025-12-18T23:23:07.214Z [ERROR] Error: Error: 1P event logging: 13 events failed to export
+    at fg1.queueFailedEvents (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:91002)
+    at fg1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:90098)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2025-12-18T23:23:07.215Z [ERROR] Error: Error: {"stack":"Error: Failed to export 13 events\n    at fg1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:90189)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)","message":"Failed to export 13 events","name":"Error"}
+    at uJ0.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:1621:35485)
+    at Eb1.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:33374)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:64748
+    at dA8 (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:65294)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:193:20030
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2025-12-18T23:23:15.693Z [ERROR] Error: Error: 1P event logging: 11 events failed to export
+    at fg1.queueFailedEvents (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:91002)
+    at fg1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:90098)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2025-12-18T23:23:15.693Z [ERROR] Error: Error: {"stack":"Error: Failed to export 11 events\n    at fg1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:90189)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)","message":"Failed to export 11 events","name":"Error"}
+    at uJ0.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:1621:35485)
+    at Eb1.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:33374)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:64748
+    at dA8 (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:65294)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:193:20030
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2025-12-18T23:23:25.069Z [ERROR] Error: Error: 1P event logging: 2 events failed to export
+    at fg1.queueFailedEvents (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:91002)
+    at fg1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:90098)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2025-12-18T23:23:25.070Z [ERROR] Error: Error: {"stack":"Error: Failed to export 2 events\n    at fg1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:90189)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)","message":"Failed to export 2 events","name":"Error"}
+    at uJ0.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:1621:35485)
+    at Eb1.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:33374)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:64748
+    at dA8 (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:65294)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:193:20030
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2025-12-18T23:24:04.451Z [ERROR] Error: Error: 1P event logging: 2 events failed to export
+    at fg1.queueFailedEvents (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:91002)
+    at fg1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:90098)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2025-12-18T23:24:04.451Z [ERROR] Error: Error: {"stack":"Error: Failed to export 2 events\n    at fg1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:90189)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)","message":"Failed to export 2 events","name":"Error"}
+    at uJ0.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:1621:35485)
+    at Eb1.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:33374)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:64748
+    at dA8 (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:65294)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:193:20030
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2025-12-18T23:24:35.419Z [ERROR] Error in non-streaming fallback: Connection error.
+2025-12-18T23:24:35.419Z [ERROR] Connection error details: code=ENOTFOUND, message=getaddrinfo ENOTFOUND api.anthropic.com
+2025-12-18T23:24:35.419Z [ERROR] Error: Error: Connection error.
+    at BT.makeRequest (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:797:4542)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async k81.model (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:4612:6322)
+    at async k81 (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:1284:19528)
+    at async yZ9 (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:4612:6476)
+    at async file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:4610:3557
+    at async gt1 (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:947:2038)
+    at async qm (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:4610:3528)
+    at async file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:4612:10164
+    at async ht1 (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:946:17478)
+2025-12-18T23:24:35.424Z [ERROR] SyntaxError: SyntaxError: Expected property name or '}' in JSON at position 1 (line 1 column 2)
+    at JSON.parse (<anonymous>)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:75:715
+    at B (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:8:6526)
+    at X_B (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:948:2817)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2025-12-18T23:24:40.436Z [ERROR] Error: Error: 1P event logging: 2 events failed to export
+    at fg1.queueFailedEvents (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:91002)
+    at fg1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:90098)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2025-12-18T23:24:40.436Z [ERROR] Error: Error: {"stack":"Error: Failed to export 2 events\n    at fg1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:90189)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)","message":"Failed to export 2 events","name":"Error"}
+    at uJ0.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:1621:35485)
+    at Eb1.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:33374)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:64748
+    at dA8 (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:65294)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:193:20030
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2025-12-18T23:24:50.435Z [ERROR] Error: Error: getaddrinfo ENOTFOUND http-intake.logs.datadoghq.com
+    at p8A.from (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:43:15224)
+    at o$.<anonymous> (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:57:10020)
+    at o$.emit (node:events:520:35)
+    at o$.emit (node:domain:489:12)
+    at KU1.<computed> (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:56:3432)
+    at ClientRequest.emit (node:events:520:35)
+    at ClientRequest.emit (node:domain:489:12)
+    at emitErrorEvent (node:_http_client:108:11)
+    at TLSSocket.socketErrorListener (node:_http_client:575:5)
+    at TLSSocket.emit (node:events:508:28)
+    at TFA.request (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:59:2130)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async UO0 (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:4887:4053)
+2025-12-18T23:25:17.113Z [ERROR] Error: Error: 1P event logging: 10 events failed to export
+    at fg1.queueFailedEvents (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:91002)
+    at fg1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:90098)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2025-12-18T23:25:17.113Z [ERROR] Error: Error: {"stack":"Error: Failed to export 10 events\n    at fg1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:90189)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)","message":"Failed to export 10 events","name":"Error"}
+    at uJ0.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:1621:35485)
+    at Eb1.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:33374)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:64748
+    at dA8 (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:65294)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:193:20030
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2025-12-18T23:25:31.025Z [ERROR] Error: Error: 1P event logging: 21 events failed to export
+    at fg1.queueFailedEvents (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:91002)
+    at fg1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:90098)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2025-12-18T23:25:31.025Z [ERROR] Error: Error: {"stack":"Error: Failed to export 21 events\n    at fg1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:90189)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)","message":"Failed to export 21 events","name":"Error"}
+    at uJ0.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:1621:35485)
+    at Eb1.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:33374)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:64748
+    at dA8 (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:65294)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:193:20030
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2025-12-18T23:25:39.350Z [ERROR] Error: Error: 1P event logging: 10 events failed to export
+    at fg1.queueFailedEvents (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:91002)
+    at fg1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:90098)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2025-12-18T23:25:39.350Z [ERROR] Error: Error: {"stack":"Error: Failed to export 10 events\n    at fg1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:90189)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)","message":"Failed to export 10 events","name":"Error"}
+    at uJ0.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:1621:35485)
+    at Eb1.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:33374)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:64748
+    at dA8 (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:65294)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:193:20030
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2025-12-18T23:25:45.252Z [ERROR] Error: Error: 1P event logging: 10 events failed to export
+    at fg1.queueFailedEvents (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:91002)
+    at fg1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:90098)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2025-12-18T23:25:45.253Z [ERROR] Error: Error: {"stack":"Error: Failed to export 10 events\n    at fg1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:90189)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)","message":"Failed to export 10 events","name":"Error"}
+    at uJ0.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:1621:35485)
+    at Eb1.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:33374)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:64748
+    at dA8 (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:65294)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:193:20030
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2025-12-18T23:25:52.167Z [ERROR] Error: Error: 1P event logging: 18 events failed to export
+    at fg1.queueFailedEvents (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:91002)
+    at fg1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:90098)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2025-12-18T23:25:52.167Z [ERROR] Error: Error: {"stack":"Error: Failed to export 18 events\n    at fg1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:90189)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)","message":"Failed to export 18 events","name":"Error"}
+    at uJ0.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:1621:35485)
+    at Eb1.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:33374)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:64748
+    at dA8 (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:65294)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:193:20030
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2025-12-18T23:25:57.375Z [ERROR] Error: Error: 1P event logging: 18 events failed to export
+    at fg1.queueFailedEvents (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:91002)
+    at fg1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:90098)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2025-12-18T23:25:57.376Z [ERROR] Error: Error: {"stack":"Error: Failed to export 18 events\n    at fg1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:90189)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)","message":"Failed to export 18 events","name":"Error"}
+    at uJ0.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:1621:35485)
+    at Eb1.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:33374)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:64748
+    at dA8 (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:65294)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:193:20030
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2025-12-18T23:26:02.840Z [ERROR] Error: Error: 1P event logging: 20 events failed to export
+    at fg1.queueFailedEvents (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:91002)
+    at fg1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:90098)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2025-12-18T23:26:02.840Z [ERROR] Error: Error: {"stack":"Error: Failed to export 20 events\n    at fg1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:90189)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)","message":"Failed to export 20 events","name":"Error"}
+    at uJ0.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:1621:35485)
+    at Eb1.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:33374)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:64748
+    at dA8 (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:65294)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:193:20030
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2025-12-18T23:26:08.656Z [ERROR] Error: Error: 1P event logging: 1 events failed to export
+    at fg1.queueFailedEvents (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:91002)
+    at fg1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:90098)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2025-12-18T23:26:08.657Z [ERROR] Error: Error: {"stack":"Error: Failed to export 1 events\n    at fg1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:90189)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)","message":"Failed to export 1 events","name":"Error"}
+    at uJ0.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:1621:35485)
+    at Eb1.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:33374)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:64748
+    at dA8 (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:65294)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:193:20030
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2025-12-18T23:26:40.965Z [ERROR] Error: Error: 1P event logging: 20 events failed to export
+    at fg1.queueFailedEvents (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:91002)
+    at fg1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:90098)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2025-12-18T23:26:40.965Z [ERROR] Error: Error: {"stack":"Error: Failed to export 20 events\n    at fg1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:90189)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)","message":"Failed to export 20 events","name":"Error"}
+    at uJ0.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:1621:35485)
+    at Eb1.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:33374)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:64748
+    at dA8 (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:65294)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:193:20030
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2025-12-18T23:26:49.301Z [ERROR] Error: Error: 1P event logging: 12 events failed to export
+    at fg1.queueFailedEvents (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:91002)
+    at fg1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:90098)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2025-12-18T23:26:49.302Z [ERROR] Error: Error: {"stack":"Error: Failed to export 12 events\n    at fg1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:201:90189)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)","message":"Failed to export 12 events","name":"Error"}
+    at uJ0.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:1621:35485)
+    at Eb1.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:33374)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:64748
+    at dA8 (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:65294)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:193:20030
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)

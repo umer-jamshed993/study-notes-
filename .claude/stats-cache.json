@@ -1,0 +1,105 @@
+{
+  "version": 1,
+  "lastComputedDate": "2025-12-21",
+  "dailyActivity": [
+    {
+      "date": "2025-12-12",
+      "messageCount": 184,
+      "sessionCount": 9,
+      "toolCallCount": 11
+    },
+    {
+      "date": "2025-12-15",
+      "messageCount": 44,
+      "sessionCount": 1,
+      "toolCallCount": 6
+    },
+    {
+      "date": "2025-12-17",
+      "messageCount": 89,
+      "sessionCount": 2,
+      "toolCallCount": 16
+    },
+    {
+      "date": "2025-12-18",
+      "messageCount": 45,
+      "sessionCount": 5,
+      "toolCallCount": 0
+    },
+    {
+      "date": "2025-12-19",
+      "messageCount": 3,
+      "sessionCount": 1,
+      "toolCallCount": 0
+    },
+    {
+      "date": "2025-12-20",
+      "messageCount": 43,
+      "sessionCount": 1,
+      "toolCallCount": 13
+    }
+  ],
+  "dailyModelTokens": [
+    {
+      "date": "2025-12-12",
+      "tokensByModel": {
+        "claude-opus-4-5-20251101": 20289
+      }
+    },
+    {
+      "date": "2025-12-15",
+      "tokensByModel": {
+        "claude-opus-4-5-20251101": 6559
+      }
+    },
+    {
+      "date": "2025-12-17",
+      "tokensByModel": {
+        "claude-opus-4-5-20251101": 10094
+      }
+    },
+    {
+      "date": "2025-12-19",
+      "tokensByModel": {
+        "claude-opus-4-5-20251101": 130
+      }
+    },
+    {
+      "date": "2025-12-20",
+      "tokensByModel": {
+        "claude-opus-4-5-20251101": 4101
+      }
+    }
+  ],
+  "modelUsage": {
+    "claude-opus-4-5-20251101": {
+      "inputTokens": 3026,
+      "outputTokens": 38147,
+      "cacheReadInputTokens": 4450292,
+      "cacheCreationInputTokens": 504570,
+      "webSearchRequests": 0,
+      "costUSD": 0,
+      "contextWindow": 0
+    }
+  },
+  "totalSessions": 19,
+  "totalMessages": 408,
+  "longestSession": {
+    "sessionId": "08e6cbf3-9bf9-4f3b-a810-659a1e079b31",
+    "duration": 97636816,
+    "messageCount": 80,
+    "timestamp": "2025-12-17T20:14:55.508Z"
+  },
+  "firstSessionDate": "2025-12-12T16:27:03.230Z",
+  "hourCounts": {
+    "8": 4,
+    "9": 1,
+    "10": 1,
+    "11": 3,
+    "12": 2,
+    "13": 1,
+    "15": 5,
+    "19": 1,
+    "22": 1
+  }
+}

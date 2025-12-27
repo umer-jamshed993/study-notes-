@@ -1,0 +1,347 @@
+2025-12-12T16:29:22.968Z [DEBUG] Using bash path: "C:\Program Files\Git\bin\bash.exe"
+2025-12-12T16:29:23.095Z [DEBUG] [LSP MANAGER] initializeLspServerManager() called
+2025-12-12T16:29:23.095Z [DEBUG] [LSP MANAGER] Created manager instance, state=pending
+2025-12-12T16:29:23.095Z [DEBUG] [LSP MANAGER] Starting async initialization (generation 1)
+2025-12-12T16:29:23.096Z [DEBUG] [LSP SERVER MANAGER] initialize() called
+2025-12-12T16:29:23.096Z [DEBUG] [LSP SERVER MANAGER] Calling getAllLspServers()
+2025-12-12T16:29:23.231Z [DEBUG] Found 0 plugins (0 enabled, 0 disabled)
+2025-12-12T16:29:23.235Z [DEBUG] Total LSP servers loaded: 0
+2025-12-12T16:29:23.235Z [DEBUG] [LSP SERVER MANAGER] getAllLspServers returned 0 server(s)
+2025-12-12T16:29:23.235Z [DEBUG] LSP manager initialized with 0 servers
+2025-12-12T16:29:23.235Z [DEBUG] LSP server manager initialized successfully
+2025-12-12T16:29:23.236Z [DEBUG] LSP notification handlers registered successfully for all 0 server(s)
+2025-12-12T16:29:23.256Z [DEBUG] Stats cache does not exist, returning empty cache
+2025-12-12T16:29:23.257Z [DEBUG] Stats cache empty, processing all historical data in background
+2025-12-12T16:29:23.272Z [DEBUG] Loading skills from directories: managed=C:\ProgramData\ClaudeCode\.claude\skills, user=C:\Users\Mughal Laptops\.claude\skills, project=[]
+2025-12-12T16:29:23.273Z [DEBUG] >>>>> getPluginSkills CALLED <<<<<
+2025-12-12T16:29:23.387Z [DEBUG] installed_plugins.json doesn't exist, returning empty V2 object
+2025-12-12T16:29:23.388Z [DEBUG] Official marketplace auto-install already attempted, skipping
+2025-12-12T16:29:23.605Z [DEBUG] Creating shell snapshot for bash (C:\Program Files\Git\bin\bash.exe)
+2025-12-12T16:29:23.605Z [DEBUG] Looking for shell config file: C:\Users\Mughal Laptops\.bashrc
+2025-12-12T16:29:23.605Z [DEBUG] Shell config file not found: C:\Users\Mughal Laptops\.bashrc, creating snapshot with Claude Code defaults only
+2025-12-12T16:29:23.605Z [DEBUG] Snapshots directory: C:\Users\Mughal Laptops\.claude\shell-snapshots
+2025-12-12T16:29:23.666Z [DEBUG] Creating snapshot at: C:\Users\Mughal Laptops\.claude\shell-snapshots\snapshot-bash-1765556963605-jvk8ob.sh
+2025-12-12T16:29:23.666Z [DEBUG] Shell binary exists: true
+2025-12-12T16:29:23.666Z [DEBUG] Execution timeout: 10000ms
+2025-12-12T16:29:24.120Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude\todos\d327d13a-2740-4f52-b3f9-a2583a5a3986-agent-d327d13a-2740-4f52-b3f9-a2583a5a3986.json.tmp.32980.1765556964120
+2025-12-12T16:29:24.125Z [DEBUG] Temp file written successfully, size: 2 bytes
+2025-12-12T16:29:24.125Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude\todos\d327d13a-2740-4f52-b3f9-a2583a5a3986-agent-d327d13a-2740-4f52-b3f9-a2583a5a3986.json.tmp.32980.1765556964120 to C:\Users\Mughal Laptops\.claude\todos\d327d13a-2740-4f52-b3f9-a2583a5a3986-agent-d327d13a-2740-4f52-b3f9-a2583a5a3986.json
+2025-12-12T16:29:24.127Z [DEBUG] File C:\Users\Mughal Laptops\.claude\todos\d327d13a-2740-4f52-b3f9-a2583a5a3986-agent-d327d13a-2740-4f52-b3f9-a2583a5a3986.json written atomically
+2025-12-12T16:29:24.134Z [DEBUG] getPluginSkills: Processing 0 enabled plugins
+2025-12-12T16:29:24.134Z [DEBUG] Total plugin skills loaded: 0
+2025-12-12T16:29:24.134Z [DEBUG] Total plugin commands loaded: 0
+2025-12-12T16:29:24.134Z [DEBUG] Registered 0 hooks from 0 plugins
+2025-12-12T16:29:24.150Z [DEBUG] Loaded 0 unique skills (managed: 0, user: 0, project: 0, duplicates removed: 0)
+2025-12-12T16:29:24.168Z [DEBUG] getSkills returning: 0 skill dir commands, 0 plugin skills
+2025-12-12T16:29:24.176Z [DEBUG] Total plugin agents loaded: 0
+2025-12-12T16:29:24.532Z [DEBUG] Git remote URL: null
+2025-12-12T16:29:24.532Z [DEBUG] No git remote URL found
+2025-12-12T16:29:24.532Z [DEBUG] Not in a GitHub repository, skipping path mapping update
+2025-12-12T16:29:25.537Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude.json.tmp.32980.1765556965537
+2025-12-12T16:29:25.537Z [DEBUG] Preserving file permissions: 100666
+2025-12-12T16:29:25.545Z [DEBUG] [SLOW OPERATION DETECTED] fs.writeFileSync (7.4ms)
+2025-12-12T16:29:25.545Z [DEBUG] Temp file written successfully, size: 51545 bytes
+2025-12-12T16:29:25.545Z [DEBUG] Applied original permissions to temp file
+2025-12-12T16:29:25.545Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude.json.tmp.32980.1765556965537 to C:\Users\Mughal Laptops\.claude.json
+2025-12-12T16:29:25.547Z [DEBUG] File C:\Users\Mughal Laptops\.claude.json written atomically
+2025-12-12T16:29:25.564Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude.json.tmp.32980.1765556965564
+2025-12-12T16:29:25.565Z [DEBUG] Preserving file permissions: 100666
+2025-12-12T16:29:25.567Z [DEBUG] Temp file written successfully, size: 51603 bytes
+2025-12-12T16:29:25.568Z [DEBUG] Applied original permissions to temp file
+2025-12-12T16:29:25.568Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude.json.tmp.32980.1765556965564 to C:\Users\Mughal Laptops\.claude.json
+2025-12-12T16:29:25.569Z [DEBUG] File C:\Users\Mughal Laptops\.claude.json written atomically
+2025-12-12T16:29:27.231Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude.json.tmp.32980.1765556967231
+2025-12-12T16:29:27.231Z [DEBUG] Preserving file permissions: 100666
+2025-12-12T16:29:27.237Z [DEBUG] [SLOW OPERATION DETECTED] fs.writeFileSync (6.2ms)
+2025-12-12T16:29:27.237Z [DEBUG] Temp file written successfully, size: 51596 bytes
+2025-12-12T16:29:27.237Z [DEBUG] Applied original permissions to temp file
+2025-12-12T16:29:27.237Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude.json.tmp.32980.1765556967231 to C:\Users\Mughal Laptops\.claude.json
+2025-12-12T16:29:27.239Z [DEBUG] File C:\Users\Mughal Laptops\.claude.json written atomically
+2025-12-12T16:29:27.245Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude.json.tmp.32980.1765556967245
+2025-12-12T16:29:27.245Z [DEBUG] Preserving file permissions: 100666
+2025-12-12T16:29:27.248Z [DEBUG] Temp file written successfully, size: 51596 bytes
+2025-12-12T16:29:27.248Z [DEBUG] Applied original permissions to temp file
+2025-12-12T16:29:27.248Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude.json.tmp.32980.1765556967245 to C:\Users\Mughal Laptops\.claude.json
+2025-12-12T16:29:27.250Z [DEBUG] File C:\Users\Mughal Laptops\.claude.json written atomically
+2025-12-12T16:29:30.674Z [DEBUG] Initialized versioned plugins system with 0 plugins
+2025-12-12T16:29:30.690Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude.json.tmp.32980.1765556970690
+2025-12-12T16:29:30.691Z [DEBUG] Preserving file permissions: 100666
+2025-12-12T16:29:30.693Z [DEBUG] Temp file written successfully, size: 51596 bytes
+2025-12-12T16:29:30.694Z [DEBUG] Applied original permissions to temp file
+2025-12-12T16:29:30.694Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude.json.tmp.32980.1765556970690 to C:\Users\Mughal Laptops\.claude.json
+2025-12-12T16:29:30.696Z [DEBUG] File C:\Users\Mughal Laptops\.claude.json written atomically
+2025-12-12T16:29:30.838Z [DEBUG] Skipping SessionStart:startup hook execution - workspace trust not accepted
+2025-12-12T16:29:30.871Z [DEBUG] Skills and commands included in Skill tool:
+2025-12-12T16:29:30.871Z [DEBUG] Slash commands included in SlashCommand tool:
+2025-12-12T16:29:30.957Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude.json.tmp.32980.1765556970957
+2025-12-12T16:29:30.957Z [DEBUG] Preserving file permissions: 100666
+2025-12-12T16:29:30.961Z [DEBUG] Temp file written successfully, size: 51523 bytes
+2025-12-12T16:29:30.962Z [DEBUG] Applied original permissions to temp file
+2025-12-12T16:29:30.962Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude.json.tmp.32980.1765556970957 to C:\Users\Mughal Laptops\.claude.json
+2025-12-12T16:29:30.963Z [DEBUG] File C:\Users\Mughal Laptops\.claude.json written atomically
+2025-12-12T16:29:30.975Z [DEBUG] performStartupChecks called
+2025-12-12T16:29:30.976Z [DEBUG] Trust not accepted for current directory - skipping plugin installations
+2025-12-12T16:29:31.375Z [DEBUG] AutoUpdaterWrapper: Installation type: npm-global
+2025-12-12T16:29:31.386Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude.json.tmp.32980.1765556971386
+2025-12-12T16:29:31.387Z [DEBUG] Preserving file permissions: 100666
+2025-12-12T16:29:31.390Z [DEBUG] Temp file written successfully, size: 51596 bytes
+2025-12-12T16:29:31.391Z [DEBUG] Applied original permissions to temp file
+2025-12-12T16:29:31.391Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude.json.tmp.32980.1765556971386 to C:\Users\Mughal Laptops\.claude.json
+2025-12-12T16:29:31.394Z [DEBUG] File C:\Users\Mughal Laptops\.claude.json written atomically
+2025-12-12T16:29:32.852Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults (1451.6ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=24816\").Pare
+2025-12-12T16:29:32.853Z [DEBUG] Loaded plugins - Enabled: 0, Disabled: 0, Commands: 0, Agents: 0, Errors: 0
+2025-12-12T16:29:33.003Z [DEBUG] Skipping SubagentStart:Explore hook execution - workspace trust not accepted
+2025-12-12T16:29:35.139Z [DEBUG] Skipping SubagentStart:Plan hook execution - workspace trust not accepted
+2025-12-12T16:29:36.572Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults (1286.5ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=24816\").Pare
+2025-12-12T16:29:37.250Z [DEBUG] Summarizing all 3 messages (~200 tokens)
+2025-12-12T16:29:37.332Z [DEBUG] Shell snapshot creation failed: Command failed: C:\Program Files\Git\bin\bash.exe -c -l SNAPSHOT_FILE='C:\Users\Mughal Laptops\.claude\shell-snapshots\snapshot-bash-1765556963605-jvk8ob.sh'
+      # No user config file to source
+
+      # First, create/clear the snapshot file
+      echo "# Snapshot file" >| "$SNAPSHOT_FILE"
+
+      # When this file is sourced, we first unalias to avoid conflicts
+      # This is necessary because aliases get "frozen" inside function definitions at definition time,
+      # which can cause unexpected behavior when functions use commands that conflict with aliases
+      echo "# Unset all aliases to avoid conflicts with functions" >> "$SNAPSHOT_FILE"
+      echo "unalias -a 2>/dev/null || true" >> "$SNAPSHOT_FILE"
+
+      echo "shopt -s expand_aliases" >> "$SNAPSHOT_FILE"
+
+      
+      # Check for rg availability
+      echo "# Check for rg availability" >> "$SNAPSHOT_FILE"
+      echo "if ! command -v rg >/dev/null 2>&1; then" >> "$SNAPSHOT_FILE"
+      echo '  alias rg='"''\''C:\Users\Mughal Laptops\AppData\Roaming\npm\node_modules\@anthropic-ai\claude-code\vendor\ripgrep\x64-win32\rg.exe'\'''" >> "$SNAPSHOT_FILE"
+      echo "fi" >> "$SNAPSHOT_FILE"
+  
+
+      # Add PATH to the file
+      echo "export PATH=\$PATH" >> "$SNAPSHOT_FILE"
+  
+
+      # Exit silently on success, only report errors
+      if [ ! -f "$SNAPSHOT_FILE" ]; then
+        echo "Error: Snapshot file was not created at $SNAPSHOT_FILE" >&2
+        exit 1
+      fi
+2025-12-12T16:29:37.332Z [DEBUG] Error details:
+2025-12-12T16:29:37.332Z [DEBUG] - Error code: null
+2025-12-12T16:29:37.332Z [DEBUG] - Error signal: SIGTERM
+2025-12-12T16:29:37.332Z [DEBUG] - Error killed: true
+2025-12-12T16:29:37.332Z [DEBUG] - Shell path: C:\Program Files\Git\bin\bash.exe
+2025-12-12T16:29:37.332Z [DEBUG] - Config file: C:\Users\Mughal Laptops\.bashrc
+2025-12-12T16:29:37.332Z [DEBUG] - Config file exists: false
+2025-12-12T16:29:37.332Z [DEBUG] - Working directory: C:\Users\Mughal Laptops
+2025-12-12T16:29:37.332Z [DEBUG] - Claude home: C:\Users\Mughal Laptops\.claude
+2025-12-12T16:29:37.332Z [DEBUG] Full snapshot script:
+SNAPSHOT_FILE='C:\Users\Mughal Laptops\.claude\shell-snapshots\snapshot-bash-1765556963605-jvk8ob.sh'
+      # No user config file to source
+
+      # First, create/clear the snapshot file
+      echo "# Snapshot file" >| "$SNAPSHOT_FILE"
+
+      # When this file is sourced, we first unalias to avoid conflicts
+      # This is necessary because aliases get "frozen" inside function definitions at definition time,
+      # which can cause unexpected behavior when functions use commands that conflict with aliases
+      echo "# Unset all aliases to avoid conflicts with functions" >> "$SNAPSHOT_FILE"
+      echo "unalias -a 2>/dev/null || true" >> "$SNAPSHOT_FILE"
+
+      echo "shopt -s expand_aliases" >> "$SNAPSHOT_FILE"
+
+      
+      # Check for rg availability
+      echo "# Check for rg availability" >> "$SNAPSHOT_FILE"
+      echo "if ! command -v rg >/dev/null 2>&1; then" >> "$SNAPSHOT_FILE"
+      echo '  alias rg='"''\''C:\Users\Mughal Laptops\AppData\Roaming\npm\node_modules\@anthropic-ai\claude-code\vendor\ripgrep\x64-win32\rg.exe'\'''" >> "$SNAPSHOT_FILE"
+      echo "fi" >> "$SNAPSHOT_FILE"
+  
+
+      # Add PATH to the file
+      echo "export PATH=\$PATH" >> "$SNAPSHOT_FILE"
+  
+
+      # Exit silently on success, only report errors
+      if [ ! -f "$SNAPSHOT_FILE" ]; then
+        echo "Error: Snapshot file was not created at $SNAPSHOT_FILE" >&2
+        exit 1
+      fi
+2025-12-12T16:29:37.332Z [DEBUG] No stdout output captured
+2025-12-12T16:29:37.332Z [DEBUG] No stderr output captured
+2025-12-12T16:29:37.359Z [ERROR] Error: Error: Failed to create shell snapshot: Command failed: C:\Program Files\Git\bin\bash.exe -c -l SNAPSHOT_FILE='C:\Users\Mughal Laptops\.claude\shell-snapshots\snapshot-bash-1765556963605-jvk8ob.sh'
+      # No user config file to source
+
+      # First, create/clear the snapshot file
+      echo "# Snapshot file" >| "$SNAPSHOT_FILE"
+
+      # When this file is sourced, we first unalias to avoid conflicts
+      # This is necessary because aliases get "frozen" inside function definitions at definition time,
+      # which can cause unexpected behavior when functions use commands that conflict with aliases
+      echo "# Unset all aliases to avoid conflicts with functions" >> "$SNAPSHOT_FILE"
+      echo "unalias -a 2>/dev/null || true" >> "$SNAPSHOT_FILE"
+
+      echo "shopt -s expand_aliases" >> "$SNAPSHOT_FILE"
+
+      
+      # Check for rg availability
+      echo "# Check for rg availability" >> "$SNAPSHOT_FILE"
+      echo "if ! command -v rg >/dev/null 2>&1; then" >> "$SNAPSHOT_FILE"
+      echo '  alias rg='"''\''C:\Users\Mughal Laptops\AppData\Roaming\npm\node_modules\@anthropic-ai\claude-code\vendor\ripgrep\x64-win32\rg.exe'\'''" >> "$SNAPSHOT_FILE"
+      echo "fi" >> "$SNAPSHOT_FILE"
+  
+
+      # Add PATH to the file
+      echo "export PATH=\$PATH" >> "$SNAPSHOT_FILE"
+  
+
+      # Exit silently on success, only report errors
+      if [ ! -f "$SNAPSHOT_FILE" ]; then
+        echo "Error: Snapshot file was not created at $SNAPSHOT_FILE" >&2
+        exit 1
+      fi
+    
+
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:2418:132
+    at ChildProcess.exithandler (node:child_process:424:5)
+    at ChildProcess.emit (node:events:508:28)
+    at ChildProcess.emit (node:domain:489:12)
+    at maybeClose (node:internal/child_process:1101:16)
+    at ChildProcess._handle.onexit (node:internal/child_process:305:5)
+2025-12-12T16:29:37.395Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude.json.tmp.32980.1765556977395
+2025-12-12T16:29:37.395Z [DEBUG] Preserving file permissions: 100666
+2025-12-12T16:29:37.397Z [DEBUG] Temp file written successfully, size: 51596 bytes
+2025-12-12T16:29:37.397Z [DEBUG] Applied original permissions to temp file
+2025-12-12T16:29:37.397Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude.json.tmp.32980.1765556977395 to C:\Users\Mughal Laptops\.claude.json
+2025-12-12T16:29:37.399Z [DEBUG] File C:\Users\Mughal Laptops\.claude.json written atomically
+2025-12-12T16:29:38.651Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults (1073.1ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=24816\").Pare
+2025-12-12T16:29:39.519Z [DEBUG] Stream started - received first chunk
+2025-12-12T16:29:40.673Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults (1019.3ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=24816\").Pare
+2025-12-12T16:29:41.270Z [DEBUG] Stream started - received first chunk
+2025-12-12T16:29:41.331Z [DEBUG] Stream started - received first chunk
+2025-12-12T16:29:42.716Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults (1029.8ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=24816\").Pare
+2025-12-12T16:29:45.803Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults (1017.9ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=24816\").Pare
+2025-12-12T16:29:45.865Z [DEBUG] Skipping SubagentStop hook execution - workspace trust not accepted
+2025-12-12T16:29:46.509Z [DEBUG] Skipping SubagentStop hook execution - workspace trust not accepted
+2025-12-12T16:29:47.892Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults (1069.6ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=24816\").Pare
+2025-12-12T16:29:49.954Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults (1049.2ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=24816\").Pare
+2025-12-12T16:29:52.029Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults (1055.2ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=24816\").Pare
+2025-12-12T16:29:54.106Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults (1061.2ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=24816\").Pare
+2025-12-12T16:29:56.184Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults (1053.9ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=24816\").Pare
+2025-12-12T16:29:58.264Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults (1051.6ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=24816\").Pare
+2025-12-12T16:30:00.316Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults (1022.5ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=24816\").Pare
+2025-12-12T16:30:02.370Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults (1030.3ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=24816\").Pare
+2025-12-12T16:30:04.462Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults (1051.8ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=24816\").Pare
+2025-12-12T16:30:06.520Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults (1024.3ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=24816\").Pare
+2025-12-12T16:30:08.585Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults (1032.1ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=24816\").Pare
+2025-12-12T16:30:09.309Z [DEBUG] [SLOW OPERATION DETECTED] fs.statSync (5.3ms)
+2025-12-12T16:30:10.650Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults (1044.9ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=24816\").Pare
+2025-12-12T16:30:12.727Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults (1050.5ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=24816\").Pare
+2025-12-12T16:30:14.812Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults (1050.2ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=24816\").Pare
+2025-12-12T16:32:06.400Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2025-12-12T16:32:06.400Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2025-12-12T16:32:06.400Z [DEBUG] Hooks: Found 0 total hooks in registry
+2025-12-12T16:32:06.400Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2025-12-12T16:32:06.867Z [DEBUG] [TeammateMailbox] getTeammateMailboxAttachments called: envAgentName=undefined, isTeamLead=false, resolved agentName=undefined, teamName=undefined
+2025-12-12T16:32:06.867Z [DEBUG] [TeammateMailbox] Not checking inbox - not a teammate or team lead
+2025-12-12T16:32:07.351Z [DEBUG] Skipping UserPromptSubmit hook execution - workspace trust not accepted
+2025-12-12T16:32:07.367Z [DEBUG] FileHistory: Added snapshot for 53c2b507-e7ec-4523-bb01-c71d9f22280f, tracking 0 files
+2025-12-12T16:32:07.536Z [DEBUG] Total plugin output styles loaded: 0
+2025-12-12T16:32:07.619Z [DEBUG] [SLOW OPERATION DETECTED] fs.appendFileSync (12.2ms)
+2025-12-12T16:32:09.457Z [DEBUG] Stream started - received first chunk
+2025-12-12T16:32:12.414Z [DEBUG] [SLOW OPERATION DETECTED] fs.statSync (7.1ms)
+2025-12-12T16:32:12.855Z [DEBUG] Stream started - received first chunk
+2025-12-12T16:32:15.146Z [DEBUG] [SLOW OPERATION DETECTED] fs.statSync (6.5ms)
+2025-12-12T16:32:18.147Z [DEBUG] executePreToolHooks called for tool: Glob
+2025-12-12T16:32:18.148Z [DEBUG] Skipping PreToolUse:Glob hook execution - workspace trust not accepted
+2025-12-12T16:32:18.148Z [DEBUG] executePreToolHooks called for tool: Glob
+2025-12-12T16:32:18.150Z [DEBUG] Skipping PreToolUse:Glob hook execution - workspace trust not accepted
+2025-12-12T16:32:34.317Z [ERROR] AxiosError: AxiosError: timeout of 5000ms exceeded
+    at Vz.<anonymous> (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:57:10436)
+    at Vz.emit (node:events:508:28)
+    at Vz.emit (node:domain:489:12)
+    at Timeout.<anonymous> (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:56:5600)
+    at listOnTimeout (node:internal/timers:605:17)
+    at process.processTimers (node:internal/timers:541:7)
+    at qKA.request (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:59:2130)
+    at runNextTicks (node:internal/process/task_queues:64:5)
+    at listOnTimeout (node:internal/timers:567:9)
+    at process.processTimers (node:internal/timers:541:7)
+    at async xJ0 (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:4593:4053)
+2025-12-12T16:32:35.018Z [DEBUG] Ripgrep first use test: PASSED (mode=builtin, path=C:\Users\Mughal Laptops\AppData\Roaming\npm\node_modules\@anthropic-ai\claude-code\vendor\ripgrep\x64-win32\rg.exe)
+2025-12-12T16:32:41.169Z [DEBUG] rg error (signal=null, code=2, stderr: rg: C:\Users\Mughal Laptops\AppData\Local\Temp\WinSAT: IO error for operation on C:\Users\Mughal Laptops\AppData\Local\Temp\WinSAT: Access is denied. (os error 5)
+), 0 results
+2025-12-12T16:32:41.177Z [DEBUG] Skipping PostToolUse:Glob hook execution - workspace trust not accepted
+2025-12-12T16:32:41.313Z [DEBUG] rg error (signal=null, code=2, stderr: rg: C:\Users\Mughal Laptops\AppData\Local\Temp\WinSAT: IO error for operation on C:\Users\Mughal Laptops\AppData\Local\Temp\WinSAT: Access is denied. (os error 5)
+), 10285 results
+2025-12-12T16:32:41.324Z [DEBUG] Skipping PostToolUse:Glob hook execution - workspace trust not accepted
+2025-12-12T16:32:41.425Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2025-12-12T16:32:41.425Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2025-12-12T16:32:41.425Z [DEBUG] Hooks: Found 0 total hooks in registry
+2025-12-12T16:32:41.425Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2025-12-12T16:32:41.484Z [DEBUG] [TeammateMailbox] getTeammateMailboxAttachments called: envAgentName=undefined, isTeamLead=false, resolved agentName=undefined, teamName=undefined
+2025-12-12T16:32:41.484Z [DEBUG] [TeammateMailbox] Not checking inbox - not a teammate or team lead
+2025-12-12T16:32:41.690Z [DEBUG] [SLOW OPERATION DETECTED] fs.appendFileSync (6.9ms)
+2025-12-12T16:32:44.005Z [DEBUG] [SLOW OPERATION DETECTED] fs.statSync (5.3ms)
+2025-12-12T16:32:45.198Z [DEBUG] [SLOW OPERATION DETECTED] fs.existsSync (6.1ms)
+2025-12-12T16:32:51.897Z [DEBUG] Stream started - received first chunk
+2025-12-12T16:32:57.238Z [DEBUG] executePreToolHooks called for tool: Glob
+2025-12-12T16:32:57.240Z [DEBUG] Skipping PreToolUse:Glob hook execution - workspace trust not accepted
+2025-12-12T16:32:57.367Z [DEBUG] executePreToolHooks called for tool: Read
+2025-12-12T16:32:57.368Z [DEBUG] Skipping PreToolUse:Read hook execution - workspace trust not accepted
+2025-12-12T16:32:57.368Z [DEBUG] executePreToolHooks called for tool: Read
+2025-12-12T16:32:57.369Z [DEBUG] Skipping PreToolUse:Read hook execution - workspace trust not accepted
+2025-12-12T16:33:04.726Z [ERROR] AxiosError: AxiosError: timeout of 5000ms exceeded
+    at Vz.<anonymous> (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:57:10436)
+    at Vz.emit (node:events:508:28)
+    at Vz.emit (node:domain:489:12)
+    at Timeout.<anonymous> (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:56:5600)
+    at listOnTimeout (node:internal/timers:605:17)
+    at process.processTimers (node:internal/timers:541:7)
+    at qKA.request (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:59:2130)
+    at runNextTicks (node:internal/process/task_queues:64:5)
+    at listOnTimeout (node:internal/timers:567:9)
+    at process.processTimers (node:internal/timers:541:7)
+    at async xJ0 (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:4593:4053)
+2025-12-12T16:33:16.096Z [ERROR] Error: Error: 1P event logging: 2 events failed to export
+    at Vj1.queueFailedEvents (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:200:90742)
+    at Vj1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:200:89841)
+    at runNextTicks (node:internal/process/task_queues:64:5)
+    at listOnTimeout (node:internal/timers:567:9)
+    at process.processTimers (node:internal/timers:541:7)
+2025-12-12T16:33:16.097Z [ERROR] Error: Error: {"stack":"Error: Failed to export 2 events\n    at Vj1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:200:89931)\n    at runNextTicks (node:internal/process/task_queues:64:5)\n    at listOnTimeout (node:internal/timers:567:9)\n    at process.processTimers (node:internal/timers:541:7)","message":"Failed to export 2 events","name":"Error"}
+    at je1.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:1558:35484)
+    at dR1.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:191:33323)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:191:64671
+    at JM3 (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:191:65217)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:20014
+    at runNextTicks (node:internal/process/task_queues:64:5)
+    at listOnTimeout (node:internal/timers:567:9)
+    at process.processTimers (node:internal/timers:541:7)
+2025-12-12T16:33:16.693Z [DEBUG] Skipping PostToolUse:Read hook execution - workspace trust not accepted
+2025-12-12T16:33:16.693Z [DEBUG] Skipping PostToolUse:Read hook execution - workspace trust not accepted
+2025-12-12T16:33:18.916Z [DEBUG] rg error (signal=null, code=2, stderr: rg: C:\Users\Mughal Laptops\AppData\Local\Temp\WinSAT: IO error for operation on C:\Users\Mughal Laptops\AppData\Local\Temp\WinSAT: Access is denied. (os error 5)
+), 1 results
+2025-12-12T16:33:18.924Z [DEBUG] Skipping PostToolUse:Glob hook execution - workspace trust not accepted
+2025-12-12T16:33:19.014Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2025-12-12T16:33:19.014Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2025-12-12T16:33:19.015Z [DEBUG] Hooks: Found 0 total hooks in registry
+2025-12-12T16:33:19.015Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2025-12-12T16:33:20.714Z [DEBUG] [TeammateMailbox] getTeammateMailboxAttachments called: envAgentName=undefined, isTeamLead=false, resolved agentName=undefined, teamName=undefined
+2025-12-12T16:33:20.714Z [DEBUG] [TeammateMailbox] Not checking inbox - not a teammate or team lead
+2025-12-12T16:33:26.630Z [DEBUG] [SLOW OPERATION DETECTED] fs.statSync (6.5ms)
+2025-12-12T16:33:29.425Z [DEBUG] Stream started - received first chunk
+2025-12-12T16:33:38.319Z [DEBUG] [SLOW OPERATION DETECTED] fs.existsSync (5.0ms)
+2025-12-12T16:33:39.536Z [DEBUG] Skipping Stop hook execution - workspace trust not accepted
+2025-12-12T16:33:39.923Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude.json.tmp.32980.1765557219923
+2025-12-12T16:33:39.924Z [DEBUG] Preserving file permissions: 100666
+2025-12-12T16:33:39.926Z [DEBUG] Temp file written successfully, size: 51596 bytes
+2025-12-12T16:33:39.927Z [DEBUG] Applied original permissions to temp file
+2025-12-12T16:33:39.927Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude.json.tmp.32980.1765557219923 to C:\Users\Mughal Laptops\.claude.json
+2025-12-12T16:33:39.931Z [DEBUG] File C:\Users\Mughal Laptops\.claude.json written atomically
+2025-12-12T16:33:39.990Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude.json.tmp.32980.1765557219990
+2025-12-12T16:33:39.990Z [DEBUG] Preserving file permissions: 100666
+2025-12-12T16:33:39.996Z [DEBUG] [SLOW OPERATION DETECTED] fs.writeFileSync (6.2ms)
+2025-12-12T16:33:39.996Z [DEBUG] Temp file written successfully, size: 51596 bytes
+2025-12-12T16:33:39.996Z [DEBUG] Applied original permissions to temp file
+2025-12-12T16:33:39.997Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude.json.tmp.32980.1765557219990 to C:\Users\Mughal Laptops\.claude.json
+2025-12-12T16:33:39.998Z [DEBUG] File C:\Users\Mughal Laptops\.claude.json written atomically

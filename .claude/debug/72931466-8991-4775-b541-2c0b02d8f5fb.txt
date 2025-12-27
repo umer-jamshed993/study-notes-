@@ -1,0 +1,238 @@
+2025-12-17T16:27:10.598Z [DEBUG] Using bash path: "C:\Program Files\Git\bin\bash.exe"
+2025-12-17T16:27:10.659Z [DEBUG] [LSP MANAGER] initializeLspServerManager() called
+2025-12-17T16:27:10.659Z [DEBUG] [LSP MANAGER] Created manager instance, state=pending
+2025-12-17T16:27:10.659Z [DEBUG] [LSP MANAGER] Starting async initialization (generation 1)
+2025-12-17T16:27:10.665Z [DEBUG] LSP server manager initialized successfully
+2025-12-17T16:27:10.666Z [DEBUG] LSP notification handlers registered successfully for all 0 server(s)
+2025-12-17T16:27:10.722Z [DEBUG] Found 0 plugins (0 enabled, 0 disabled)
+2025-12-17T16:27:10.745Z [DEBUG] Stats cache stale (2025-12-14), processing 2025-12-15 to 2025-12-16 in background
+2025-12-17T16:27:10.760Z [DEBUG] Loading skills from directories: managed=C:\ProgramData\ClaudeCode\.claude\skills, user=C:\Users\Mughal Laptops\.claude\skills, project=[]
+2025-12-17T16:27:10.782Z [DEBUG] installed_plugins.json doesn't exist, returning empty V2 object
+2025-12-17T16:27:10.784Z [DEBUG] Official marketplace auto-install already attempted, skipping
+2025-12-17T16:27:10.866Z [DEBUG] Creating shell snapshot for bash (C:\Program Files\Git\bin\bash.exe)
+2025-12-17T16:27:10.866Z [DEBUG] Looking for shell config file: C:\Users\Mughal Laptops\.bashrc
+2025-12-17T16:27:10.866Z [DEBUG] Shell config file not found: C:\Users\Mughal Laptops\.bashrc, creating snapshot with Claude Code defaults only
+2025-12-17T16:27:10.866Z [DEBUG] Snapshots directory: C:\Users\Mughal Laptops\.claude\shell-snapshots
+2025-12-17T16:27:10.895Z [DEBUG] Creating snapshot at: C:\Users\Mughal Laptops\.claude\shell-snapshots\snapshot-bash-1765988830866-6o1t4m.sh
+2025-12-17T16:27:10.895Z [DEBUG] Shell binary exists: true
+2025-12-17T16:27:10.895Z [DEBUG] Execution timeout: 10000ms
+2025-12-17T16:27:10.996Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude\todos\72931466-8991-4775-b541-2c0b02d8f5fb-agent-72931466-8991-4775-b541-2c0b02d8f5fb.json.tmp.15188.1765988830996
+2025-12-17T16:27:11.000Z [DEBUG] Temp file written successfully, size: 2 bytes
+2025-12-17T16:27:11.000Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude\todos\72931466-8991-4775-b541-2c0b02d8f5fb-agent-72931466-8991-4775-b541-2c0b02d8f5fb.json.tmp.15188.1765988830996 to C:\Users\Mughal Laptops\.claude\todos\72931466-8991-4775-b541-2c0b02d8f5fb-agent-72931466-8991-4775-b541-2c0b02d8f5fb.json
+2025-12-17T16:27:11.002Z [DEBUG] File C:\Users\Mughal Laptops\.claude\todos\72931466-8991-4775-b541-2c0b02d8f5fb-agent-72931466-8991-4775-b541-2c0b02d8f5fb.json written atomically
+2025-12-17T16:27:11.012Z [DEBUG] getPluginSkills: Processing 0 enabled plugins
+2025-12-17T16:27:11.012Z [DEBUG] Total plugin skills loaded: 0
+2025-12-17T16:27:11.012Z [DEBUG] Total plugin commands loaded: 0
+2025-12-17T16:27:11.012Z [DEBUG] Registered 0 hooks from 0 plugins
+2025-12-17T16:27:11.029Z [DEBUG] Loaded 0 unique skills (managed: 0, user: 0, project: 0, duplicates removed: 0)
+2025-12-17T16:27:11.040Z [DEBUG] getSkills returning: 0 skill dir commands, 0 plugin skills
+2025-12-17T16:27:11.045Z [DEBUG] Total plugin agents loaded: 0
+2025-12-17T16:27:11.056Z [DEBUG] [SLOW OPERATION DETECTED] fs.readFileSync (6.8ms)
+2025-12-17T16:27:11.093Z [DEBUG] Git remote URL: null
+2025-12-17T16:27:11.093Z [DEBUG] No git remote URL found
+2025-12-17T16:27:11.093Z [DEBUG] Not in a GitHub repository, skipping path mapping update
+2025-12-17T16:27:11.192Z [DEBUG] Stats cache saved successfully (lastComputedDate: 2025-12-16)
+2025-12-17T16:27:11.192Z [DEBUG] Stats cache updated with 1 new sessions
+2025-12-17T16:27:11.300Z [DEBUG] [SLOW OPERATION DETECTED] fs.copyFileSync (27.6ms)
+2025-12-17T16:27:11.301Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude.json.tmp.15188.1765988831301
+2025-12-17T16:27:11.301Z [DEBUG] Preserving file permissions: 100666
+2025-12-17T16:27:11.315Z [DEBUG] [SLOW OPERATION DETECTED] fs.writeFileSync (13.8ms)
+2025-12-17T16:27:11.315Z [DEBUG] Temp file written successfully, size: 56406 bytes
+2025-12-17T16:27:11.316Z [DEBUG] Applied original permissions to temp file
+2025-12-17T16:27:11.316Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude.json.tmp.15188.1765988831301 to C:\Users\Mughal Laptops\.claude.json
+2025-12-17T16:27:11.319Z [DEBUG] File C:\Users\Mughal Laptops\.claude.json written atomically
+2025-12-17T16:27:11.443Z [ERROR] AxiosError: AxiosError: Request failed with status code 401
+    at vj (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:56:1137)
+    at IncomingMessage.<anonymous> (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:57:9852)
+    at IncomingMessage.emit (node:events:520:35)
+    at IncomingMessage.emit (node:domain:489:12)
+    at endReadableNT (node:internal/streams/readable:1701:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:89:21)
+    at FKA.request (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:59:2130)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async qsB (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:1646:3619)
+2025-12-17T16:27:11.483Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude.json.tmp.15188.1765988831483
+2025-12-17T16:27:11.483Z [DEBUG] Preserving file permissions: 100666
+2025-12-17T16:27:11.488Z [DEBUG] Temp file written successfully, size: 56413 bytes
+2025-12-17T16:27:11.489Z [DEBUG] Applied original permissions to temp file
+2025-12-17T16:27:11.489Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude.json.tmp.15188.1765988831483 to C:\Users\Mughal Laptops\.claude.json
+2025-12-17T16:27:11.490Z [DEBUG] File C:\Users\Mughal Laptops\.claude.json written atomically
+2025-12-17T16:27:11.496Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude.json.tmp.15188.1765988831496
+2025-12-17T16:27:11.497Z [DEBUG] Preserving file permissions: 100666
+2025-12-17T16:27:11.499Z [DEBUG] Temp file written successfully, size: 56413 bytes
+2025-12-17T16:27:11.500Z [DEBUG] Applied original permissions to temp file
+2025-12-17T16:27:11.500Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude.json.tmp.15188.1765988831496 to C:\Users\Mughal Laptops\.claude.json
+2025-12-17T16:27:11.502Z [DEBUG] File C:\Users\Mughal Laptops\.claude.json written atomically
+2025-12-17T16:27:11.554Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude.json.tmp.15188.1765988831554
+2025-12-17T16:27:11.554Z [DEBUG] Preserving file permissions: 100666
+2025-12-17T16:27:11.556Z [DEBUG] Temp file written successfully, size: 56413 bytes
+2025-12-17T16:27:11.557Z [DEBUG] Applied original permissions to temp file
+2025-12-17T16:27:11.557Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude.json.tmp.15188.1765988831554 to C:\Users\Mughal Laptops\.claude.json
+2025-12-17T16:27:11.559Z [DEBUG] File C:\Users\Mughal Laptops\.claude.json written atomically
+2025-12-17T16:27:11.581Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude.json.tmp.15188.1765988831581
+2025-12-17T16:27:11.581Z [DEBUG] Preserving file permissions: 100666
+2025-12-17T16:27:11.583Z [DEBUG] Temp file written successfully, size: 56443 bytes
+2025-12-17T16:27:11.584Z [DEBUG] Applied original permissions to temp file
+2025-12-17T16:27:11.584Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude.json.tmp.15188.1765988831581 to C:\Users\Mughal Laptops\.claude.json
+2025-12-17T16:27:11.585Z [DEBUG] File C:\Users\Mughal Laptops\.claude.json written atomically
+2025-12-17T16:27:11.879Z [DEBUG] Shell snapshot created successfully (351 bytes)
+2025-12-17T16:27:14.031Z [DEBUG] Failed to fetch Grove notice config: AxiosError: Request failed with status code 401
+2025-12-17T16:27:14.067Z [DEBUG] [SLOW OPERATION DETECTED] fs.readSync (5.0ms)
+2025-12-17T16:27:14.187Z [DEBUG] Initialized versioned plugins system with 0 plugins
+2025-12-17T16:27:14.200Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude.json.tmp.15188.1765988834200
+2025-12-17T16:27:14.200Z [DEBUG] Preserving file permissions: 100666
+2025-12-17T16:27:14.202Z [DEBUG] Temp file written successfully, size: 56443 bytes
+2025-12-17T16:27:14.203Z [DEBUG] Applied original permissions to temp file
+2025-12-17T16:27:14.203Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude.json.tmp.15188.1765988834200 to C:\Users\Mughal Laptops\.claude.json
+2025-12-17T16:27:14.204Z [DEBUG] File C:\Users\Mughal Laptops\.claude.json written atomically
+2025-12-17T16:27:14.223Z [DEBUG] Skipping SessionStart:startup hook execution - workspace trust not accepted
+2025-12-17T16:27:14.242Z [DEBUG] Skills and commands included in Skill tool:
+2025-12-17T16:27:14.242Z [DEBUG] Slash commands included in SlashCommand tool:
+2025-12-17T16:27:14.311Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude.json.tmp.15188.1765988834311
+2025-12-17T16:27:14.311Z [DEBUG] Preserving file permissions: 100666
+2025-12-17T16:27:14.317Z [DEBUG] [SLOW OPERATION DETECTED] fs.writeFileSync (5.5ms)
+2025-12-17T16:27:14.317Z [DEBUG] Temp file written successfully, size: 56370 bytes
+2025-12-17T16:27:14.318Z [DEBUG] Applied original permissions to temp file
+2025-12-17T16:27:14.318Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude.json.tmp.15188.1765988834311 to C:\Users\Mughal Laptops\.claude.json
+2025-12-17T16:27:14.320Z [DEBUG] File C:\Users\Mughal Laptops\.claude.json written atomically
+2025-12-17T16:27:14.326Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude.json.tmp.15188.1765988834326
+2025-12-17T16:27:14.326Z [DEBUG] Preserving file permissions: 100666
+2025-12-17T16:27:14.329Z [DEBUG] Temp file written successfully, size: 56370 bytes
+2025-12-17T16:27:14.329Z [DEBUG] Applied original permissions to temp file
+2025-12-17T16:27:14.330Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude.json.tmp.15188.1765988834326 to C:\Users\Mughal Laptops\.claude.json
+2025-12-17T16:27:14.331Z [DEBUG] File C:\Users\Mughal Laptops\.claude.json written atomically
+2025-12-17T16:27:14.338Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude.json.tmp.15188.1765988834338
+2025-12-17T16:27:14.341Z [DEBUG] Preserving file permissions: 100666
+2025-12-17T16:27:14.345Z [DEBUG] Temp file written successfully, size: 56770 bytes
+2025-12-17T16:27:14.346Z [DEBUG] Applied original permissions to temp file
+2025-12-17T16:27:14.346Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude.json.tmp.15188.1765988834338 to C:\Users\Mughal Laptops\.claude.json
+2025-12-17T16:27:14.347Z [DEBUG] File C:\Users\Mughal Laptops\.claude.json written atomically
+2025-12-17T16:27:14.360Z [DEBUG] performStartupChecks called
+2025-12-17T16:27:14.361Z [DEBUG] Trust not accepted for current directory - skipping plugin installations
+2025-12-17T16:27:14.421Z [DEBUG] AutoUpdaterWrapper: Installation type: npm-global
+2025-12-17T16:27:14.432Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude.json.tmp.15188.1765988834432
+2025-12-17T16:27:14.432Z [DEBUG] Preserving file permissions: 100666
+2025-12-17T16:27:14.434Z [DEBUG] Temp file written successfully, size: 56843 bytes
+2025-12-17T16:27:14.435Z [DEBUG] Applied original permissions to temp file
+2025-12-17T16:27:14.435Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude.json.tmp.15188.1765988834432 to C:\Users\Mughal Laptops\.claude.json
+2025-12-17T16:27:14.436Z [DEBUG] File C:\Users\Mughal Laptops\.claude.json written atomically
+2025-12-17T16:27:15.475Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults (1031.7ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=4832\").Paren
+2025-12-17T16:27:15.489Z [DEBUG] Loaded plugins - Enabled: 0, Disabled: 0, Commands: 0, Agents: 0, Errors: 0
+2025-12-17T16:27:15.542Z [DEBUG] Skipping SubagentStart:Explore hook execution - workspace trust not accepted
+2025-12-17T16:27:15.558Z [DEBUG] Skipping SubagentStart:Plan hook execution - workspace trust not accepted
+2025-12-17T16:27:17.755Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults (1027.3ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=4832\").Paren
+2025-12-17T16:27:18.510Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude.json.tmp.15188.1765988838510
+2025-12-17T16:27:18.511Z [DEBUG] Preserving file permissions: 100666
+2025-12-17T16:27:18.513Z [DEBUG] Temp file written successfully, size: 56843 bytes
+2025-12-17T16:27:18.513Z [DEBUG] Applied original permissions to temp file
+2025-12-17T16:27:18.513Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude.json.tmp.15188.1765988838510 to C:\Users\Mughal Laptops\.claude.json
+2025-12-17T16:27:18.514Z [DEBUG] File C:\Users\Mughal Laptops\.claude.json written atomically
+2025-12-17T16:27:18.529Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude.json.tmp.15188.1765988838529
+2025-12-17T16:27:18.529Z [DEBUG] Preserving file permissions: 100666
+2025-12-17T16:27:18.532Z [DEBUG] Temp file written successfully, size: 57024 bytes
+2025-12-17T16:27:18.532Z [DEBUG] Applied original permissions to temp file
+2025-12-17T16:27:18.532Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude.json.tmp.15188.1765988838529 to C:\Users\Mughal Laptops\.claude.json
+2025-12-17T16:27:18.534Z [DEBUG] File C:\Users\Mughal Laptops\.claude.json written atomically
+2025-12-17T16:27:18.697Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude.json.tmp.15188.1765988838697
+2025-12-17T16:27:18.697Z [DEBUG] Preserving file permissions: 100666
+2025-12-17T16:27:18.700Z [DEBUG] Temp file written successfully, size: 57024 bytes
+2025-12-17T16:27:18.700Z [DEBUG] Applied original permissions to temp file
+2025-12-17T16:27:18.700Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude.json.tmp.15188.1765988838697 to C:\Users\Mughal Laptops\.claude.json
+2025-12-17T16:27:18.701Z [DEBUG] File C:\Users\Mughal Laptops\.claude.json written atomically
+2025-12-17T16:27:19.782Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults (1020.6ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=4832\").Paren
+2025-12-17T16:27:20.181Z [DEBUG] AutoUpdater: Detected installation type: npm-global
+2025-12-17T16:27:20.181Z [DEBUG] AutoUpdater: Using global update method
+2025-12-17T16:27:22.426Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults (1020.0ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=4832\").Paren
+2025-12-17T16:27:23.430Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude.json.tmp.15188.1765988843430
+2025-12-17T16:27:23.431Z [DEBUG] Preserving file permissions: 100666
+2025-12-17T16:27:23.433Z [DEBUG] Temp file written successfully, size: 57024 bytes
+2025-12-17T16:27:23.434Z [DEBUG] Applied original permissions to temp file
+2025-12-17T16:27:23.434Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude.json.tmp.15188.1765988843430 to C:\Users\Mughal Laptops\.claude.json
+2025-12-17T16:27:23.436Z [DEBUG] File C:\Users\Mughal Laptops\.claude.json written atomically
+2025-12-17T16:27:24.468Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults (1019.6ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=4832\").Paren
+2025-12-17T16:27:26.491Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults (1009.2ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=4832\").Paren
+2025-12-17T16:27:26.502Z [DEBUG] Stream started - received first chunk
+2025-12-17T16:27:28.521Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults (1015.0ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=4832\").Paren
+2025-12-17T16:27:35.302Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults (1012.1ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=4832\").Paren
+2025-12-17T16:27:35.309Z [DEBUG] Stream started - received first chunk
+2025-12-17T16:27:35.355Z [DEBUG] Skipping SubagentStop hook execution - workspace trust not accepted
+2025-12-17T16:27:35.421Z [DEBUG] Skipping SubagentStop hook execution - workspace trust not accepted
+2025-12-17T16:27:40.287Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults (3970.6ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=4832\").Paren
+2025-12-17T16:27:40.322Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2025-12-17T16:27:40.323Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2025-12-17T16:27:40.323Z [DEBUG] Hooks: Found 0 total hooks in registry
+2025-12-17T16:27:40.323Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2025-12-17T16:27:40.665Z [DEBUG] Skipping UserPromptSubmit hook execution - workspace trust not accepted
+2025-12-17T16:27:40.679Z [DEBUG] FileHistory: Added snapshot for d65f75ca-3340-4d4c-89b7-a9f7e34bd473, tracking 0 files
+2025-12-17T16:27:40.828Z [DEBUG] Total plugin output styles loaded: 0
+2025-12-17T16:27:40.930Z [DEBUG] [SLOW OPERATION DETECTED] fs.appendFileSync (13.9ms)
+2025-12-17T16:27:42.345Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults (1024.0ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=4832\").Paren
+2025-12-17T16:27:48.074Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults (4712.0ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=4832\").Paren
+2025-12-17T16:27:48.075Z [DEBUG] Stream started - received first chunk
+2025-12-17T16:27:48.084Z [DEBUG] Stream started - received first chunk
+2025-12-17T16:27:48.166Z [DEBUG] Skipping Stop hook execution - workspace trust not accepted
+2025-12-17T16:27:48.344Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude.json.tmp.15188.1765988868344
+2025-12-17T16:27:48.344Z [DEBUG] Preserving file permissions: 100666
+2025-12-17T16:27:48.346Z [DEBUG] Temp file written successfully, size: 57024 bytes
+2025-12-17T16:27:48.346Z [DEBUG] Applied original permissions to temp file
+2025-12-17T16:27:48.346Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude.json.tmp.15188.1765988868344 to C:\Users\Mughal Laptops\.claude.json
+2025-12-17T16:27:48.347Z [DEBUG] File C:\Users\Mughal Laptops\.claude.json written atomically
+2025-12-17T16:27:56.139Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude.json.tmp.15188.1765988876139
+2025-12-17T16:27:56.139Z [DEBUG] Preserving file permissions: 100666
+2025-12-17T16:27:56.141Z [DEBUG] Temp file written successfully, size: 57024 bytes
+2025-12-17T16:27:56.142Z [DEBUG] Applied original permissions to temp file
+2025-12-17T16:27:56.142Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude.json.tmp.15188.1765988876139 to C:\Users\Mughal Laptops\.claude.json
+2025-12-17T16:27:56.143Z [DEBUG] File C:\Users\Mughal Laptops\.claude.json written atomically
+2025-12-17T16:28:21.834Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults (1028.0ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=4832\").Paren
+2025-12-17T16:28:24.700Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults (1841.7ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=4832\").Paren
+2025-12-17T16:28:26.743Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults (1028.8ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=4832\").Paren
+2025-12-17T16:28:28.811Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults (1032.8ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=4832\").Paren
+2025-12-17T16:28:30.860Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults (1023.2ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=4832\").Paren
+2025-12-17T16:28:32.908Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults (1032.1ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=4832\").Paren
+2025-12-17T16:28:34.951Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults (1023.1ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=4832\").Paren
+2025-12-17T16:28:39.697Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults (3706.2ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=4832\").Paren
+2025-12-17T16:28:41.755Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults (1034.9ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=4832\").Paren
+2025-12-17T16:28:43.816Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults (1024.7ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=4832\").Paren
+2025-12-17T16:28:45.874Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults (1027.6ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=4832\").Paren
+2025-12-17T16:28:48.062Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults (1168.8ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=4832\").Paren
+2025-12-17T16:28:50.099Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults (1028.2ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=4832\").Paren
+2025-12-17T16:28:54.457Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2025-12-17T16:28:54.457Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2025-12-17T16:28:54.457Z [DEBUG] Hooks: Found 0 total hooks in registry
+2025-12-17T16:28:54.457Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2025-12-17T16:28:54.472Z [DEBUG] Skipping UserPromptSubmit hook execution - workspace trust not accepted
+2025-12-17T16:28:54.489Z [DEBUG] FileHistory: Making snapshot for message 13a0f2a8-7194-443e-a396-23623d637b8a
+2025-12-17T16:28:54.490Z [DEBUG] FileHistory: Added snapshot for 13a0f2a8-7194-443e-a396-23623d637b8a, tracking 0 files
+2025-12-17T16:28:57.301Z [DEBUG] Stream started - received first chunk
+2025-12-17T16:28:57.581Z [DEBUG] Stream started - received first chunk
+2025-12-17T16:29:08.190Z [DEBUG] Skipping Stop hook execution - workspace trust not accepted
+2025-12-17T16:30:10.248Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2025-12-17T16:30:10.248Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2025-12-17T16:30:10.248Z [DEBUG] Hooks: Found 0 total hooks in registry
+2025-12-17T16:30:10.248Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2025-12-17T16:30:10.273Z [DEBUG] Skipping UserPromptSubmit hook execution - workspace trust not accepted
+2025-12-17T16:30:10.280Z [DEBUG] FileHistory: Making snapshot for message c237fdca-40f7-49d7-aa60-03952cf58533
+2025-12-17T16:30:10.281Z [DEBUG] FileHistory: Added snapshot for c237fdca-40f7-49d7-aa60-03952cf58533, tracking 0 files
+2025-12-17T16:30:11.845Z [DEBUG] Stream started - received first chunk
+2025-12-17T16:30:12.899Z [DEBUG] Stream started - received first chunk
+2025-12-17T16:30:23.341Z [DEBUG] Skipping Stop hook execution - workspace trust not accepted
+2025-12-17T16:31:23.411Z [DEBUG] Skipping Notification:idle_prompt hook execution - workspace trust not accepted
+2025-12-17T16:57:19.626Z [DEBUG] AutoUpdater: Detected installation type: npm-global
+2025-12-17T16:57:19.626Z [DEBUG] AutoUpdater: Using global update method
+2025-12-17T16:57:22.443Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude.json.tmp.15188.1765990642443
+2025-12-17T16:57:22.443Z [DEBUG] Preserving file permissions: 100666
+2025-12-17T16:57:22.449Z [DEBUG] [SLOW OPERATION DETECTED] fs.writeFileSync (6.2ms)
+2025-12-17T16:57:22.449Z [DEBUG] Temp file written successfully, size: 57024 bytes
+2025-12-17T16:57:22.450Z [DEBUG] Applied original permissions to temp file
+2025-12-17T16:57:22.450Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude.json.tmp.15188.1765990642443 to C:\Users\Mughal Laptops\.claude.json
+2025-12-17T16:57:22.451Z [DEBUG] File C:\Users\Mughal Laptops\.claude.json written atomically
+2025-12-17T17:34:40.608Z [DEBUG] npm view failed with code 1
+2025-12-17T17:34:40.608Z [DEBUG] npm stderr: (empty)
+2025-12-17T18:04:40.608Z [DEBUG] npm view failed with code 1
+2025-12-17T18:04:40.608Z [DEBUG] npm stderr: (empty)
+2025-12-17T18:34:40.627Z [DEBUG] npm view failed with code 1
+2025-12-17T18:34:40.627Z [DEBUG] npm stderr: (empty)
+2025-12-17T19:04:40.628Z [DEBUG] npm view failed with code 1
+2025-12-17T19:04:40.628Z [DEBUG] npm stderr: (empty)
+2025-12-17T19:34:40.620Z [DEBUG] npm view failed with code 1
+2025-12-17T19:34:40.620Z [DEBUG] npm stderr: (empty)

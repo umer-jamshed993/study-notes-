@@ -1,0 +1,297 @@
+2025-12-22T18:18:17.980Z [DEBUG] Using bash path: "C:\Program Files\Git\bin\bash.exe"
+2025-12-22T18:18:18.038Z [DEBUG] [LSP MANAGER] initializeLspServerManager() called
+2025-12-22T18:18:18.039Z [DEBUG] [LSP MANAGER] Created manager instance, state=pending
+2025-12-22T18:18:18.039Z [DEBUG] [LSP MANAGER] Starting async initialization (generation 1)
+2025-12-22T18:18:18.051Z [DEBUG] LSP server manager initialized successfully
+2025-12-22T18:18:18.051Z [DEBUG] LSP notification handlers registered successfully for all 0 server(s)
+2025-12-22T18:18:18.053Z [DEBUG] Found 0 plugins (0 enabled, 0 disabled)
+2025-12-22T18:18:18.064Z [DEBUG] Stats cache is up to date
+2025-12-22T18:18:18.072Z [DEBUG] Loading skills from: managed=C:\ProgramData\ClaudeCode\.claude\skills, user=C:\Users\Mughal Laptops\.claude\skills, project=[]
+2025-12-22T18:18:18.094Z [DEBUG] installed_plugins.json doesn't exist, returning empty V2 object
+2025-12-22T18:18:18.189Z [DEBUG] Creating shell snapshot for bash (C:\Program Files\Git\bin\bash.exe)
+2025-12-22T18:18:18.190Z [DEBUG] Looking for shell config file: C:\Users\Mughal Laptops\.bashrc
+2025-12-22T18:18:18.190Z [DEBUG] Shell config file not found: C:\Users\Mughal Laptops\.bashrc, creating snapshot with Claude Code defaults only
+2025-12-22T18:18:18.190Z [DEBUG] Snapshots directory: C:\Users\Mughal Laptops\.claude\shell-snapshots
+2025-12-22T18:18:18.222Z [DEBUG] Creating snapshot at: C:\Users\Mughal Laptops\.claude\shell-snapshots\snapshot-bash-1766427498190-7zubbs.sh
+2025-12-22T18:18:18.222Z [DEBUG] Shell binary exists: true
+2025-12-22T18:18:18.222Z [DEBUG] Execution timeout: 10000ms
+2025-12-22T18:18:18.376Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude\todos\30e37d11-578e-462f-8337-7af07d2bd82b-agent-30e37d11-578e-462f-8337-7af07d2bd82b.json.tmp.9924.1766427498376
+2025-12-22T18:18:18.381Z [DEBUG] Temp file written successfully, size: 2 bytes
+2025-12-22T18:18:18.381Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude\todos\30e37d11-578e-462f-8337-7af07d2bd82b-agent-30e37d11-578e-462f-8337-7af07d2bd82b.json.tmp.9924.1766427498376 to C:\Users\Mughal Laptops\.claude\todos\30e37d11-578e-462f-8337-7af07d2bd82b-agent-30e37d11-578e-462f-8337-7af07d2bd82b.json
+2025-12-22T18:18:18.392Z [DEBUG] [SLOW OPERATION DETECTED] fs.renameSync (11.4ms)
+2025-12-22T18:18:18.392Z [DEBUG] File C:\Users\Mughal Laptops\.claude\todos\30e37d11-578e-462f-8337-7af07d2bd82b-agent-30e37d11-578e-462f-8337-7af07d2bd82b.json written atomically
+2025-12-22T18:18:18.398Z [DEBUG] getPluginSkills: Processing 0 enabled plugins
+2025-12-22T18:18:18.398Z [DEBUG] Total plugin skills loaded: 0
+2025-12-22T18:18:18.398Z [DEBUG] Total plugin commands loaded: 0
+2025-12-22T18:18:18.398Z [DEBUG] Registered 0 hooks from 0 plugins
+2025-12-22T18:18:18.666Z [DEBUG] Total plugin agents loaded: 0
+2025-12-22T18:18:18.752Z [DEBUG] Git remote URL: null
+2025-12-22T18:18:18.752Z [DEBUG] No git remote URL found
+2025-12-22T18:18:18.752Z [DEBUG] Not in a GitHub repository, skipping path mapping update
+2025-12-22T18:18:18.783Z [DEBUG] Loaded 1 unique skills (managed: 0, user: 1, project: 0, legacy commands: 0)
+2025-12-22T18:18:18.783Z [DEBUG] getSkills returning: 1 skill dir commands, 0 plugin skills
+2025-12-22T18:18:18.809Z [DEBUG] Ripgrep first use test: PASSED (mode=builtin, path=C:\Users\Mughal Laptops\AppData\Roaming\npm\node_modules\@anthropic-ai\claude-code\vendor\ripgrep\x64-win32\rg.exe)
+2025-12-22T18:18:19.447Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude.json.tmp.9924.1766427499447
+2025-12-22T18:18:19.448Z [DEBUG] Preserving file permissions: 100666
+2025-12-22T18:18:19.455Z [DEBUG] [SLOW OPERATION DETECTED] fs.writeFileSync (6.6ms)
+2025-12-22T18:18:19.455Z [DEBUG] Temp file written successfully, size: 60209 bytes
+2025-12-22T18:18:19.455Z [DEBUG] Applied original permissions to temp file
+2025-12-22T18:18:19.455Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude.json.tmp.9924.1766427499447 to C:\Users\Mughal Laptops\.claude.json
+2025-12-22T18:18:19.457Z [DEBUG] File C:\Users\Mughal Laptops\.claude.json written atomically
+2025-12-22T18:18:19.693Z [DEBUG] Shell snapshot created successfully (351 bytes)
+2025-12-22T18:18:20.296Z [DEBUG] Successfully refreshed marketplace: claude-plugins-official
+2025-12-22T18:18:20.297Z [DEBUG] Plugin autoupdate: checking installed plugins
+2025-12-22T18:18:31.372Z [DEBUG] Initialized versioned plugins system with 0 plugins
+2025-12-22T18:18:31.389Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude.json.tmp.9924.1766427511389
+2025-12-22T18:18:31.390Z [DEBUG] Preserving file permissions: 100666
+2025-12-22T18:18:31.392Z [DEBUG] Temp file written successfully, size: 60209 bytes
+2025-12-22T18:18:31.392Z [DEBUG] Applied original permissions to temp file
+2025-12-22T18:18:31.392Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude.json.tmp.9924.1766427511389 to C:\Users\Mughal Laptops\.claude.json
+2025-12-22T18:18:31.394Z [DEBUG] File C:\Users\Mughal Laptops\.claude.json written atomically
+2025-12-22T18:18:31.417Z [DEBUG] Skipping SessionStart:startup hook execution - workspace trust not accepted
+2025-12-22T18:18:31.448Z [DEBUG] Skills and commands included in Skill tool: skill-maker
+2025-12-22T18:18:31.486Z [DEBUG] Skipping SubagentStart:Explore hook execution - workspace trust not accepted
+2025-12-22T18:18:31.524Z [DEBUG] Skipping SubagentStart:Plan hook execution - workspace trust not accepted
+2025-12-22T18:18:31.634Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude.json.tmp.9924.1766427511634
+2025-12-22T18:18:31.634Z [DEBUG] Preserving file permissions: 100666
+2025-12-22T18:18:31.636Z [DEBUG] Temp file written successfully, size: 60136 bytes
+2025-12-22T18:18:31.637Z [DEBUG] Applied original permissions to temp file
+2025-12-22T18:18:31.637Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude.json.tmp.9924.1766427511634 to C:\Users\Mughal Laptops\.claude.json
+2025-12-22T18:18:31.638Z [DEBUG] File C:\Users\Mughal Laptops\.claude.json written atomically
+2025-12-22T18:18:31.663Z [DEBUG] Official marketplace auto-install skipped: already_attempted
+2025-12-22T18:18:31.664Z [DEBUG] performStartupChecks called
+2025-12-22T18:18:31.664Z [DEBUG] Trust not accepted for current directory - skipping plugin installations
+2025-12-22T18:18:31.727Z [DEBUG] AutoUpdaterWrapper: Installation type: npm-global
+2025-12-22T18:18:31.741Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude.json.tmp.9924.1766427511741
+2025-12-22T18:18:31.742Z [DEBUG] Preserving file permissions: 100666
+2025-12-22T18:18:31.744Z [DEBUG] Temp file written successfully, size: 60209 bytes
+2025-12-22T18:18:31.745Z [DEBUG] Applied original permissions to temp file
+2025-12-22T18:18:31.745Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude.json.tmp.9924.1766427511741 to C:\Users\Mughal Laptops\.claude.json
+2025-12-22T18:18:31.746Z [DEBUG] File C:\Users\Mughal Laptops\.claude.json written atomically
+2025-12-22T18:18:32.777Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults_DEPRECATED (1027.5ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=23264\").Pare
+2025-12-22T18:18:32.788Z [DEBUG] Loaded plugins - Enabled: 0, Disabled: 0, Commands: 0, Agents: 0, Errors: 0
+2025-12-22T18:18:32.848Z [DEBUG] [SLOW OPERATION DETECTED] fs.writeFileSync (5.8ms)
+2025-12-22T18:18:39.895Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults_DEPRECATED (1020.7ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=23264\").Pare
+2025-12-22T18:18:46.068Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults_DEPRECATED (6130.1ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=23264\").Pare
+2025-12-22T18:18:46.119Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude.json.tmp.9924.1766427526119
+2025-12-22T18:18:46.119Z [DEBUG] Preserving file permissions: 100666
+2025-12-22T18:18:46.122Z [DEBUG] Temp file written successfully, size: 60247 bytes
+2025-12-22T18:18:46.122Z [DEBUG] Applied original permissions to temp file
+2025-12-22T18:18:46.122Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude.json.tmp.9924.1766427526119 to C:\Users\Mughal Laptops\.claude.json
+2025-12-22T18:18:46.123Z [DEBUG] File C:\Users\Mughal Laptops\.claude.json written atomically
+2025-12-22T18:18:46.172Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude.json.tmp.9924.1766427526172
+2025-12-22T18:18:46.173Z [DEBUG] Preserving file permissions: 100666
+2025-12-22T18:18:46.175Z [DEBUG] Temp file written successfully, size: 60247 bytes
+2025-12-22T18:18:46.176Z [DEBUG] Applied original permissions to temp file
+2025-12-22T18:18:46.176Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude.json.tmp.9924.1766427526172 to C:\Users\Mughal Laptops\.claude.json
+2025-12-22T18:18:46.177Z [DEBUG] File C:\Users\Mughal Laptops\.claude.json written atomically
+2025-12-22T18:18:48.118Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults_DEPRECATED (1037.2ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=23264\").Pare
+2025-12-22T18:18:48.142Z [DEBUG] Stream started - received first chunk
+2025-12-22T18:18:48.149Z [DEBUG] Stream started - received first chunk
+2025-12-22T18:18:51.676Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults_DEPRECATED (2542.0ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=23264\").Pare
+2025-12-22T18:18:51.835Z [DEBUG] Skipping SubagentStop hook execution - workspace trust not accepted
+2025-12-22T18:18:51.854Z [DEBUG] Skipping SubagentStop hook execution - workspace trust not accepted
+2025-12-22T18:18:53.717Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults_DEPRECATED (1035.4ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=23264\").Pare
+2025-12-22T18:18:59.508Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults_DEPRECATED (4784.4ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=23264\").Pare
+2025-12-22T18:19:01.550Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults_DEPRECATED (1028.9ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=23264\").Pare
+2025-12-22T18:19:01.776Z [DEBUG] [FileIndex] getProjectFiles called, respectGitignore=true
+2025-12-22T18:19:01.776Z [DEBUG] [FileIndex] getFilesUsingGit called
+2025-12-22T18:19:08.507Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults_DEPRECATED (1033.3ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=23264\").Pare
+2025-12-22T18:19:08.517Z [DEBUG] [FileIndex] not a git repo, returning null
+2025-12-22T18:19:08.517Z [DEBUG] [FileIndex] git ls-files returned null, falling back to ripgrep
+2025-12-22T18:19:13.245Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults_DEPRECATED (3700.1ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=23264\").Pare
+2025-12-22T18:19:13.283Z [DEBUG] rg error (signal=undefined, code=ABORT_ERR, stderr: rg: .\Application Data: Access is denied. (os error 5)
+rg: .\Cookies: Access is denied. (os error 5)
+rg: .\Local Settings: Access is denied. (os error 5)
+rg: .\My Documents: Access is denied. (os error 5)
+rg: .\NetHood: Access is denied. (os error 5)
+rg: .\PrintHood: Access is denied. (os error 5)
+rg: .\Recent: Access is denied. (os error 5)
+rg: .\SendTo: Access is denied. (os error 5)
+rg: .\Start Menu: Access is denied. (os error 5)
+rg: .\Templates: Access is denied. (os error 5)
+rg: .\Documents\My Music: Access is denied. (os error 5)
+rg: .\Documents\My Pictures: Access is denied. (os error 5)
+rg: .\Documents\My Videos: Access is denied. (os error 5)
+rg: .\AppData\Local\Application Data: Access is denied. (os error 5)
+rg: .\AppData\Local\History: Access is denied. (os error 5)
+rg: .\AppData\Local\Temporary Internet Files: Access is denied. (os error 5)
+rg: .\AppData\Local\Temp\WinSAT: Access is denied. (os error 5)
+), 90753 results
+2025-12-22T18:19:13.300Z [ERROR] AbortError: AbortError: The operation was aborted
+    at abortChildProcess (node:child_process:759:27)
+    at AbortSignal.onAbortListener (node:child_process:829:7)
+    at [nodejs.internal.kHybridDispatch] (node:internal/event_target:845:20)
+    at AbortSignal.dispatchEvent (node:internal/event_target:778:26)
+    at runAbort (node:internal/abort_controller:488:10)
+    at abortSignal (node:internal/abort_controller:459:3)
+    at AbortController.abort (node:internal/abort_controller:507:5)
+    at Timeout._onTimeout (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:2498:1192)
+    at listOnTimeout (node:internal/timers:605:17)
+    at process.processTimers (node:internal/timers:541:7)
+2025-12-22T18:19:13.651Z [DEBUG] [FileIndex] ripgrep: 90753 files in 5134ms
+2025-12-22T18:19:13.891Z [DEBUG] [FileIndex] Not in bundled mode, using Fuse.js fallback
+2025-12-22T18:19:13.893Z [DEBUG] [FileIndex] Using Fuse.js fallback for search
+2025-12-22T18:19:14.269Z [DEBUG] [FileIndex] Using Fuse.js fallback for search
+2025-12-22T18:19:15.775Z [DEBUG] [FileIndex] Using Fuse.js fallback for search
+2025-12-22T18:19:16.964Z [DEBUG] [FileIndex] Using Fuse.js fallback for search
+2025-12-22T18:19:17.401Z [DEBUG] [FileIndex] Using Fuse.js fallback for search
+2025-12-22T18:19:18.168Z [DEBUG] [FileIndex] Using Fuse.js fallback for search
+2025-12-22T18:19:18.543Z [DEBUG] [FileIndex] Using Fuse.js fallback for search
+2025-12-22T18:19:19.191Z [DEBUG] [FileIndex] Using Fuse.js fallback for search
+2025-12-22T18:19:20.090Z [DEBUG] [FileIndex] Using Fuse.js fallback for search
+2025-12-22T18:19:20.608Z [DEBUG] [FileIndex] Using Fuse.js fallback for search
+2025-12-22T18:19:21.094Z [DEBUG] [FileIndex] Using Fuse.js fallback for search
+2025-12-22T18:19:21.597Z [DEBUG] [FileIndex] Using Fuse.js fallback for search
+2025-12-22T18:19:22.181Z [DEBUG] [FileIndex] Using Fuse.js fallback for search
+2025-12-22T18:19:25.467Z [DEBUG] [FileIndex] Using Fuse.js fallback for search
+2025-12-22T18:19:25.893Z [DEBUG] [FileIndex] Using Fuse.js fallback for search
+2025-12-22T18:19:26.691Z [DEBUG] [FileIndex] Using Fuse.js fallback for search
+2025-12-22T18:19:27.151Z [DEBUG] [FileIndex] Using Fuse.js fallback for search
+2025-12-22T18:19:29.207Z [DEBUG] AutoUpdaterWrapper: Installation type: npm-global
+2025-12-22T18:21:51.593Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2025-12-22T18:21:51.594Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2025-12-22T18:21:51.594Z [DEBUG] Hooks: Found 0 total hooks in registry
+2025-12-22T18:21:51.594Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2025-12-22T18:21:51.783Z [DEBUG] Skipping UserPromptSubmit hook execution - workspace trust not accepted
+2025-12-22T18:21:51.793Z [DEBUG] FileHistory: Added snapshot for 62e428b4-e39b-4f08-88c9-28513704591d, tracking 0 files
+2025-12-22T18:21:51.906Z [DEBUG] Total plugin output styles loaded: 0
+2025-12-22T18:21:52.655Z [DEBUG] Stream started - received first chunk
+2025-12-22T18:21:56.330Z [DEBUG] Stream started - received first chunk
+2025-12-22T18:21:59.426Z [DEBUG] executePreToolHooks called for tool: Skill
+2025-12-22T18:21:59.427Z [DEBUG] Skipping PreToolUse:Skill hook execution - workspace trust not accepted
+2025-12-22T18:21:59.502Z [DEBUG] Permission suggestions for Skill: [
+  {
+    "type": "addRules",
+    "rules": [
+      {
+        "toolName": "Skill",
+        "ruleContent": "skill-maker"
+      }
+    ],
+    "behavior": "allow",
+    "destination": "localSettings"
+  },
+  {
+    "type": "addRules",
+    "rules": [
+      {
+        "toolName": "Skill",
+        "ruleContent": "skill-maker:*"
+      }
+    ],
+    "behavior": "allow",
+    "destination": "localSettings"
+  }
+]
+2025-12-22T18:21:59.544Z [DEBUG] executePermissionRequestHooks called for tool: Skill
+2025-12-22T18:21:59.545Z [DEBUG] Skipping PermissionRequest:Skill hook execution - workspace trust not accepted
+2025-12-22T18:22:05.573Z [DEBUG] Skipping Notification:permission_prompt hook execution - workspace trust not accepted
+2025-12-22T18:22:15.971Z [DEBUG] AutoUpdaterWrapper: Installation type: npm-global
+2025-12-22T18:22:15.976Z [DEBUG] Metadata string for skill-maker:
+2025-12-22T18:22:15.976Z [DEBUG] <command-message>The "skill-maker" skill is running</command-message>
+<command-name>skill-maker</command-name>
+2025-12-22T18:22:15.976Z [DEBUG] command-message tags in metadata: 1
+2025-12-22T18:22:16.000Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2025-12-22T18:22:16.000Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2025-12-22T18:22:16.000Z [DEBUG] Hooks: Found 0 total hooks in registry
+2025-12-22T18:22:16.000Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2025-12-22T18:22:16.092Z [DEBUG] processPromptSlashCommand creating 3 messages for skill-maker
+2025-12-22T18:22:16.093Z [DEBUG] Message 1: <command-message>The "skill-maker" skill is running</command-message>
+<command-name>skill-maker</command-name>
+2025-12-22T18:22:16.093Z [DEBUG] Message 2 [META]: [{"type":"text","text":"Base directory for this skill: C:\\Users\\Mughal Laptops\\.claude\\skills\\skill-maker\n\n# Skill Maker\r\n\r\nGenerate well-structured Claude Code skills from natural language
+2025-12-22T18:22:16.093Z [DEBUG] Message 3: [ATTACHMENT]
+2025-12-22T18:22:16.094Z [DEBUG] SkillTool returning 2 newMessages for skill skill-maker
+2025-12-22T18:22:16.094Z [DEBUG] newMessage 1: [{"type":"text","text":"Base directory for this skill: C:\\Users\\Mughal Laptops\\.claude\\skills\\skill-maker\n\n# Skill Maker\r\n\r\nGenerate well-s...
+2025-12-22T18:22:16.128Z [DEBUG] Skipping PostToolUse:Skill hook execution - workspace trust not accepted
+2025-12-22T18:22:16.209Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2025-12-22T18:22:16.209Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2025-12-22T18:22:16.209Z [DEBUG] Hooks: Found 0 total hooks in registry
+2025-12-22T18:22:16.209Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2025-12-22T18:22:17.820Z [DEBUG] Stream started - received first chunk
+2025-12-22T18:22:29.484Z [DEBUG] executePreToolHooks called for tool: AskUserQuestion
+2025-12-22T18:22:29.484Z [DEBUG] Skipping PreToolUse:AskUserQuestion hook execution - workspace trust not accepted
+2025-12-22T18:22:29.579Z [DEBUG] executePermissionRequestHooks called for tool: AskUserQuestion
+2025-12-22T18:22:29.579Z [DEBUG] Skipping PermissionRequest:AskUserQuestion hook execution - workspace trust not accepted
+2025-12-22T18:22:35.599Z [DEBUG] Skipping Notification:permission_prompt hook execution - workspace trust not accepted
+2025-12-22T18:26:53.288Z [DEBUG] AutoUpdaterWrapper: Installation type: npm-global
+2025-12-22T18:26:53.289Z [DEBUG] Skipping PostToolUse:AskUserQuestion hook execution - workspace trust not accepted
+2025-12-22T18:26:53.404Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2025-12-22T18:26:53.404Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2025-12-22T18:26:53.404Z [DEBUG] Hooks: Found 0 total hooks in registry
+2025-12-22T18:26:53.404Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2025-12-22T18:26:58.557Z [DEBUG] Stream started - received first chunk
+2025-12-22T18:27:02.078Z [DEBUG] executePreToolHooks called for tool: Bash
+2025-12-22T18:27:02.079Z [DEBUG] Skipping PreToolUse:Bash hook execution - workspace trust not accepted
+2025-12-22T18:27:02.197Z [DEBUG] tree-sitter: loaded from disk
+2025-12-22T18:27:03.783Z [DEBUG] Permission suggestions for Bash: [
+  {
+    "type": "addDirectories",
+    "directories": [
+      "C:\\Users\\Mughal Laptops\\.claude\\skills"
+    ],
+    "destination": "session"
+  },
+  {
+    "type": "setMode",
+    "mode": "acceptEdits",
+    "destination": "session"
+  }
+]
+2025-12-22T18:27:03.855Z [DEBUG] executePermissionRequestHooks called for tool: Bash
+2025-12-22T18:27:03.856Z [DEBUG] Skipping PermissionRequest:Bash hook execution - workspace trust not accepted
+2025-12-22T18:27:09.881Z [DEBUG] Skipping Notification:permission_prompt hook execution - workspace trust not accepted
+2025-12-22T18:27:40.394Z [DEBUG] AutoUpdaterWrapper: Installation type: npm-global
+2025-12-22T18:27:40.649Z [DEBUG] Session environment not yet supported on Windows
+2025-12-22T18:27:42.172Z [DEBUG] Skipping PostToolUse:Bash hook execution - workspace trust not accepted
+2025-12-22T18:27:42.252Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2025-12-22T18:27:42.252Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2025-12-22T18:27:42.252Z [DEBUG] Hooks: Found 0 total hooks in registry
+2025-12-22T18:27:42.252Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2025-12-22T18:27:43.095Z [DEBUG] Stream started - received first chunk
+2025-12-22T18:27:44.482Z [DEBUG] Stream started - received first chunk
+2025-12-22T18:27:54.613Z [DEBUG] [SLOW OPERATION DETECTED] fs.statSync (6.4ms)
+2025-12-22T18:27:54.625Z [DEBUG] [SLOW OPERATION DETECTED] fs.statSync (9.1ms)
+2025-12-22T18:27:54.740Z [DEBUG] [SLOW OPERATION DETECTED] fs.existsSync (6.6ms)
+2025-12-22T18:27:55.844Z [DEBUG] [SLOW OPERATION DETECTED] fs.existsSync (7.2ms)
+2025-12-22T18:27:55.996Z [DEBUG] [SLOW OPERATION DETECTED] fs.existsSync (47.4ms)
+2025-12-22T18:28:00.027Z [DEBUG] [SLOW OPERATION DETECTED] fs.existsSync (10.1ms)
+2025-12-22T18:28:05.136Z [DEBUG] [SLOW OPERATION DETECTED] fs.statSync (5.0ms)
+2025-12-22T18:28:09.471Z [DEBUG] [SLOW OPERATION DETECTED] fs.statSync (5.1ms)
+2025-12-22T18:28:09.573Z [DEBUG] [SLOW OPERATION DETECTED] fs.statSync (6.9ms)
+2025-12-22T18:28:17.506Z [DEBUG] [SLOW OPERATION DETECTED] fs.existsSync (7.6ms)
+2025-12-22T18:28:19.658Z [WARN] Streaming stall detected: 33.7s gap between events (stall #1)
+2025-12-22T18:28:20.293Z [WARN] Streaming completed with 1 stall(s), total stall time: 33.7s
+2025-12-22T18:28:20.538Z [DEBUG] executePreToolHooks called for tool: Write
+2025-12-22T18:28:20.539Z [DEBUG] Skipping PreToolUse:Write hook execution - workspace trust not accepted
+2025-12-22T18:28:21.328Z [DEBUG] FileHistory: Tracked file modification for C:\Users\Mughal Laptops\.claude\skills\notes-generator\SKILL.md
+2025-12-22T18:28:21.341Z [DEBUG] [lspRecommendation] Looking for LSP plugins for .md
+2025-12-22T18:28:21.393Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude\skills\notes-generator\SKILL.md.tmp.9924.1766428101393
+2025-12-22T18:28:21.399Z [DEBUG] [SLOW OPERATION DETECTED] fs.writeFileSync (6.1ms)
+2025-12-22T18:28:21.399Z [DEBUG] Temp file written successfully, size: 6287 bytes
+2025-12-22T18:28:21.399Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude\skills\notes-generator\SKILL.md.tmp.9924.1766428101393 to C:\Users\Mughal Laptops\.claude\skills\notes-generator\SKILL.md
+2025-12-22T18:28:21.401Z [DEBUG] File C:\Users\Mughal Laptops\.claude\skills\notes-generator\SKILL.md written atomically
+2025-12-22T18:28:21.420Z [DEBUG] Skipping PostToolUse:Write hook execution - workspace trust not accepted
+2025-12-22T18:28:21.492Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2025-12-22T18:28:21.492Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2025-12-22T18:28:21.492Z [DEBUG] Hooks: Found 0 total hooks in registry
+2025-12-22T18:28:21.492Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2025-12-22T18:28:28.058Z [DEBUG] Stream started - received first chunk
+2025-12-22T18:28:33.154Z [DEBUG] Language not supported while highlighting code, falling back to markdown:
+2025-12-22T18:28:33.155Z [DEBUG] Language not supported while highlighting code, falling back to markdown:
+2025-12-22T18:28:33.350Z [DEBUG] Skipping Stop hook execution - workspace trust not accepted
+2025-12-22T18:28:33.536Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude.json.tmp.9924.1766428113536
+2025-12-22T18:28:33.536Z [DEBUG] Preserving file permissions: 100666
+2025-12-22T18:28:33.538Z [DEBUG] Temp file written successfully, size: 60247 bytes
+2025-12-22T18:28:33.539Z [DEBUG] Applied original permissions to temp file
+2025-12-22T18:28:33.539Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude.json.tmp.9924.1766428113536 to C:\Users\Mughal Laptops\.claude.json
+2025-12-22T18:28:33.540Z [DEBUG] File C:\Users\Mughal Laptops\.claude.json written atomically
+2025-12-22T18:28:33.561Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude.json.tmp.9924.1766428113561
+2025-12-22T18:28:33.561Z [DEBUG] Preserving file permissions: 100666
+2025-12-22T18:28:33.564Z [DEBUG] Temp file written successfully, size: 60247 bytes
+2025-12-22T18:28:33.564Z [DEBUG] Applied original permissions to temp file
+2025-12-22T18:28:33.564Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude.json.tmp.9924.1766428113561 to C:\Users\Mughal Laptops\.claude.json
+2025-12-22T18:28:33.565Z [DEBUG] File C:\Users\Mughal Laptops\.claude.json written atomically
+2025-12-22T18:28:35.661Z [DEBUG] Stream started - received first chunk
+2025-12-22T18:28:39.655Z [DEBUG] Skipping SubagentStop hook execution - workspace trust not accepted
+2025-12-22T18:29:33.509Z [DEBUG] Skipping Notification:idle_prompt hook execution - workspace trust not accepted

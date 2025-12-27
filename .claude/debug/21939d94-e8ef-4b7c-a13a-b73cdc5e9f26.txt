@@ -1,0 +1,42 @@
+2025-12-12T14:07:55.794Z [DEBUG] Watching for changes in setting files C:\Users\MUGHAL~1\AppData\Local\Temp\claude-settings-2a8f4039-f097-4ae8-8a54-14bbff9680c8.json...
+2025-12-12T14:07:55.891Z [DEBUG] Using bash path: "C:\Program Files\Git\bin\bash.exe"
+2025-12-12T14:07:55.923Z [DEBUG] [LSP MANAGER] initializeLspServerManager() called
+2025-12-12T14:07:55.924Z [DEBUG] [LSP MANAGER] Created manager instance, state=pending
+2025-12-12T14:07:55.924Z [DEBUG] [LSP MANAGER] Starting async initialization (generation 1)
+2025-12-12T14:07:55.924Z [DEBUG] [LSP SERVER MANAGER] initialize() called
+2025-12-12T14:07:55.924Z [DEBUG] [LSP SERVER MANAGER] Calling getAllLspServers()
+2025-12-12T14:07:55.979Z [DEBUG] Found 0 plugins (0 enabled, 0 disabled)
+2025-12-12T14:07:55.985Z [DEBUG] Total LSP servers loaded: 0
+2025-12-12T14:07:55.985Z [DEBUG] [LSP SERVER MANAGER] getAllLspServers returned 0 server(s)
+2025-12-12T14:07:55.985Z [DEBUG] LSP manager initialized with 0 servers
+2025-12-12T14:07:55.986Z [DEBUG] LSP server manager initialized successfully
+2025-12-12T14:07:55.986Z [DEBUG] LSP notification handlers registered successfully for all 0 server(s)
+2025-12-12T14:07:56.001Z [DEBUG] Loading skills from directories: managed=C:\ProgramData\ClaudeCode\.claude\skills, user=C:\Users\Mughal Laptops\.claude\skills, project=[]
+2025-12-12T14:07:56.002Z [DEBUG] >>>>> getPluginSkills CALLED <<<<<
+2025-12-12T14:07:56.683Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults (604.0ms): tasklist | findstr /I "Code.exe Cursor.exe Windsurf.exe idea64.exe pycharm64.exe webstorm64.exe phps
+2025-12-12T14:07:56.685Z [DEBUG] installed_plugins.json doesn't exist, returning empty V2 object
+2025-12-12T14:07:56.686Z [DEBUG] Official marketplace auto-install already attempted, skipping
+2025-12-12T14:07:56.862Z [DEBUG] Creating shell snapshot for bash (C:\Program Files\Git\bin\bash.exe)
+2025-12-12T14:07:56.862Z [DEBUG] Looking for shell config file: C:\Users\Mughal Laptops\.bashrc
+2025-12-12T14:07:56.862Z [DEBUG] Shell config file not found: C:\Users\Mughal Laptops\.bashrc, creating snapshot with Claude Code defaults only
+2025-12-12T14:07:56.862Z [DEBUG] Snapshots directory: C:\Users\Mughal Laptops\.claude\shell-snapshots
+2025-12-12T14:07:56.908Z [DEBUG] Creating snapshot at: C:\Users\Mughal Laptops\.claude\shell-snapshots\snapshot-bash-1765548476862-ehiob3.sh
+2025-12-12T14:07:56.908Z [DEBUG] Shell binary exists: true
+2025-12-12T14:07:56.908Z [DEBUG] Execution timeout: 10000ms
+2025-12-12T14:07:57.093Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude\todos\21939d94-e8ef-4b7c-a13a-b73cdc5e9f26-agent-21939d94-e8ef-4b7c-a13a-b73cdc5e9f26.json.tmp.38592.1765548477093
+2025-12-12T14:07:57.096Z [DEBUG] Temp file written successfully, size: 2 bytes
+2025-12-12T14:07:57.096Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude\todos\21939d94-e8ef-4b7c-a13a-b73cdc5e9f26-agent-21939d94-e8ef-4b7c-a13a-b73cdc5e9f26.json.tmp.38592.1765548477093 to C:\Users\Mughal Laptops\.claude\todos\21939d94-e8ef-4b7c-a13a-b73cdc5e9f26-agent-21939d94-e8ef-4b7c-a13a-b73cdc5e9f26.json
+2025-12-12T14:07:57.097Z [DEBUG] File C:\Users\Mughal Laptops\.claude\todos\21939d94-e8ef-4b7c-a13a-b73cdc5e9f26-agent-21939d94-e8ef-4b7c-a13a-b73cdc5e9f26.json written atomically
+2025-12-12T14:07:57.103Z [DEBUG] getPluginSkills: Processing 0 enabled plugins
+2025-12-12T14:07:57.103Z [DEBUG] Total plugin skills loaded: 0
+2025-12-12T14:07:57.103Z [DEBUG] Total plugin commands loaded: 0
+2025-12-12T14:07:57.103Z [DEBUG] Registered 0 hooks from 0 plugins
+2025-12-12T14:07:57.628Z [DEBUG] Loaded 0 unique skills (managed: 0, user: 0, project: 0, duplicates removed: 0)
+2025-12-12T14:07:57.629Z [DEBUG] getSkills returning: 0 skill dir commands, 0 plugin skills
+2025-12-12T14:07:57.631Z [DEBUG] Total plugin agents loaded: 0
+2025-12-12T14:07:57.937Z [DEBUG] Git remote URL: null
+2025-12-12T14:07:57.937Z [DEBUG] No git remote URL found
+2025-12-12T14:07:57.937Z [DEBUG] Not in a GitHub repository, skipping path mapping update
+2025-12-12T14:07:57.943Z [DEBUG] Ripgrep first use test: PASSED (mode=builtin, path=C:\Users\Mughal Laptops\AppData\Roaming\npm\node_modules\@anthropic-ai\claude-code\vendor\ripgrep\x64-win32\rg.exe)
+2025-12-12T14:07:58.126Z [DEBUG] rg error (signal=null, code=2, stderr: rg: C:\Windows\system32\LogFiles\WMI\RtBackup: Access is denied. (os error 5)
+), 15602 results

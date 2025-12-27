@@ -1,0 +1,56 @@
+2025-12-12T14:10:06.103Z [DEBUG] Watching for changes in setting files C:\Users\MUGHAL~1\AppData\Local\Temp\claude-settings-2ce27091-b786-461b-a847-84e9499e613c.json...
+2025-12-12T14:10:06.200Z [DEBUG] Using bash path: "C:\Program Files\Git\bin\bash.exe"
+2025-12-12T14:10:06.234Z [DEBUG] [LSP MANAGER] initializeLspServerManager() called
+2025-12-12T14:10:06.234Z [DEBUG] [LSP MANAGER] Created manager instance, state=pending
+2025-12-12T14:10:06.234Z [DEBUG] [LSP MANAGER] Starting async initialization (generation 1)
+2025-12-12T14:10:06.234Z [DEBUG] [LSP SERVER MANAGER] initialize() called
+2025-12-12T14:10:06.234Z [DEBUG] [LSP SERVER MANAGER] Calling getAllLspServers()
+2025-12-12T14:10:06.303Z [DEBUG] Found 0 plugins (0 enabled, 0 disabled)
+2025-12-12T14:10:06.311Z [DEBUG] Total LSP servers loaded: 0
+2025-12-12T14:10:06.311Z [DEBUG] [LSP SERVER MANAGER] getAllLspServers returned 0 server(s)
+2025-12-12T14:10:06.311Z [DEBUG] LSP manager initialized with 0 servers
+2025-12-12T14:10:06.311Z [DEBUG] LSP server manager initialized successfully
+2025-12-12T14:10:06.312Z [DEBUG] LSP notification handlers registered successfully for all 0 server(s)
+2025-12-12T14:10:06.332Z [DEBUG] Loading skills from directories: managed=C:\ProgramData\ClaudeCode\.claude\skills, user=C:\Users\Mughal Laptops\.claude\skills, project=[]
+2025-12-12T14:10:06.333Z [DEBUG] >>>>> getPluginSkills CALLED <<<<<
+2025-12-12T14:10:07.002Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults (578.9ms): tasklist | findstr /I "Code.exe Cursor.exe Windsurf.exe idea64.exe pycharm64.exe webstorm64.exe phps
+2025-12-12T14:10:07.005Z [DEBUG] installed_plugins.json doesn't exist, returning empty V2 object
+2025-12-12T14:10:07.005Z [DEBUG] Official marketplace auto-install already attempted, skipping
+2025-12-12T14:10:07.191Z [DEBUG] Creating shell snapshot for bash (C:\Program Files\Git\bin\bash.exe)
+2025-12-12T14:10:07.191Z [DEBUG] Looking for shell config file: C:\Users\Mughal Laptops\.bashrc
+2025-12-12T14:10:07.191Z [DEBUG] Shell config file not found: C:\Users\Mughal Laptops\.bashrc, creating snapshot with Claude Code defaults only
+2025-12-12T14:10:07.191Z [DEBUG] Snapshots directory: C:\Users\Mughal Laptops\.claude\shell-snapshots
+2025-12-12T14:10:07.242Z [DEBUG] Creating snapshot at: C:\Users\Mughal Laptops\.claude\shell-snapshots\snapshot-bash-1765548607191-6cxelx.sh
+2025-12-12T14:10:07.243Z [DEBUG] Shell binary exists: true
+2025-12-12T14:10:07.243Z [DEBUG] Execution timeout: 10000ms
+2025-12-12T14:10:07.432Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude\todos\df9a2b63-3738-4bd0-ac78-0720e2f57931-agent-df9a2b63-3738-4bd0-ac78-0720e2f57931.json.tmp.46704.1765548607432
+2025-12-12T14:10:07.435Z [DEBUG] Temp file written successfully, size: 2 bytes
+2025-12-12T14:10:07.435Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude\todos\df9a2b63-3738-4bd0-ac78-0720e2f57931-agent-df9a2b63-3738-4bd0-ac78-0720e2f57931.json.tmp.46704.1765548607432 to C:\Users\Mughal Laptops\.claude\todos\df9a2b63-3738-4bd0-ac78-0720e2f57931-agent-df9a2b63-3738-4bd0-ac78-0720e2f57931.json
+2025-12-12T14:10:07.437Z [DEBUG] File C:\Users\Mughal Laptops\.claude\todos\df9a2b63-3738-4bd0-ac78-0720e2f57931-agent-df9a2b63-3738-4bd0-ac78-0720e2f57931.json written atomically
+2025-12-12T14:10:07.442Z [DEBUG] getPluginSkills: Processing 0 enabled plugins
+2025-12-12T14:10:07.442Z [DEBUG] Total plugin skills loaded: 0
+2025-12-12T14:10:07.442Z [DEBUG] Total plugin commands loaded: 0
+2025-12-12T14:10:07.442Z [DEBUG] Registered 0 hooks from 0 plugins
+2025-12-12T14:10:07.936Z [DEBUG] Loaded 0 unique skills (managed: 0, user: 0, project: 0, duplicates removed: 0)
+2025-12-12T14:10:07.937Z [DEBUG] getSkills returning: 0 skill dir commands, 0 plugin skills
+2025-12-12T14:10:07.939Z [DEBUG] Total plugin agents loaded: 0
+2025-12-12T14:10:08.317Z [DEBUG] Git remote URL: null
+2025-12-12T14:10:08.317Z [DEBUG] No git remote URL found
+2025-12-12T14:10:08.317Z [DEBUG] Not in a GitHub repository, skipping path mapping update
+2025-12-12T14:10:08.323Z [DEBUG] Ripgrep first use test: PASSED (mode=builtin, path=C:\Users\Mughal Laptops\AppData\Roaming\npm\node_modules\@anthropic-ai\claude-code\vendor\ripgrep\x64-win32\rg.exe)
+2025-12-12T14:10:08.497Z [DEBUG] rg error (signal=null, code=2, stderr: rg: C:\Windows\system32\LogFiles\WMI\RtBackup: Access is denied. (os error 5)
+), 15602 results
+2025-12-12T14:10:12.697Z [DEBUG] Shell snapshot created successfully (351 bytes)
+2025-12-12T14:10:15.976Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude.json.tmp.46704.1765548615976
+2025-12-12T14:10:15.976Z [DEBUG] Preserving file permissions: 100666
+2025-12-12T14:10:15.983Z [DEBUG] [SLOW OPERATION DETECTED] fs.writeFileSync (6.7ms)
+2025-12-12T14:10:15.983Z [DEBUG] Temp file written successfully, size: 51369 bytes
+2025-12-12T14:10:15.983Z [DEBUG] Applied original permissions to temp file
+2025-12-12T14:10:15.983Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude.json.tmp.46704.1765548615976 to C:\Users\Mughal Laptops\.claude.json
+2025-12-12T14:10:15.984Z [DEBUG] File C:\Users\Mughal Laptops\.claude.json written atomically
+2025-12-12T14:10:15.989Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude.json.tmp.46704.1765548615989
+2025-12-12T14:10:15.989Z [DEBUG] Preserving file permissions: 100666
+2025-12-12T14:10:15.992Z [DEBUG] Temp file written successfully, size: 51369 bytes
+2025-12-12T14:10:15.992Z [DEBUG] Applied original permissions to temp file
+2025-12-12T14:10:15.992Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude.json.tmp.46704.1765548615989 to C:\Users\Mughal Laptops\.claude.json
+2025-12-12T14:10:15.993Z [DEBUG] File C:\Users\Mughal Laptops\.claude.json written atomically

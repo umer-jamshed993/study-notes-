@@ -1,0 +1,83 @@
+2025-12-12T15:49:34.003Z [DEBUG] Using bash path: "C:\Program Files\Git\bin\bash.exe"
+2025-12-12T15:49:34.045Z [DEBUG] [LSP MANAGER] initializeLspServerManager() called
+2025-12-12T15:49:34.045Z [DEBUG] [LSP MANAGER] Created manager instance, state=pending
+2025-12-12T15:49:34.045Z [DEBUG] [LSP MANAGER] Starting async initialization (generation 1)
+2025-12-12T15:49:34.046Z [DEBUG] [LSP SERVER MANAGER] initialize() called
+2025-12-12T15:49:34.046Z [DEBUG] [LSP SERVER MANAGER] Calling getAllLspServers()
+2025-12-12T15:49:34.118Z [DEBUG] Found 0 plugins (0 enabled, 0 disabled)
+2025-12-12T15:49:34.153Z [DEBUG] Total LSP servers loaded: 0
+2025-12-12T15:49:34.153Z [DEBUG] [LSP SERVER MANAGER] getAllLspServers returned 0 server(s)
+2025-12-12T15:49:34.153Z [DEBUG] LSP manager initialized with 0 servers
+2025-12-12T15:49:34.154Z [DEBUG] LSP server manager initialized successfully
+2025-12-12T15:49:34.154Z [DEBUG] LSP notification handlers registered successfully for all 0 server(s)
+2025-12-12T15:49:34.182Z [DEBUG] Loading skills from directories: managed=C:\ProgramData\ClaudeCode\.claude\skills, user=C:\Users\Mughal Laptops\.claude\skills, project=[]
+2025-12-12T15:49:34.183Z [DEBUG] >>>>> getPluginSkills CALLED <<<<<
+2025-12-12T15:49:35.006Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults (751.6ms): tasklist | findstr /I "Code.exe Cursor.exe Windsurf.exe idea64.exe pycharm64.exe webstorm64.exe phps
+2025-12-12T15:49:35.010Z [DEBUG] installed_plugins.json doesn't exist, returning empty V2 object
+2025-12-12T15:49:35.010Z [DEBUG] Official marketplace auto-install already attempted, skipping
+2025-12-12T15:49:35.226Z [DEBUG] Creating shell snapshot for bash (C:\Program Files\Git\bin\bash.exe)
+2025-12-12T15:49:35.227Z [DEBUG] Looking for shell config file: C:\Users\Mughal Laptops\.bashrc
+2025-12-12T15:49:35.227Z [DEBUG] Shell config file not found: C:\Users\Mughal Laptops\.bashrc, creating snapshot with Claude Code defaults only
+2025-12-12T15:49:35.227Z [DEBUG] Snapshots directory: C:\Users\Mughal Laptops\.claude\shell-snapshots
+2025-12-12T15:49:35.276Z [DEBUG] Creating snapshot at: C:\Users\Mughal Laptops\.claude\shell-snapshots\snapshot-bash-1765554575227-bwp60i.sh
+2025-12-12T15:49:35.276Z [DEBUG] Shell binary exists: true
+2025-12-12T15:49:35.276Z [DEBUG] Execution timeout: 10000ms
+2025-12-12T15:49:35.503Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude\todos\28670e13-a0cc-45d6-afa6-431f7d7be961-agent-28670e13-a0cc-45d6-afa6-431f7d7be961.json.tmp.47212.1765554575503
+2025-12-12T15:49:35.506Z [DEBUG] Temp file written successfully, size: 2 bytes
+2025-12-12T15:49:35.507Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude\todos\28670e13-a0cc-45d6-afa6-431f7d7be961-agent-28670e13-a0cc-45d6-afa6-431f7d7be961.json.tmp.47212.1765554575503 to C:\Users\Mughal Laptops\.claude\todos\28670e13-a0cc-45d6-afa6-431f7d7be961-agent-28670e13-a0cc-45d6-afa6-431f7d7be961.json
+2025-12-12T15:49:35.509Z [DEBUG] File C:\Users\Mughal Laptops\.claude\todos\28670e13-a0cc-45d6-afa6-431f7d7be961-agent-28670e13-a0cc-45d6-afa6-431f7d7be961.json written atomically
+2025-12-12T15:49:35.531Z [DEBUG] getPluginSkills: Processing 0 enabled plugins
+2025-12-12T15:49:35.531Z [DEBUG] Total plugin skills loaded: 0
+2025-12-12T15:49:35.531Z [DEBUG] Total plugin commands loaded: 0
+2025-12-12T15:49:35.531Z [DEBUG] Registered 0 hooks from 0 plugins
+2025-12-12T15:49:36.146Z [DEBUG] Loaded 0 unique skills (managed: 0, user: 0, project: 0, duplicates removed: 0)
+2025-12-12T15:49:36.154Z [DEBUG] getSkills returning: 0 skill dir commands, 0 plugin skills
+2025-12-12T15:49:36.195Z [DEBUG] Total plugin agents loaded: 0
+2025-12-12T15:49:36.644Z [DEBUG] Git remote URL: null
+2025-12-12T15:49:36.644Z [DEBUG] No git remote URL found
+2025-12-12T15:49:36.644Z [DEBUG] Not in a GitHub repository, skipping path mapping update
+2025-12-12T15:49:36.645Z [DEBUG] Ripgrep first use test: PASSED (mode=builtin, path=C:\Users\Mughal Laptops\AppData\Roaming\npm\node_modules\@anthropic-ai\claude-code\vendor\ripgrep\x64-win32\rg.exe)
+2025-12-12T15:49:36.843Z [DEBUG] rg error (signal=null, code=2, stderr: rg: C:\Windows\system32\LogFiles\WMI\RtBackup: Access is denied. (os error 5)
+), 15604 results
+2025-12-12T15:49:37.989Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude.json.tmp.47212.1765554577989
+2025-12-12T15:49:37.989Z [DEBUG] Preserving file permissions: 100666
+2025-12-12T15:49:37.992Z [DEBUG] Temp file written successfully, size: 51362 bytes
+2025-12-12T15:49:37.992Z [DEBUG] Applied original permissions to temp file
+2025-12-12T15:49:37.992Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude.json.tmp.47212.1765554577989 to C:\Users\Mughal Laptops\.claude.json
+2025-12-12T15:49:37.993Z [DEBUG] File C:\Users\Mughal Laptops\.claude.json written atomically
+2025-12-12T15:49:38.259Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude.json.tmp.47212.1765554578259
+2025-12-12T15:49:38.260Z [DEBUG] Preserving file permissions: 100666
+2025-12-12T15:49:38.265Z [DEBUG] [SLOW OPERATION DETECTED] fs.writeFileSync (5.8ms)
+2025-12-12T15:49:38.265Z [DEBUG] Temp file written successfully, size: 51369 bytes
+2025-12-12T15:49:38.266Z [DEBUG] Applied original permissions to temp file
+2025-12-12T15:49:38.266Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude.json.tmp.47212.1765554578259 to C:\Users\Mughal Laptops\.claude.json
+2025-12-12T15:49:38.267Z [DEBUG] File C:\Users\Mughal Laptops\.claude.json written atomically
+2025-12-12T15:49:38.273Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude.json.tmp.47212.1765554578273
+2025-12-12T15:49:38.274Z [DEBUG] Preserving file permissions: 100666
+2025-12-12T15:49:38.277Z [DEBUG] Temp file written successfully, size: 51369 bytes
+2025-12-12T15:49:38.277Z [DEBUG] Applied original permissions to temp file
+2025-12-12T15:49:38.277Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude.json.tmp.47212.1765554578273 to C:\Users\Mughal Laptops\.claude.json
+2025-12-12T15:49:38.278Z [DEBUG] File C:\Users\Mughal Laptops\.claude.json written atomically
+2025-12-12T15:49:41.729Z [DEBUG] Shell snapshot created successfully (351 bytes)
+2025-12-12T15:49:47.514Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude.json.tmp.47212.1765554587514
+2025-12-12T15:49:47.514Z [DEBUG] Preserving file permissions: 100666
+2025-12-12T15:49:47.520Z [DEBUG] [SLOW OPERATION DETECTED] fs.writeFileSync (6.5ms)
+2025-12-12T15:49:47.520Z [DEBUG] Temp file written successfully, size: 51369 bytes
+2025-12-12T15:49:47.521Z [DEBUG] Applied original permissions to temp file
+2025-12-12T15:49:47.521Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude.json.tmp.47212.1765554587514 to C:\Users\Mughal Laptops\.claude.json
+2025-12-12T15:49:47.522Z [DEBUG] File C:\Users\Mughal Laptops\.claude.json written atomically
+2025-12-12T15:49:47.527Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude.json.tmp.47212.1765554587527
+2025-12-12T15:49:47.527Z [DEBUG] Preserving file permissions: 100666
+2025-12-12T15:49:47.531Z [DEBUG] Temp file written successfully, size: 51369 bytes
+2025-12-12T15:49:47.531Z [DEBUG] Applied original permissions to temp file
+2025-12-12T15:49:47.531Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude.json.tmp.47212.1765554587527 to C:\Users\Mughal Laptops\.claude.json
+2025-12-12T15:49:47.532Z [DEBUG] File C:\Users\Mughal Laptops\.claude.json written atomically
+2025-12-12T15:49:51.215Z [ERROR] Error: Error: 1P event logging: 8 events failed to export
+    at Vj1.queueFailedEvents (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:200:90742)
+    at Vj1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:200:89841)
+2025-12-12T15:49:51.216Z [ERROR] Error: Error: {"stack":"Error: Failed to export 8 events\n    at Vj1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:200:89931)","message":"Failed to export 8 events","name":"Error"}
+    at je1.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:1558:35484)
+    at dR1.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:191:33323)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:191:64671
+    at JM3 (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:191:65217)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:20014

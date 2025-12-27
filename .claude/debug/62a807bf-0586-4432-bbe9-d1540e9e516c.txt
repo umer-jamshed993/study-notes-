@@ -1,0 +1,559 @@
+2025-12-12T20:00:50.625Z [DEBUG] Using bash path: "C:\Program Files\Git\bin\bash.exe"
+2025-12-12T20:00:50.697Z [DEBUG] [LSP MANAGER] initializeLspServerManager() called
+2025-12-12T20:00:50.697Z [DEBUG] [LSP MANAGER] Created manager instance, state=pending
+2025-12-12T20:00:50.697Z [DEBUG] [LSP MANAGER] Starting async initialization (generation 1)
+2025-12-12T20:00:50.698Z [DEBUG] [LSP SERVER MANAGER] initialize() called
+2025-12-12T20:00:50.698Z [DEBUG] [LSP SERVER MANAGER] Calling getAllLspServers()
+2025-12-12T20:00:50.765Z [DEBUG] Found 0 plugins (0 enabled, 0 disabled)
+2025-12-12T20:00:50.768Z [DEBUG] Total LSP servers loaded: 0
+2025-12-12T20:00:50.768Z [DEBUG] [LSP SERVER MANAGER] getAllLspServers returned 0 server(s)
+2025-12-12T20:00:50.768Z [DEBUG] LSP manager initialized with 0 servers
+2025-12-12T20:00:50.768Z [DEBUG] LSP server manager initialized successfully
+2025-12-12T20:00:50.768Z [DEBUG] LSP notification handlers registered successfully for all 0 server(s)
+2025-12-12T20:00:50.787Z [DEBUG] Stats cache does not exist, returning empty cache
+2025-12-12T20:00:50.787Z [DEBUG] Stats cache empty, processing all historical data in background
+2025-12-12T20:00:50.796Z [DEBUG] Loading skills from directories: managed=C:\ProgramData\ClaudeCode\.claude\skills, user=C:\Users\Mughal Laptops\.claude\skills, project=[]
+2025-12-12T20:00:50.796Z [DEBUG] >>>>> getPluginSkills CALLED <<<<<
+2025-12-12T20:00:50.884Z [DEBUG] installed_plugins.json doesn't exist, returning empty V2 object
+2025-12-12T20:00:50.885Z [DEBUG] Official marketplace auto-install already attempted, skipping
+2025-12-12T20:00:51.185Z [DEBUG] Creating shell snapshot for bash (C:\Program Files\Git\bin\bash.exe)
+2025-12-12T20:00:51.185Z [DEBUG] Looking for shell config file: C:\Users\Mughal Laptops\.bashrc
+2025-12-12T20:00:51.185Z [DEBUG] Shell config file not found: C:\Users\Mughal Laptops\.bashrc, creating snapshot with Claude Code defaults only
+2025-12-12T20:00:51.185Z [DEBUG] Snapshots directory: C:\Users\Mughal Laptops\.claude\shell-snapshots
+2025-12-12T20:00:51.239Z [DEBUG] Creating snapshot at: C:\Users\Mughal Laptops\.claude\shell-snapshots\snapshot-bash-1765569651185-j3it30.sh
+2025-12-12T20:00:51.239Z [DEBUG] Shell binary exists: true
+2025-12-12T20:00:51.239Z [DEBUG] Execution timeout: 10000ms
+2025-12-12T20:00:51.469Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude\todos\62a807bf-0586-4432-bbe9-d1540e9e516c-agent-62a807bf-0586-4432-bbe9-d1540e9e516c.json.tmp.42956.1765569651469
+2025-12-12T20:00:51.472Z [DEBUG] Temp file written successfully, size: 2 bytes
+2025-12-12T20:00:51.472Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude\todos\62a807bf-0586-4432-bbe9-d1540e9e516c-agent-62a807bf-0586-4432-bbe9-d1540e9e516c.json.tmp.42956.1765569651469 to C:\Users\Mughal Laptops\.claude\todos\62a807bf-0586-4432-bbe9-d1540e9e516c-agent-62a807bf-0586-4432-bbe9-d1540e9e516c.json
+2025-12-12T20:00:51.474Z [DEBUG] File C:\Users\Mughal Laptops\.claude\todos\62a807bf-0586-4432-bbe9-d1540e9e516c-agent-62a807bf-0586-4432-bbe9-d1540e9e516c.json written atomically
+2025-12-12T20:00:51.491Z [DEBUG] getPluginSkills: Processing 0 enabled plugins
+2025-12-12T20:00:51.491Z [DEBUG] Total plugin skills loaded: 0
+2025-12-12T20:00:51.491Z [DEBUG] Total plugin commands loaded: 0
+2025-12-12T20:00:51.491Z [DEBUG] Registered 0 hooks from 0 plugins
+2025-12-12T20:00:52.042Z [DEBUG] Loaded 0 unique skills (managed: 0, user: 0, project: 0, duplicates removed: 0)
+2025-12-12T20:00:52.051Z [DEBUG] getSkills returning: 0 skill dir commands, 0 plugin skills
+2025-12-12T20:00:52.060Z [DEBUG] Total plugin agents loaded: 0
+2025-12-12T20:00:52.071Z [DEBUG] [SLOW OPERATION DETECTED] fs.readFileSync (8.9ms)
+2025-12-12T20:00:52.294Z [DEBUG] Git remote URL: null
+2025-12-12T20:00:52.294Z [DEBUG] No git remote URL found
+2025-12-12T20:00:52.294Z [DEBUG] Not in a GitHub repository, skipping path mapping update
+2025-12-12T20:00:52.295Z [DEBUG] Ripgrep first use test: PASSED (mode=builtin, path=C:\Users\Mughal Laptops\AppData\Roaming\npm\node_modules\@anthropic-ai\claude-code\vendor\ripgrep\x64-win32\rg.exe)
+2025-12-12T20:00:52.312Z [DEBUG] [SLOW OPERATION DETECTED] fs.rmdirSync (7.3ms)
+2025-12-12T20:00:53.582Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude.json.tmp.42956.1765569653582
+2025-12-12T20:00:53.583Z [DEBUG] Preserving file permissions: 100666
+2025-12-12T20:00:53.589Z [DEBUG] [SLOW OPERATION DETECTED] fs.writeFileSync (6.1ms)
+2025-12-12T20:00:53.589Z [DEBUG] Temp file written successfully, size: 53982 bytes
+2025-12-12T20:00:53.589Z [DEBUG] Applied original permissions to temp file
+2025-12-12T20:00:53.589Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude.json.tmp.42956.1765569653582 to C:\Users\Mughal Laptops\.claude.json
+2025-12-12T20:00:53.592Z [DEBUG] File C:\Users\Mughal Laptops\.claude.json written atomically
+2025-12-12T20:00:54.975Z [DEBUG] Initialized versioned plugins system with 0 plugins
+2025-12-12T20:00:54.986Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude.json.tmp.42956.1765569654986
+2025-12-12T20:00:54.986Z [DEBUG] Preserving file permissions: 100666
+2025-12-12T20:00:54.989Z [DEBUG] Temp file written successfully, size: 53982 bytes
+2025-12-12T20:00:54.989Z [DEBUG] Applied original permissions to temp file
+2025-12-12T20:00:54.989Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude.json.tmp.42956.1765569654986 to C:\Users\Mughal Laptops\.claude.json
+2025-12-12T20:00:54.990Z [DEBUG] File C:\Users\Mughal Laptops\.claude.json written atomically
+2025-12-12T20:00:55.255Z [DEBUG] Getting matching hook commands for SessionStart with query: startup
+2025-12-12T20:00:55.255Z [DEBUG] Found 0 hook matchers in settings
+2025-12-12T20:00:55.255Z [DEBUG] Matched 0 unique hooks for query "startup" (0 before deduplication)
+2025-12-12T20:00:55.274Z [DEBUG] Skills and commands included in Skill tool:
+2025-12-12T20:00:55.274Z [DEBUG] Slash commands included in SlashCommand tool:
+2025-12-12T20:00:55.406Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude.json.tmp.42956.1765569655406
+2025-12-12T20:00:55.406Z [DEBUG] Preserving file permissions: 100666
+2025-12-12T20:00:55.412Z [DEBUG] [SLOW OPERATION DETECTED] fs.writeFileSync (6.0ms)
+2025-12-12T20:00:55.412Z [DEBUG] Temp file written successfully, size: 53909 bytes
+2025-12-12T20:00:55.413Z [DEBUG] Applied original permissions to temp file
+2025-12-12T20:00:55.413Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude.json.tmp.42956.1765569655406 to C:\Users\Mughal Laptops\.claude.json
+2025-12-12T20:00:55.414Z [DEBUG] File C:\Users\Mughal Laptops\.claude.json written atomically
+2025-12-12T20:00:55.426Z [DEBUG] performStartupChecks called
+2025-12-12T20:00:55.427Z [DEBUG] Starting background plugin installations
+2025-12-12T20:00:55.428Z [DEBUG] performBackgroundPluginInstallations called
+2025-12-12T20:00:55.671Z [DEBUG] AutoUpdaterWrapper: Installation type: npm-global
+2025-12-12T20:00:55.683Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude.json.tmp.42956.1765569655683
+2025-12-12T20:00:55.683Z [DEBUG] Preserving file permissions: 100666
+2025-12-12T20:00:55.687Z [DEBUG] Temp file written successfully, size: 53982 bytes
+2025-12-12T20:00:55.687Z [DEBUG] Applied original permissions to temp file
+2025-12-12T20:00:55.687Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude.json.tmp.42956.1765569655683 to C:\Users\Mughal Laptops\.claude.json
+2025-12-12T20:00:55.696Z [DEBUG] [SLOW OPERATION DETECTED] fs.renameSync (8.4ms)
+2025-12-12T20:00:55.696Z [DEBUG] File C:\Users\Mughal Laptops\.claude.json written atomically
+2025-12-12T20:00:56.726Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults (1022.7ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=35972\").Pare
+2025-12-12T20:00:56.726Z [DEBUG] Setting installation status: 0 marketplaces, 0 installable plugins, 0 uninstallable plugins
+2025-12-12T20:00:56.727Z [DEBUG] Loaded plugins - Enabled: 0, Disabled: 0, Commands: 0, Agents: 0, Errors: 0
+2025-12-12T20:00:56.766Z [DEBUG] Getting matching hook commands for SubagentStart with query: Explore
+2025-12-12T20:00:56.766Z [DEBUG] Found 0 hook matchers in settings
+2025-12-12T20:00:56.766Z [DEBUG] Matched 0 unique hooks for query "Explore" (0 before deduplication)
+2025-12-12T20:01:01.128Z [DEBUG] Getting matching hook commands for SubagentStart with query: Plan
+2025-12-12T20:01:01.128Z [DEBUG] Found 0 hook matchers in settings
+2025-12-12T20:01:01.128Z [DEBUG] Matched 0 unique hooks for query "Plan" (0 before deduplication)
+2025-12-12T20:01:02.257Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults (1031.8ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=35972\").Pare
+2025-12-12T20:01:05.087Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults (1014.6ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=35972\").Pare
+2025-12-12T20:01:05.137Z [DEBUG] Summarizing all 67 messages (~5525 tokens)
+2025-12-12T20:01:05.195Z [DEBUG] Shell snapshot creation failed: Command failed: C:\Program Files\Git\bin\bash.exe -c -l SNAPSHOT_FILE='C:\Users\Mughal Laptops\.claude\shell-snapshots\snapshot-bash-1765569651185-j3it30.sh'
+      # No user config file to source
+
+      # First, create/clear the snapshot file
+      echo "# Snapshot file" >| "$SNAPSHOT_FILE"
+
+      # When this file is sourced, we first unalias to avoid conflicts
+      # This is necessary because aliases get "frozen" inside function definitions at definition time,
+      # which can cause unexpected behavior when functions use commands that conflict with aliases
+      echo "# Unset all aliases to avoid conflicts with functions" >> "$SNAPSHOT_FILE"
+      echo "unalias -a 2>/dev/null || true" >> "$SNAPSHOT_FILE"
+
+      echo "shopt -s expand_aliases" >> "$SNAPSHOT_FILE"
+
+      
+      # Check for rg availability
+      echo "# Check for rg availability" >> "$SNAPSHOT_FILE"
+      echo "if ! command -v rg >/dev/null 2>&1; then" >> "$SNAPSHOT_FILE"
+      echo '  alias rg='"''\''C:\Users\Mughal Laptops\AppData\Roaming\npm\node_modules\@anthropic-ai\claude-code\vendor\ripgrep\x64-win32\rg.exe'\'''" >> "$SNAPSHOT_FILE"
+      echo "fi" >> "$SNAPSHOT_FILE"
+  
+
+      # Add PATH to the file
+      echo "export PATH=\$PATH" >> "$SNAPSHOT_FILE"
+  
+
+      # Exit silently on success, only report errors
+      if [ ! -f "$SNAPSHOT_FILE" ]; then
+        echo "Error: Snapshot file was not created at $SNAPSHOT_FILE" >&2
+        exit 1
+      fi
+2025-12-12T20:01:05.195Z [DEBUG] Error details:
+2025-12-12T20:01:05.195Z [DEBUG] - Error code: null
+2025-12-12T20:01:05.195Z [DEBUG] - Error signal: SIGTERM
+2025-12-12T20:01:05.195Z [DEBUG] - Error killed: true
+2025-12-12T20:01:05.195Z [DEBUG] - Shell path: C:\Program Files\Git\bin\bash.exe
+2025-12-12T20:01:05.195Z [DEBUG] - Config file: C:\Users\Mughal Laptops\.bashrc
+2025-12-12T20:01:05.195Z [DEBUG] - Config file exists: false
+2025-12-12T20:01:05.195Z [DEBUG] - Working directory: C:\Users\Mughal Laptops\.claude-code-router\Markdown-formatting
+2025-12-12T20:01:05.195Z [DEBUG] - Claude home: C:\Users\Mughal Laptops\.claude
+2025-12-12T20:01:05.195Z [DEBUG] Full snapshot script:
+SNAPSHOT_FILE='C:\Users\Mughal Laptops\.claude\shell-snapshots\snapshot-bash-1765569651185-j3it30.sh'
+      # No user config file to source
+
+      # First, create/clear the snapshot file
+      echo "# Snapshot file" >| "$SNAPSHOT_FILE"
+
+      # When this file is sourced, we first unalias to avoid conflicts
+      # This is necessary because aliases get "frozen" inside function definitions at definition time,
+      # which can cause unexpected behavior when functions use commands that conflict with aliases
+      echo "# Unset all aliases to avoid conflicts with functions" >> "$SNAPSHOT_FILE"
+      echo "unalias -a 2>/dev/null || true" >> "$SNAPSHOT_FILE"
+
+      echo "shopt -s expand_aliases" >> "$SNAPSHOT_FILE"
+
+      
+      # Check for rg availability
+      echo "# Check for rg availability" >> "$SNAPSHOT_FILE"
+      echo "if ! command -v rg >/dev/null 2>&1; then" >> "$SNAPSHOT_FILE"
+      echo '  alias rg='"''\''C:\Users\Mughal Laptops\AppData\Roaming\npm\node_modules\@anthropic-ai\claude-code\vendor\ripgrep\x64-win32\rg.exe'\'''" >> "$SNAPSHOT_FILE"
+      echo "fi" >> "$SNAPSHOT_FILE"
+  
+
+      # Add PATH to the file
+      echo "export PATH=\$PATH" >> "$SNAPSHOT_FILE"
+  
+
+      # Exit silently on success, only report errors
+      if [ ! -f "$SNAPSHOT_FILE" ]; then
+        echo "Error: Snapshot file was not created at $SNAPSHOT_FILE" >&2
+        exit 1
+      fi
+2025-12-12T20:01:05.195Z [DEBUG] No stdout output captured
+2025-12-12T20:01:05.195Z [DEBUG] No stderr output captured
+2025-12-12T20:01:05.216Z [ERROR] Error: Error: Failed to create shell snapshot: Command failed: C:\Program Files\Git\bin\bash.exe -c -l SNAPSHOT_FILE='C:\Users\Mughal Laptops\.claude\shell-snapshots\snapshot-bash-1765569651185-j3it30.sh'
+      # No user config file to source
+
+      # First, create/clear the snapshot file
+      echo "# Snapshot file" >| "$SNAPSHOT_FILE"
+
+      # When this file is sourced, we first unalias to avoid conflicts
+      # This is necessary because aliases get "frozen" inside function definitions at definition time,
+      # which can cause unexpected behavior when functions use commands that conflict with aliases
+      echo "# Unset all aliases to avoid conflicts with functions" >> "$SNAPSHOT_FILE"
+      echo "unalias -a 2>/dev/null || true" >> "$SNAPSHOT_FILE"
+
+      echo "shopt -s expand_aliases" >> "$SNAPSHOT_FILE"
+
+      
+      # Check for rg availability
+      echo "# Check for rg availability" >> "$SNAPSHOT_FILE"
+      echo "if ! command -v rg >/dev/null 2>&1; then" >> "$SNAPSHOT_FILE"
+      echo '  alias rg='"''\''C:\Users\Mughal Laptops\AppData\Roaming\npm\node_modules\@anthropic-ai\claude-code\vendor\ripgrep\x64-win32\rg.exe'\'''" >> "$SNAPSHOT_FILE"
+      echo "fi" >> "$SNAPSHOT_FILE"
+  
+
+      # Add PATH to the file
+      echo "export PATH=\$PATH" >> "$SNAPSHOT_FILE"
+  
+
+      # Exit silently on success, only report errors
+      if [ ! -f "$SNAPSHOT_FILE" ]; then
+        echo "Error: Snapshot file was not created at $SNAPSHOT_FILE" >&2
+        exit 1
+      fi
+    
+
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:2418:132
+    at ChildProcess.exithandler (node:child_process:424:5)
+    at ChildProcess.emit (node:events:508:28)
+    at ChildProcess.emit (node:domain:489:12)
+    at maybeClose (node:internal/child_process:1101:16)
+    at Socket.<anonymous> (node:internal/child_process:457:11)
+    at Socket.emit (node:events:508:28)
+    at Socket.emit (node:domain:489:12)
+    at Pipe.<anonymous> (node:net:346:12)
+2025-12-12T20:01:05.237Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude.json.tmp.42956.1765569665237
+2025-12-12T20:01:05.237Z [DEBUG] Preserving file permissions: 100666
+2025-12-12T20:01:05.243Z [DEBUG] [SLOW OPERATION DETECTED] fs.writeFileSync (6.5ms)
+2025-12-12T20:01:05.243Z [DEBUG] Temp file written successfully, size: 53982 bytes
+2025-12-12T20:01:05.244Z [DEBUG] Applied original permissions to temp file
+2025-12-12T20:01:05.244Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude.json.tmp.42956.1765569665237 to C:\Users\Mughal Laptops\.claude.json
+2025-12-12T20:01:05.247Z [DEBUG] File C:\Users\Mughal Laptops\.claude.json written atomically
+2025-12-12T20:01:05.257Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude.json.tmp.42956.1765569665257
+2025-12-12T20:01:05.257Z [DEBUG] Preserving file permissions: 100666
+2025-12-12T20:01:05.260Z [DEBUG] Temp file written successfully, size: 53982 bytes
+2025-12-12T20:01:05.260Z [DEBUG] Applied original permissions to temp file
+2025-12-12T20:01:05.260Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude.json.tmp.42956.1765569665257 to C:\Users\Mughal Laptops\.claude.json
+2025-12-12T20:01:05.262Z [DEBUG] File C:\Users\Mughal Laptops\.claude.json written atomically
+2025-12-12T20:01:07.600Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults (1025.6ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=35972\").Pare
+2025-12-12T20:01:07.605Z [DEBUG] Stream started - received first chunk
+2025-12-12T20:01:07.627Z [DEBUG] Stream started - received first chunk
+2025-12-12T20:01:07.639Z [DEBUG] Summarizing all 8 messages (~161 tokens)
+2025-12-12T20:01:08.598Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2025-12-12T20:01:08.598Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2025-12-12T20:01:08.598Z [DEBUG] Hooks: Found 0 total hooks in registry
+2025-12-12T20:01:08.598Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2025-12-12T20:01:10.379Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults (1767.9ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=35972\").Pare
+2025-12-12T20:01:10.440Z [DEBUG] Stream started - received first chunk
+2025-12-12T20:01:11.155Z [DEBUG] [TeammateMailbox] getTeammateMailboxAttachments called: envAgentName=undefined, isTeamLead=false, resolved agentName=undefined, teamName=undefined
+2025-12-12T20:01:11.155Z [DEBUG] [TeammateMailbox] Not checking inbox - not a teammate or team lead
+2025-12-12T20:01:11.161Z [DEBUG] Stream started - received first chunk
+2025-12-12T20:01:11.174Z [DEBUG] Getting matching hook commands for SubagentStop with query: undefined
+2025-12-12T20:01:11.174Z [DEBUG] Found 0 hook matchers in settings
+2025-12-12T20:01:11.174Z [DEBUG] Matched 0 unique hooks for query "no match query" (0 before deduplication)
+2025-12-12T20:01:12.553Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults (1017.7ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=35972\").Pare
+2025-12-12T20:01:12.577Z [DEBUG] Getting matching hook commands for UserPromptSubmit with query: undefined
+2025-12-12T20:01:12.577Z [DEBUG] Found 0 hook matchers in settings
+2025-12-12T20:01:12.577Z [DEBUG] Matched 0 unique hooks for query "no match query" (0 before deduplication)
+2025-12-12T20:01:12.581Z [DEBUG] FileHistory: Added snapshot for 9867cded-a35a-484a-ad77-e4bf193aa197, tracking 0 files
+2025-12-12T20:01:14.199Z [DEBUG] Total plugin output styles loaded: 0
+2025-12-12T20:01:15.238Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults (1022.4ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=35972\").Pare
+2025-12-12T20:01:17.091Z [DEBUG] Stream started - received first chunk
+2025-12-12T20:01:18.158Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults (1055.3ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=35972\").Pare
+2025-12-12T20:01:18.240Z [DEBUG] Getting matching hook commands for SubagentStop with query: undefined
+2025-12-12T20:01:18.240Z [DEBUG] Found 0 hook matchers in settings
+2025-12-12T20:01:18.240Z [DEBUG] Matched 0 unique hooks for query "no match query" (0 before deduplication)
+2025-12-12T20:01:18.280Z [DEBUG] [SLOW OPERATION DETECTED] fs.appendFileSync (22.8ms)
+2025-12-12T20:01:20.213Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults (1043.8ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=35972\").Pare
+2025-12-12T20:01:20.831Z [DEBUG] Stream started - received first chunk
+2025-12-12T20:01:22.579Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults (1353.5ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=35972\").Pare
+2025-12-12T20:01:24.627Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults (1043.5ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=35972\").Pare
+2025-12-12T20:01:25.494Z [DEBUG] Getting matching hook commands for Stop with query: undefined
+2025-12-12T20:01:25.494Z [DEBUG] Found 0 hook matchers in settings
+2025-12-12T20:01:25.494Z [DEBUG] Matched 0 unique hooks for query "no match query" (0 before deduplication)
+2025-12-12T20:01:26.680Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults (1029.4ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=35972\").Pare
+2025-12-12T20:01:26.707Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude.json.tmp.42956.1765569686707
+2025-12-12T20:01:26.707Z [DEBUG] Preserving file permissions: 100666
+2025-12-12T20:01:26.713Z [DEBUG] [SLOW OPERATION DETECTED] fs.writeFileSync (5.9ms)
+2025-12-12T20:01:26.713Z [DEBUG] Temp file written successfully, size: 53982 bytes
+2025-12-12T20:01:26.713Z [DEBUG] Applied original permissions to temp file
+2025-12-12T20:01:26.713Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude.json.tmp.42956.1765569686707 to C:\Users\Mughal Laptops\.claude.json
+2025-12-12T20:01:26.715Z [DEBUG] File C:\Users\Mughal Laptops\.claude.json written atomically
+2025-12-12T20:01:28.752Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults (1047.2ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=35972\").Pare
+2025-12-12T20:01:30.804Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults (1024.1ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=35972\").Pare
+2025-12-12T20:01:32.893Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults (1051.0ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=35972\").Pare
+2025-12-12T20:01:34.965Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults (1043.0ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=35972\").Pare
+2025-12-12T20:01:37.236Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults (1259.8ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=35972\").Pare
+2025-12-12T20:01:39.270Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults (1017.0ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=35972\").Pare
+2025-12-12T20:01:39.290Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2025-12-12T20:01:39.290Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2025-12-12T20:01:39.290Z [DEBUG] Hooks: Found 0 total hooks in registry
+2025-12-12T20:01:39.290Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2025-12-12T20:01:40.959Z [DEBUG] [TeammateMailbox] getTeammateMailboxAttachments called: envAgentName=undefined, isTeamLead=false, resolved agentName=undefined, teamName=undefined
+2025-12-12T20:01:40.959Z [DEBUG] [TeammateMailbox] Not checking inbox - not a teammate or team lead
+2025-12-12T20:01:41.991Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults (1015.1ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=35972\").Pare
+2025-12-12T20:01:42.005Z [DEBUG] Getting matching hook commands for UserPromptSubmit with query: undefined
+2025-12-12T20:01:42.005Z [DEBUG] Found 0 hook matchers in settings
+2025-12-12T20:01:42.005Z [DEBUG] Matched 0 unique hooks for query "no match query" (0 before deduplication)
+2025-12-12T20:01:42.006Z [DEBUG] FileHistory: Making snapshot for message c9ed4dad-174f-4854-b568-1a7b56ee1f03
+2025-12-12T20:01:42.007Z [DEBUG] FileHistory: Added snapshot for c9ed4dad-174f-4854-b568-1a7b56ee1f03, tracking 0 files
+2025-12-12T20:01:46.608Z [DEBUG] [SLOW OPERATION DETECTED] execSyncWithDefaults (1032.2ms): powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \"ProcessId=35972\").Pare
+2025-12-12T20:01:50.697Z [ERROR] AxiosError: AxiosError: timeout of 5000ms exceeded
+    at Vz.<anonymous> (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:57:10436)
+    at Vz.emit (node:events:508:28)
+    at Vz.emit (node:domain:489:12)
+    at Timeout.<anonymous> (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:56:5600)
+    at listOnTimeout (node:internal/timers:605:17)
+    at process.processTimers (node:internal/timers:541:7)
+    at qKA.request (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:59:2130)
+    at runNextTicks (node:internal/process/task_queues:64:5)
+    at process.processTimers (node:internal/timers:538:9)
+    at async xJ0 (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:4593:4053)
+2025-12-12T20:01:56.617Z [ERROR] Error: Error: 1P event logging: 9 events failed to export
+    at Vj1.queueFailedEvents (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:200:90742)
+    at Vj1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:200:89841)
+2025-12-12T20:01:56.618Z [ERROR] Error: Error: {"stack":"Error: Failed to export 9 events\n    at Vj1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:200:89931)","message":"Failed to export 9 events","name":"Error"}
+    at je1.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:1558:35484)
+    at dR1.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:191:33323)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:191:64671
+    at JM3 (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:191:65217)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:20014
+2025-12-12T20:02:00.840Z [ERROR] Error streaming, falling back to non-streaming mode: Request timed out.
+2025-12-12T20:02:01.137Z [DEBUG] Stream started - received first chunk
+2025-12-12T20:02:05.684Z [ERROR] Error: Error: 1P event logging: 5 events failed to export
+    at Vj1.queueFailedEvents (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:200:90742)
+    at Vj1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:200:89841)
+    at runNextTicks (node:internal/process/task_queues:64:5)
+    at listOnTimeout (node:internal/timers:567:9)
+    at process.processTimers (node:internal/timers:541:7)
+2025-12-12T20:02:05.685Z [ERROR] Error: Error: {"stack":"Error: Failed to export 5 events\n    at Vj1.doExport (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:200:89931)\n    at runNextTicks (node:internal/process/task_queues:64:5)\n    at listOnTimeout (node:internal/timers:567:9)\n    at process.processTimers (node:internal/timers:541:7)","message":"Failed to export 5 events","name":"Error"}
+    at je1.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:1558:35484)
+    at dR1.error (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:191:33323)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:191:64671
+    at JM3 (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:191:65217)
+    at file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:192:20014
+    at runNextTicks (node:internal/process/task_queues:64:5)
+    at listOnTimeout (node:internal/timers:567:9)
+    at process.processTimers (node:internal/timers:541:7)
+2025-12-12T20:02:25.011Z [DEBUG] Getting matching hook commands for Stop with query: undefined
+2025-12-12T20:02:25.011Z [DEBUG] Found 0 hook matchers in settings
+2025-12-12T20:02:25.011Z [DEBUG] Matched 0 unique hooks for query "no match query" (0 before deduplication)
+2025-12-12T20:02:36.388Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2025-12-12T20:02:36.388Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2025-12-12T20:02:36.388Z [DEBUG] Hooks: Found 0 total hooks in registry
+2025-12-12T20:02:36.388Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2025-12-12T20:02:36.674Z [DEBUG] [TeammateMailbox] getTeammateMailboxAttachments called: envAgentName=undefined, isTeamLead=false, resolved agentName=undefined, teamName=undefined
+2025-12-12T20:02:36.674Z [DEBUG] [TeammateMailbox] Not checking inbox - not a teammate or team lead
+2025-12-12T20:02:36.714Z [DEBUG] Getting matching hook commands for UserPromptSubmit with query: undefined
+2025-12-12T20:02:36.714Z [DEBUG] Found 0 hook matchers in settings
+2025-12-12T20:02:36.714Z [DEBUG] Matched 0 unique hooks for query "no match query" (0 before deduplication)
+2025-12-12T20:02:36.714Z [DEBUG] FileHistory: Making snapshot for message f9d1f30e-59be-474e-aa2c-b40af69c6ae9
+2025-12-12T20:02:36.715Z [DEBUG] FileHistory: Added snapshot for f9d1f30e-59be-474e-aa2c-b40af69c6ae9, tracking 0 files
+2025-12-12T20:02:41.172Z [DEBUG] Stream started - received first chunk
+2025-12-12T20:02:44.169Z [DEBUG] Stream started - received first chunk
+2025-12-12T20:02:46.019Z [DEBUG] Getting matching hook commands for Stop with query: undefined
+2025-12-12T20:02:46.019Z [DEBUG] Found 0 hook matchers in settings
+2025-12-12T20:02:46.019Z [DEBUG] Matched 0 unique hooks for query "no match query" (0 before deduplication)
+2025-12-12T20:02:57.870Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2025-12-12T20:02:57.871Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2025-12-12T20:02:57.871Z [DEBUG] Hooks: Found 0 total hooks in registry
+2025-12-12T20:02:57.871Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2025-12-12T20:02:58.142Z [DEBUG] [TeammateMailbox] getTeammateMailboxAttachments called: envAgentName=undefined, isTeamLead=false, resolved agentName=undefined, teamName=undefined
+2025-12-12T20:02:58.142Z [DEBUG] [TeammateMailbox] Not checking inbox - not a teammate or team lead
+2025-12-12T20:02:58.159Z [DEBUG] Getting matching hook commands for UserPromptSubmit with query: undefined
+2025-12-12T20:02:58.159Z [DEBUG] Found 0 hook matchers in settings
+2025-12-12T20:02:58.159Z [DEBUG] Matched 0 unique hooks for query "no match query" (0 before deduplication)
+2025-12-12T20:02:58.161Z [DEBUG] FileHistory: Making snapshot for message 83e7beec-cff8-44f7-b260-8521e7e600fe
+2025-12-12T20:02:58.162Z [DEBUG] FileHistory: Added snapshot for 83e7beec-cff8-44f7-b260-8521e7e600fe, tracking 0 files
+2025-12-12T20:03:02.925Z [DEBUG] Stream started - received first chunk
+2025-12-12T20:03:03.806Z [DEBUG] Stream started - received first chunk
+2025-12-12T20:03:06.339Z [DEBUG] Getting matching hook commands for Stop with query: undefined
+2025-12-12T20:03:06.339Z [DEBUG] Found 0 hook matchers in settings
+2025-12-12T20:03:06.339Z [DEBUG] Matched 0 unique hooks for query "no match query" (0 before deduplication)
+2025-12-12T20:03:18.999Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2025-12-12T20:03:18.999Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2025-12-12T20:03:18.999Z [DEBUG] Hooks: Found 0 total hooks in registry
+2025-12-12T20:03:18.999Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2025-12-12T20:03:19.280Z [DEBUG] [TeammateMailbox] getTeammateMailboxAttachments called: envAgentName=undefined, isTeamLead=false, resolved agentName=undefined, teamName=undefined
+2025-12-12T20:03:19.280Z [DEBUG] [TeammateMailbox] Not checking inbox - not a teammate or team lead
+2025-12-12T20:03:19.302Z [DEBUG] Getting matching hook commands for UserPromptSubmit with query: undefined
+2025-12-12T20:03:19.302Z [DEBUG] Found 0 hook matchers in settings
+2025-12-12T20:03:19.302Z [DEBUG] Matched 0 unique hooks for query "no match query" (0 before deduplication)
+2025-12-12T20:03:19.303Z [DEBUG] FileHistory: Making snapshot for message d2bfbed2-ec78-420a-8eb5-c70517ed7d9d
+2025-12-12T20:03:19.304Z [DEBUG] FileHistory: Added snapshot for d2bfbed2-ec78-420a-8eb5-c70517ed7d9d, tracking 0 files
+2025-12-12T20:03:23.048Z [ERROR] AxiosError: AxiosError: timeout of 5000ms exceeded
+    at Vz.<anonymous> (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:57:10436)
+    at Vz.emit (node:events:508:28)
+    at Vz.emit (node:domain:489:12)
+    at Timeout.<anonymous> (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:56:5600)
+    at listOnTimeout (node:internal/timers:605:17)
+    at process.processTimers (node:internal/timers:541:7)
+    at qKA.request (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:59:2130)
+    at runNextTicks (node:internal/process/task_queues:64:5)
+    at process.processTimers (node:internal/timers:538:9)
+    at async xJ0 (file:///C:/Users/Mughal%20Laptops/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:4593:4053)
+2025-12-12T20:03:27.368Z [DEBUG] Stream started - received first chunk
+2025-12-12T20:03:29.437Z [DEBUG] Stream started - received first chunk
+2025-12-12T20:03:31.792Z [DEBUG] Getting matching hook commands for Stop with query: undefined
+2025-12-12T20:03:31.792Z [DEBUG] Found 0 hook matchers in settings
+2025-12-12T20:03:31.792Z [DEBUG] Matched 0 unique hooks for query "no match query" (0 before deduplication)
+2025-12-12T20:03:46.760Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2025-12-12T20:03:46.760Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2025-12-12T20:03:46.760Z [DEBUG] Hooks: Found 0 total hooks in registry
+2025-12-12T20:03:46.760Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2025-12-12T20:03:47.056Z [DEBUG] [TeammateMailbox] getTeammateMailboxAttachments called: envAgentName=undefined, isTeamLead=false, resolved agentName=undefined, teamName=undefined
+2025-12-12T20:03:47.056Z [DEBUG] [TeammateMailbox] Not checking inbox - not a teammate or team lead
+2025-12-12T20:03:47.096Z [DEBUG] Getting matching hook commands for UserPromptSubmit with query: undefined
+2025-12-12T20:03:47.096Z [DEBUG] Found 0 hook matchers in settings
+2025-12-12T20:03:47.096Z [DEBUG] Matched 0 unique hooks for query "no match query" (0 before deduplication)
+2025-12-12T20:03:47.099Z [DEBUG] FileHistory: Making snapshot for message 8de529d7-3e00-4326-b773-504f99170262
+2025-12-12T20:03:47.099Z [DEBUG] FileHistory: Added snapshot for 8de529d7-3e00-4326-b773-504f99170262, tracking 0 files
+2025-12-12T20:03:48.970Z [DEBUG] Stream started - received first chunk
+2025-12-12T20:03:51.606Z [DEBUG] Stream started - received first chunk
+2025-12-12T20:03:53.859Z [DEBUG] Getting matching hook commands for Stop with query: undefined
+2025-12-12T20:03:53.859Z [DEBUG] Found 0 hook matchers in settings
+2025-12-12T20:03:53.859Z [DEBUG] Matched 0 unique hooks for query "no match query" (0 before deduplication)
+2025-12-12T20:04:16.499Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2025-12-12T20:04:16.499Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2025-12-12T20:04:16.499Z [DEBUG] Hooks: Found 0 total hooks in registry
+2025-12-12T20:04:16.499Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2025-12-12T20:04:16.774Z [DEBUG] [TeammateMailbox] getTeammateMailboxAttachments called: envAgentName=undefined, isTeamLead=false, resolved agentName=undefined, teamName=undefined
+2025-12-12T20:04:16.775Z [DEBUG] [TeammateMailbox] Not checking inbox - not a teammate or team lead
+2025-12-12T20:04:16.796Z [DEBUG] Getting matching hook commands for UserPromptSubmit with query: undefined
+2025-12-12T20:04:16.796Z [DEBUG] Found 0 hook matchers in settings
+2025-12-12T20:04:16.796Z [DEBUG] Matched 0 unique hooks for query "no match query" (0 before deduplication)
+2025-12-12T20:04:16.797Z [DEBUG] FileHistory: Making snapshot for message bdee5b04-2313-47d8-a152-8d090ad24ca7
+2025-12-12T20:04:16.798Z [DEBUG] FileHistory: Added snapshot for bdee5b04-2313-47d8-a152-8d090ad24ca7, tracking 0 files
+2025-12-12T20:04:20.806Z [DEBUG] Stream started - received first chunk
+2025-12-12T20:04:24.575Z [DEBUG] Stream started - received first chunk
+2025-12-12T20:04:26.291Z [DEBUG] Getting matching hook commands for Stop with query: undefined
+2025-12-12T20:04:26.291Z [DEBUG] Found 0 hook matchers in settings
+2025-12-12T20:04:26.291Z [DEBUG] Matched 0 unique hooks for query "no match query" (0 before deduplication)
+2025-12-12T20:04:38.384Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2025-12-12T20:04:38.384Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2025-12-12T20:04:38.384Z [DEBUG] Hooks: Found 0 total hooks in registry
+2025-12-12T20:04:38.384Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2025-12-12T20:04:38.762Z [DEBUG] [TeammateMailbox] getTeammateMailboxAttachments called: envAgentName=undefined, isTeamLead=false, resolved agentName=undefined, teamName=undefined
+2025-12-12T20:04:38.762Z [DEBUG] [TeammateMailbox] Not checking inbox - not a teammate or team lead
+2025-12-12T20:04:38.791Z [DEBUG] Getting matching hook commands for UserPromptSubmit with query: undefined
+2025-12-12T20:04:38.791Z [DEBUG] Found 0 hook matchers in settings
+2025-12-12T20:04:38.791Z [DEBUG] Matched 0 unique hooks for query "no match query" (0 before deduplication)
+2025-12-12T20:04:38.792Z [DEBUG] FileHistory: Making snapshot for message 3079fb2a-59d0-4e62-84f9-0f795285519d
+2025-12-12T20:04:38.793Z [DEBUG] FileHistory: Added snapshot for 3079fb2a-59d0-4e62-84f9-0f795285519d, tracking 0 files
+2025-12-12T20:04:39.025Z [DEBUG] [SLOW OPERATION DETECTED] fs.appendFileSync (44.7ms)
+2025-12-12T20:04:40.682Z [DEBUG] Stream started - received first chunk
+2025-12-12T20:04:43.665Z [DEBUG] Stream started - received first chunk
+2025-12-12T20:04:46.526Z [DEBUG] Getting matching hook commands for Stop with query: undefined
+2025-12-12T20:04:46.526Z [DEBUG] Found 0 hook matchers in settings
+2025-12-12T20:04:46.526Z [DEBUG] Matched 0 unique hooks for query "no match query" (0 before deduplication)
+2025-12-12T20:05:01.310Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2025-12-12T20:05:01.310Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2025-12-12T20:05:01.310Z [DEBUG] Hooks: Found 0 total hooks in registry
+2025-12-12T20:05:01.310Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2025-12-12T20:05:01.591Z [DEBUG] [TeammateMailbox] getTeammateMailboxAttachments called: envAgentName=undefined, isTeamLead=false, resolved agentName=undefined, teamName=undefined
+2025-12-12T20:05:01.591Z [DEBUG] [TeammateMailbox] Not checking inbox - not a teammate or team lead
+2025-12-12T20:05:01.609Z [DEBUG] Getting matching hook commands for UserPromptSubmit with query: undefined
+2025-12-12T20:05:01.609Z [DEBUG] Found 0 hook matchers in settings
+2025-12-12T20:05:01.609Z [DEBUG] Matched 0 unique hooks for query "no match query" (0 before deduplication)
+2025-12-12T20:05:01.610Z [DEBUG] FileHistory: Making snapshot for message 63f2e000-2400-4af1-a6b9-4c280e5a5808
+2025-12-12T20:05:01.611Z [DEBUG] FileHistory: Added snapshot for 63f2e000-2400-4af1-a6b9-4c280e5a5808, tracking 0 files
+2025-12-12T20:05:01.825Z [DEBUG] [SLOW OPERATION DETECTED] fs.appendFileSync (7.3ms)
+2025-12-12T20:05:03.474Z [DEBUG] Stream started - received first chunk
+2025-12-12T20:05:05.516Z [DEBUG] Stream started - received first chunk
+2025-12-12T20:05:08.141Z [DEBUG] Getting matching hook commands for Stop with query: undefined
+2025-12-12T20:05:08.141Z [DEBUG] Found 0 hook matchers in settings
+2025-12-12T20:05:08.141Z [DEBUG] Matched 0 unique hooks for query "no match query" (0 before deduplication)
+2025-12-12T20:05:20.723Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2025-12-12T20:05:20.723Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2025-12-12T20:05:20.723Z [DEBUG] Hooks: Found 0 total hooks in registry
+2025-12-12T20:05:20.723Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2025-12-12T20:05:21.003Z [DEBUG] [TeammateMailbox] getTeammateMailboxAttachments called: envAgentName=undefined, isTeamLead=false, resolved agentName=undefined, teamName=undefined
+2025-12-12T20:05:21.003Z [DEBUG] [TeammateMailbox] Not checking inbox - not a teammate or team lead
+2025-12-12T20:05:21.025Z [DEBUG] Getting matching hook commands for UserPromptSubmit with query: undefined
+2025-12-12T20:05:21.025Z [DEBUG] Found 0 hook matchers in settings
+2025-12-12T20:05:21.025Z [DEBUG] Matched 0 unique hooks for query "no match query" (0 before deduplication)
+2025-12-12T20:05:21.027Z [DEBUG] FileHistory: Making snapshot for message 47517579-6a49-4fb4-9d12-d05a38eb3e92
+2025-12-12T20:05:21.028Z [DEBUG] FileHistory: Added snapshot for 47517579-6a49-4fb4-9d12-d05a38eb3e92, tracking 0 files
+2025-12-12T20:05:22.968Z [DEBUG] Stream started - received first chunk
+2025-12-12T20:05:25.298Z [DEBUG] Stream started - received first chunk
+2025-12-12T20:05:26.670Z [DEBUG] Getting matching hook commands for Stop with query: undefined
+2025-12-12T20:05:26.670Z [DEBUG] Found 0 hook matchers in settings
+2025-12-12T20:05:26.670Z [DEBUG] Matched 0 unique hooks for query "no match query" (0 before deduplication)
+2025-12-12T20:05:35.188Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2025-12-12T20:05:35.188Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2025-12-12T20:05:35.188Z [DEBUG] Hooks: Found 0 total hooks in registry
+2025-12-12T20:05:35.188Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2025-12-12T20:05:35.471Z [DEBUG] [TeammateMailbox] getTeammateMailboxAttachments called: envAgentName=undefined, isTeamLead=false, resolved agentName=undefined, teamName=undefined
+2025-12-12T20:05:35.471Z [DEBUG] [TeammateMailbox] Not checking inbox - not a teammate or team lead
+2025-12-12T20:05:35.493Z [DEBUG] Getting matching hook commands for UserPromptSubmit with query: undefined
+2025-12-12T20:05:35.493Z [DEBUG] Found 0 hook matchers in settings
+2025-12-12T20:05:35.493Z [DEBUG] Matched 0 unique hooks for query "no match query" (0 before deduplication)
+2025-12-12T20:05:35.494Z [DEBUG] FileHistory: Making snapshot for message 1cc0370e-995c-448a-86a1-a217a5f7f0c7
+2025-12-12T20:05:35.495Z [DEBUG] FileHistory: Added snapshot for 1cc0370e-995c-448a-86a1-a217a5f7f0c7, tracking 0 files
+2025-12-12T20:05:37.712Z [DEBUG] Stream started - received first chunk
+2025-12-12T20:05:39.408Z [DEBUG] Stream started - received first chunk
+2025-12-12T20:05:41.352Z [DEBUG] Getting matching hook commands for Stop with query: undefined
+2025-12-12T20:05:41.352Z [DEBUG] Found 0 hook matchers in settings
+2025-12-12T20:05:41.352Z [DEBUG] Matched 0 unique hooks for query "no match query" (0 before deduplication)
+2025-12-12T20:05:56.080Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2025-12-12T20:05:56.080Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2025-12-12T20:05:56.080Z [DEBUG] Hooks: Found 0 total hooks in registry
+2025-12-12T20:05:56.080Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2025-12-12T20:05:56.361Z [DEBUG] [TeammateMailbox] getTeammateMailboxAttachments called: envAgentName=undefined, isTeamLead=false, resolved agentName=undefined, teamName=undefined
+2025-12-12T20:05:56.361Z [DEBUG] [TeammateMailbox] Not checking inbox - not a teammate or team lead
+2025-12-12T20:05:56.383Z [DEBUG] Getting matching hook commands for UserPromptSubmit with query: undefined
+2025-12-12T20:05:56.383Z [DEBUG] Found 0 hook matchers in settings
+2025-12-12T20:05:56.383Z [DEBUG] Matched 0 unique hooks for query "no match query" (0 before deduplication)
+2025-12-12T20:05:56.384Z [DEBUG] FileHistory: Making snapshot for message f6f4f0c0-f7d7-44e7-9e6b-0e6b6f670470
+2025-12-12T20:05:56.385Z [DEBUG] FileHistory: Added snapshot for f6f4f0c0-f7d7-44e7-9e6b-0e6b6f670470, tracking 0 files
+2025-12-12T20:05:57.916Z [DEBUG] Stream started - received first chunk
+2025-12-12T20:05:59.838Z [DEBUG] Stream started - received first chunk
+2025-12-12T20:06:04.487Z [DEBUG] Getting matching hook commands for Stop with query: undefined
+2025-12-12T20:06:04.487Z [DEBUG] Found 0 hook matchers in settings
+2025-12-12T20:06:04.487Z [DEBUG] Matched 0 unique hooks for query "no match query" (0 before deduplication)
+2025-12-12T20:07:04.652Z [DEBUG] Getting matching hook commands for Notification with query: idle_prompt
+2025-12-12T20:07:04.653Z [DEBUG] Found 0 hook matchers in settings
+2025-12-12T20:07:04.653Z [DEBUG] Matched 0 unique hooks for query "idle_prompt" (0 before deduplication)
+2025-12-12T20:09:06.518Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2025-12-12T20:09:06.518Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2025-12-12T20:09:06.518Z [DEBUG] Hooks: Found 0 total hooks in registry
+2025-12-12T20:09:06.518Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2025-12-12T20:09:06.800Z [DEBUG] [TeammateMailbox] getTeammateMailboxAttachments called: envAgentName=undefined, isTeamLead=false, resolved agentName=undefined, teamName=undefined
+2025-12-12T20:09:06.800Z [DEBUG] [TeammateMailbox] Not checking inbox - not a teammate or team lead
+2025-12-12T20:09:06.818Z [DEBUG] Getting matching hook commands for UserPromptSubmit with query: undefined
+2025-12-12T20:09:06.818Z [DEBUG] Found 0 hook matchers in settings
+2025-12-12T20:09:06.818Z [DEBUG] Matched 0 unique hooks for query "no match query" (0 before deduplication)
+2025-12-12T20:09:06.820Z [DEBUG] FileHistory: Making snapshot for message e1b01fa5-05b8-403e-8cdc-5bc7456a8a7d
+2025-12-12T20:09:06.821Z [DEBUG] FileHistory: Added snapshot for e1b01fa5-05b8-403e-8cdc-5bc7456a8a7d, tracking 0 files
+2025-12-12T20:09:08.450Z [DEBUG] Stream started - received first chunk
+2025-12-12T20:09:25.366Z [DEBUG] Stream started - received first chunk
+2025-12-12T20:09:32.706Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude.json.tmp.42956.1765570172705
+2025-12-12T20:09:32.708Z [DEBUG] Preserving file permissions: 100666
+2025-12-12T20:09:32.714Z [DEBUG] [SLOW OPERATION DETECTED] fs.writeFileSync (6.3ms)
+2025-12-12T20:09:32.714Z [DEBUG] Temp file written successfully, size: 53909 bytes
+2025-12-12T20:09:32.715Z [DEBUG] Applied original permissions to temp file
+2025-12-12T20:09:32.715Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude.json.tmp.42956.1765570172705 to C:\Users\Mughal Laptops\.claude.json
+2025-12-12T20:09:32.716Z [DEBUG] File C:\Users\Mughal Laptops\.claude.json written atomically
+2025-12-12T20:09:32.730Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude.json.tmp.42956.1765570172730
+2025-12-12T20:09:32.730Z [DEBUG] Preserving file permissions: 100666
+2025-12-12T20:09:32.732Z [DEBUG] Temp file written successfully, size: 53982 bytes
+2025-12-12T20:09:32.733Z [DEBUG] Applied original permissions to temp file
+2025-12-12T20:09:32.733Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude.json.tmp.42956.1765570172730 to C:\Users\Mughal Laptops\.claude.json
+2025-12-12T20:09:32.734Z [DEBUG] File C:\Users\Mughal Laptops\.claude.json written atomically
+2025-12-12T20:09:34.343Z [DEBUG] Getting matching hook commands for Stop with query: undefined
+2025-12-12T20:09:34.343Z [DEBUG] Found 0 hook matchers in settings
+2025-12-12T20:09:34.343Z [DEBUG] Matched 0 unique hooks for query "no match query" (0 before deduplication)
+2025-12-12T20:09:34.683Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude.json.tmp.42956.1765570174683
+2025-12-12T20:09:34.683Z [DEBUG] Preserving file permissions: 100666
+2025-12-12T20:09:34.694Z [DEBUG] [SLOW OPERATION DETECTED] fs.writeFileSync (10.4ms)
+2025-12-12T20:09:34.694Z [DEBUG] Temp file written successfully, size: 53909 bytes
+2025-12-12T20:09:34.694Z [DEBUG] Applied original permissions to temp file
+2025-12-12T20:09:34.694Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude.json.tmp.42956.1765570174683 to C:\Users\Mughal Laptops\.claude.json
+2025-12-12T20:09:34.696Z [DEBUG] File C:\Users\Mughal Laptops\.claude.json written atomically
+2025-12-12T20:09:34.720Z [DEBUG] Writing to temp file: C:\Users\Mughal Laptops\.claude.json.tmp.42956.1765570174720
+2025-12-12T20:09:34.722Z [DEBUG] Preserving file permissions: 100666
+2025-12-12T20:09:34.728Z [DEBUG] [SLOW OPERATION DETECTED] fs.writeFileSync (5.6ms)
+2025-12-12T20:09:34.728Z [DEBUG] Temp file written successfully, size: 53982 bytes
+2025-12-12T20:09:34.728Z [DEBUG] Applied original permissions to temp file
+2025-12-12T20:09:34.728Z [DEBUG] Renaming C:\Users\Mughal Laptops\.claude.json.tmp.42956.1765570174720 to C:\Users\Mughal Laptops\.claude.json
+2025-12-12T20:09:34.730Z [DEBUG] File C:\Users\Mughal Laptops\.claude.json written atomically
+2025-12-12T20:09:34.730Z [DEBUG] AutoUpdaterWrapper: Installation type: npm-global
+2025-12-12T20:09:39.781Z [DEBUG] npm view failed with code 1
+2025-12-12T20:09:39.781Z [DEBUG] npm stderr: (empty)
+2025-12-12T20:10:34.474Z [DEBUG] Getting matching hook commands for Notification with query: idle_prompt
+2025-12-12T20:10:34.474Z [DEBUG] Found 0 hook matchers in settings
+2025-12-12T20:10:34.474Z [DEBUG] Matched 0 unique hooks for query "idle_prompt" (0 before deduplication)
+2025-12-12T20:20:15.191Z [DEBUG] Getting matching hook commands for SessionEnd with query: prompt_input_exit
+2025-12-12T20:20:15.191Z [DEBUG] Found 0 hook matchers in settings
+2025-12-12T20:20:15.191Z [DEBUG] Matched 0 unique hooks for query "prompt_input_exit" (0 before deduplication)
+2025-12-12T20:20:15.207Z [DEBUG] LSP server manager shut down successfully
+2025-12-12T20:20:15.213Z [DEBUG] FileHistory: Making snapshot for message 07184b3a-407a-4b10-ad0a-41af67a0f2cd
+2025-12-12T20:20:15.214Z [DEBUG] FileHistory: Added snapshot for 07184b3a-407a-4b10-ad0a-41af67a0f2cd, tracking 0 files
+2025-12-12T20:20:15.218Z [DEBUG] UserCommandMessage rendering: "exit" (args: "none")
+2025-12-12T20:20:15.218Z [DEBUG] isSkillFormat: false, prefix: "/"
+2025-12-12T20:20:15.347Z [DEBUG] AutoUpdaterWrapper: Installation type: npm-global
+2025-12-12T20:20:15.652Z [DEBUG] [SLOW OPERATION DETECTED] fs.appendFileSync (11.6ms)
+2025-12-12T20:20:15.660Z [DEBUG] [SLOW OPERATION DETECTED] fs.appendFileSync (7.1ms)
